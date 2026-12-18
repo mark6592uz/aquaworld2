@@ -1,0 +1,1782 @@
+{
+  "1": {
+    "name": "Betta fish",
+    "info": "Freshwater fish. One of the most popular fish breeds. With its beautiful coloring and flowing fins, betta fish are a great addition to any fish-lovers home.",
+    "latinName": "Betta splendens"
+  },
+  "2": {
+    "name": "Guppy",
+    "info": "Freshwater fish. Guppies bred by aquarists produced variations in appearance ranging from colour consistency to various tail forms.",
+    "latinName": "Poecilia reticulata"
+  },
+  "3": {
+    "name": "Astronotus",
+    "info": "Freshwater fish. Astronotus species grow to 35 cm in size, and are monomorphic.",
+    "latinName": "Astronotus"
+  },
+  "4": {
+    "name": "Arowana",
+    "info": "A popular species in aquarium hobby. This is due to the fact that the cost of this fish is much lower than that of Asian representatives.",
+    "latinName": "arowana"
+  },
+  "5": {
+    "name": "Sea Horse",
+    "info": "They are mainly found in shallow tropical and temperate waters throughout the world. They prefer to live in sheltered areas such as sea grass beds, coral reefs, or mangroves.",
+    "latinName": "Seahorse"
+  },
+  "6": {
+    "name": "Parrot Fish",
+    "info": "Freshwater fish. Parrotfish easily get along with other fish species. Most popular are orange and yellow types of coloration.",
+    "latinName": "Cetoscarus bicolor"
+  },
+  "7": {
+    "name": "Golden fish",
+    "info": "Freshwater fish. It is commonly kept as a pet in indoor aquariums, and is one of the most popular aquarium fish.",
+    "latinName": "Carassius auratus var"
+  },
+  "8": {
+    "name": "Shark",
+    "info": "В том аквариуме, где она плавает, позволяет покупать товары, которые были бы доступны вам только через 5 уровней. Эта способность не суммируется!",
+    "latinName": ""
+  },
+  "9": {
+    "name": "Sea Turtle",
+    "info": "Приносит дополнительные 20% опыта при продаже рыб в том аквариуме, где она обитает. Запрещает пересадку рыбок в том аквариуме, где она обитает.",
+    "latinName": ""
+  },
+  "10": {
+    "name": "Octopus",
+    "info": "Приносит на 40% больше опыта при покупке рыб.  Запрещает пересадку рыбок в том аквариуме, где он обитает.",
+    "latinName": "Octopus vulgaris"
+  },
+  "11": {
+    "name": "Neon tetra",
+    "info": "Neons are lively, peaceful schooling freshwater fish.",
+    "latinName": "Neon"
+  },
+  "12": {
+    "name": "Angelfish Altum",
+    "info": "In pet stores the freshwater angelfish is typically placed in the semi-aggressive category, but that might prove false with some fish. For example, some tetras and barbs will usually nip at their long fins.",
+    "latinName": "Angelfish Altum"
+  },
+  "13": {
+    "name": "Harlequin Rasbora",
+    "info": "Small freshwater fish no larger than 4 cm. They look great in a school of 10 individuals.",
+    "latinName": "Harlequin rasbora"
+  },
+  "14": {
+    "name": "Danio",
+    "info": "Freshwater fish. They generally do not live for more than two to three years and are probably annual fish in the wild.",
+    "latinName": "Danio"
+  },
+  "15": {
+    "name": "Discus",
+    "info": "Freshwater fish. Discus are popular as aquarium fish and their aquaculture in several countries in Asia is a major industry.",
+    "latinName": "Discus"
+  },
+  "16": {
+    "name": "Swordtail",
+    "info": "Nice and modest freshwater schooling fish.",
+    "latinName": "Swordtail"
+  },
+  "17": {
+    "name": "Archer",
+    "info": "Freshwater fish. The banded archerfish is able to hit targets with a high degree of accuracy, despite refraction of light in the water.",
+    "latinName": "Archer"
+  },
+  "18": {
+    "name": "Melanotaenia Neon",
+    "info": "The Eastern rainbowfish can be found in river systems east of the Great Dividing Range of Queensland Australia from the Boyne River south of Gladstone to Cape York Peninsula. It is kept as a tropical aquarium fish.",
+    "latinName": "Melanotaenia"
+  },
+  "19": {
+    "name": "Melanotaenia Boesemani",
+    "info": "Freshwater fish. It is endemic to West Papua in Indonesia. This species is active and is known to jump out of water. They can be found in groups of 5 or more typically.",
+    "latinName": "Melanotaenia"
+  },
+  "20": {
+    "name": "Bala shark",
+    "info": "Bala sharks are found in midwater depths in large and medium-sized rivers and lakes. Peaceful, schooling and timid when young, best kept in groups of at least 3.",
+    "latinName": ""
+  },
+  "21": {
+    "name": "Lion Fish",
+    "info": "Saltwater fish. Lionfish has several venomous dorsal spines, which provide an important defense against other predator fish.",
+    "latinName": ""
+  },
+  "22": {
+    "name": "Copperband Butterfly",
+    "info": "These saltwater fish are easily identified by the yellow banding and long snout, juveniles being similar to adults. They grow up to 20 cm in length.",
+    "latinName": ""
+  },
+  "23": {
+    "name": "Ophthalmosaurus",
+    "info": "В два раза выше шанс найти коллекцию при продаже, оживлении или лечении рыб, в том аквариуме, где он обитает.",
+    "latinName": "Ophthalmosaurus"
+  },
+  "24": {
+    "name": "Poecilia",
+    "info": "Freshwater fish. Guppies bred by aquarists produced variations in appearance ranging from colour consistency to various tail forms.",
+    "latinName": ""
+  },
+  "25": {
+    "name": "Barbus",
+    "info": "Freshwater fish. They are often aggressive in numbers less than 5 and are known fin nippers. If you only keep two in a tank, one will eventually chase the other fish.",
+    "latinName": ""
+  },
+  "26": {
+    "name": "Damsel fish",
+    "info": "Many species live in tropical rocky or coral reefs, and many of those are kept as marine aquarium pets. They like to eat zooplankton and algae.",
+    "latinName": ""
+  },
+  "27": {
+    "name": "Pyrania",
+    "info": "River fish. They are known for their sharp teeth and a voracious appetite for meat. Can break a finger or a stick with its teeth.",
+    "latinName": ""
+  },
+  "28": {
+    "name": "Clown",
+    "info": "Saltwater fish. Depending on species, clownfish are overall yellow, orange, reddish or blackish, and many show white bars or patches. The largest can reach a length of 18 centimeters.",
+    "latinName": ""
+  },
+  "29": {
+    "name": "Rasbora Micro",
+    "info": "Rasboras are small and timid creatures. They are shy and do not interact much with other fish, more significant than them. This behavior makes them a peaceful companion to most freshwater fish. ",
+    "latinName": ""
+  },
+  "30": {
+    "name": "Axolotl",
+    "info": "Отменяет требования по друзьям и заданям в том аквариуме, где он обитает.",
+    "latinName": ""
+  },
+  "31": {
+    "name": "Sumatra barb",
+    "info": "Sumatra barb, an active Schooling fish, which is usually kept in groups of six or more. They are often aggressive in numbers less than five,",
+    "latinName": ""
+  },
+  "32": {
+    "name": "Gourami",
+    "info": "Popular aquarium fish widely kept throughout the world. They are sought after due to their bright colours and relative intelligence, being able to recognize their owners and \"greeting\" them.",
+    "latinName": ""
+  },
+  "33": {
+    "name": "White Gourami",
+    "info": "This fish is known for its calm temperament, making it an excellent addition to community tanks. It will coexist harmoniously with other fish.",
+    "latinName": ""
+  },
+  "34": {
+    "name": "Crocodile",
+    "info": "Запрещает действия друзей. Приносит +25% опыта при покупке и продаже рыб.  Запрещает пересадку рыбок в том аквариуме, где он обитает.",
+    "latinName": ""
+  },
+  "35": {
+    "name": "Oranda",
+    "info": "Oranda is a metallic or matte scaled goldfish, is available in a variety of colors. Orandas are sensitive to low water temperatures and can be kept with other goldfish.",
+    "latinName": ""
+  },
+  "36": {
+    "name": "Panda Oranda ",
+    "info": "Panda-colored oranda is a breed of goldfish with a black-and-white body. They are peaceful community fish that do well with other temperate fish of similar size. ",
+    "latinName": "Oranda"
+  },
+  "37": {
+    "name": "Betta black",
+    "info": "Freshwater fish. Those have been affectionately nicknamed The Jewel of the Orient due to their beauty and wide range of colours which are produced through selective breeding.",
+    "latinName": "Betta"
+  },
+  "38": {
+    "name": "Fish Bot",
+    "info": "Fish Bot is a type of bionic robot that has the shape and locomotion of a living fish.",
+    "latinName": ""
+  },
+  "39": {
+    "name": "Rasbora Long Band",
+    "info": "Freshwater fish. They generally do not live for more than two to three years and are probably annual fish in the wild. A very lively fish, it is very peaceful and will be compatible with most community fish.",
+    "latinName": "Rasbora"
+  },
+  "40": {
+    "name": "Leatherback turtle",
+    "info": "Приносит дополнительные 30% опыта при продаже рыб в том аквариуме, где она обитает. Запрещает пересадку рыбок в том аквариуме, где она обитает.",
+    "latinName": "Dermochelys"
+  },
+  "41": {
+    "name": "Navarchus angel",
+    "info": "Blue-girdled angelfish one of the smallest of the larger species of angelfish. It grows to a maximum length of 28 centimeters.",
+    "latinName": "Pomacanthus"
+  },
+  "42": {
+    "name": "Emperor Angel",
+    "info": "It is a reef-associated marine fish, native to the Indian and Pacific Oceans, from the Red Sea to Hawaii and the Austral Islands.",
+    "latinName": ""
+  },
+  "43": {
+    "name": "Pinguin",
+    "info": "Позволяет бесплатно оживлять любых рыб в том аквариуме, где он обитает.",
+    "latinName": ""
+  },
+  "44": {
+    "name": "Rasbora Vulcano",
+    "info": "Rasbora Vulcano are peaceful, active, schooling fish with a reddish-brown translucent body color. ",
+    "latinName": ""
+  },
+  "45": {
+    "name": "Sphaeramia",
+    "info": "Saltwater fish. The male broods the eggs and later the fry in his mouth cavity. The male does not eat at this time and will hold the brood of around 25 fry for 4–5 weeks",
+    "latinName": ""
+  },
+  "46": {
+    "name": "Catfish",
+    "info": "Catfish have one of the largest ranges in size within a single order of bony fish. Many catfish have a maximum length of under 12 cm. They possess very keen senses of smell and taste.",
+    "latinName": ""
+  },
+  "47": {
+    "name": "Plataks",
+    "info": "Platax pinnatus are found under the overhangs of steep outer reef slopes down to depths greater than 20 m. The juveniles are found among mangroves or sheltering in caves and under ledges in inner protected reefs.",
+    "latinName": ""
+  },
+  "48": {
+    "name": "Corydoras catfish",
+    "info": "Speckled catfish is a freshwater fish from the domestic armored catfish. One of the most famous and famous aquarium pets. It is difficult to find a tropical aquarium in which these fidgets would not live.",
+    "latinName": ""
+  },
+  "49": {
+    "name": "Electric blue hap",
+    "info": "It is an aggressive freshwater fish and is usually kept one male per tank. They prefer rocky exhibits with coral sand.",
+    "latinName": ""
+  },
+  "50": {
+    "name": "Electric yellow cichlid",
+    "info": "A popular freshwater aquarium fish. The electric yellow will act aggressively towards fish of similar body shape and color perceived to be competition for food and mates.",
+    "latinName": ""
+  },
+  "51": {
+    "name": "white chihlid",
+    "info": "River fish. Is best kept in a densely planted aquarium with open areas. The aquarium should offer a lot of caves and hiding places among roots and rocks.",
+    "latinName": ""
+  },
+  "52": {
+    "name": "Lophius",
+    "info": "Predator fish that live in the deep sea. Although the fangtooth may look like a true monster, it is actually a small fish, reaching a maximum length of only six inches (16 centimeters).",
+    "latinName": ""
+  },
+  "53": {
+    "name": "Panda Parrot Fish",
+    "info": "Freshwater fish. Parrot fish easily get along with other fish species. Most popular are orange and yellow types of coloration.",
+    "latinName": ""
+  },
+  "54": {
+    "name": "Angelfish Zebra",
+    "info": "Freshwater fish. Many hobbyists consider angelfish to be a relatively intelligent fish, able to recognize their owners.",
+    "latinName": ""
+  },
+  "55": {
+    "name": "White Golden fish",
+    "info": "Freshwater fish. The long and trailing tail of the veiltail is delicate and can be easily damaged. Veiltails are also susceptible to low water temperatures.",
+    "latinName": ""
+  },
+  "56": {
+    "name": "Telescope Black",
+    "info": "Freshwater fish. In fact, black moors do sometimes throw normal-eye offsprings, and they are black also.",
+    "latinName": ""
+  },
+  "57": {
+    "name": "Telescope Orange",
+    "info": "A juvenile telescope fish with black pigmentation. Their color ranges from a lighter grey to a dark black, and many of them change from a rust-colored underbelly to orange splotches.",
+    "latinName": ""
+  },
+  "58": {
+    "name": "Betta Red",
+    "info": "Freshwater fish. Those have been affectionately nicknamed The Jewel of the Orient due to their beauty and wide range of colours which are produced through selective breeding.",
+    "latinName": "Betta"
+  },
+  "59": {
+    "name": "Discus Red",
+    "info": "Freshwater fish. Discus are popular as aquarium fish and their aquaculture in several countries in Asia is a major industry.",
+    "latinName": "Discus"
+  },
+  "60": {
+    "name": "Discus Yellow",
+    "info": "Freshwater fish. Discus are popular as aquarium fish and their aquaculture in several countries in Asia is a major industry.",
+    "latinName": "Discus"
+  },
+  "61": {
+    "name": "Discus White",
+    "info": "Freshwater fish. Discus are popular as aquarium fish and their aquaculture in several countries in Asia is a major industry.",
+    "latinName": "Discus"
+  },
+  "62": {
+    "name": "Jelly Fish",
+    "info": "Приносит дополнительные 15% монет при продаже рыб в том аквариуме, где она обитает. Запрещает пересадку рыбок в том аквариуме, где она обитает.",
+    "latinName": "Jellyfish"
+  },
+  "63": {
+    "name": "Poisoned Jelly Fish",
+    "info": "Приносит дополнительные 25% монет при продаже рыб в том аквариуме, где она обитает. Запрещает пересадку рыбок в том аквариуме, где она обитает.",
+    "latinName": "Chrysaora achlyos"
+  },
+  "64": {
+    "name": "Asian Gold Arowana",
+    "info": "Native to Southeast Asia, Asian arowanas inhabit blackwater rivers, slow-moving waters flowing through forested swamps and wetlands. Adults feed on other fish, while juveniles feed on insects.",
+    "latinName": ""
+  },
+  "65": {
+    "name": "Tylosaur",
+    "info": "В три раза выше шанс найти коллекционный предмет при продаже, оживлении или лечении рыб.",
+    "latinName": ""
+  },
+  "66": {
+    "name": "Mandarine fish",
+    "info": "Saltwater fish. While they are slow-moving and fairly common within their range, they are not easily seen due to their bottom-feeding habit and their small size.",
+    "latinName": "Synchiropus splendidus"
+  },
+  "67": {
+    "name": "Bluestreak Cleaner",
+    "info": "Marine fish. All cleaner wrasses start their lives as females. The strongest female in a group changes its sex when the male dies.",
+    "latinName": ""
+  },
+  "68": {
+    "name": "Ternecia tetra",
+    "info": "Freshwater fish. They are a shoaling fish and should be in a group of a minimum of six.",
+    "latinName": "Gymnocorymbus ternetzi"
+  },
+  "69": {
+    "name": "Fire Barbus",
+    "info": "Freshwater fish. They are often aggressive in numbers less than 5 and are known fin nippers. If you only keep two in a tank, one will eventually chase the other fish.",
+    "latinName": ""
+  },
+  "70": {
+    "name": "Lialius",
+    "info": "Freshwater fish. The pearl gourami is a bubble nest builder that uses plants to help bind together the bubbles.",
+    "latinName": ""
+  },
+  "71": {
+    "name": "Red Lialius",
+    "info": "No info",
+    "latinName": ""
+  },
+  "72": {
+    "name": "Neon Ternecia",
+    "info": "Ternecia colored.",
+    "latinName": "Gymnocorymbus ternetzi"
+  },
+  "73": {
+    "name": "Blue Tang",
+    "info": "Marine fish. Having more than one in a small aquarium can cause stress, which can lead to injury from fighting.",
+    "latinName": "Paracanthurus hepatus"
+  },
+  "74": {
+    "name": "Aurig Butterfly",
+    "info": "Aurig butterfly",
+    "latinName": ""
+  },
+  "75": {
+    "name": "Asian Longtail Arowana",
+    "info": "Native to Southeast Asia, Asian arowanas inhabit blackwater rivers, slow-moving waters flowing through forested swamps and wetlands. Adults feed on other fish, while juveniles feed on insects.",
+    "latinName": ""
+  },
+  "76": {
+    "name": "Calico Swordtail",
+    "info": "Nice and modest freshwater schooling fish.",
+    "latinName": "Swordtail"
+  },
+  "77": {
+    "name": "Black Neon",
+    "info": "Neons are lively, peaceful schooling freshwater fish.",
+    "latinName": "Neon"
+  },
+  "78": {
+    "name": "Royal gramma",
+    "info": "Many species live in tropical rocky or coral reefs, and many of those are kept as marine aquarium pets. They like to eat zooplankton and algae.",
+    "latinName": "Gramma loreto"
+  },
+  "79": {
+    "name": "Blackcap gramma",
+    "info": "Many species live in tropical rocky or coral reefs, and many of those are kept as marine aquarium pets. They like to eat zooplankton and algae.",
+    "latinName": "Gramma melacara"
+  },
+  "80": {
+    "name": "Gramma dejongi",
+    "info": "Many species live in tropical rocky or coral reefs, and many of those are kept as marine aquarium pets. They like to eat zooplankton and algae.",
+    "latinName": "Gramma loreto"
+  },
+  "81": {
+    "name": "KilliFish",
+    "info": "In nature, killifish live no more than 1-1.5 years; in aquariums, with proper maintenance, they can live up to 3 years",
+    "latinName": "Nothobranchius rachovii"
+  },
+  "82": {
+    "name": "Tetra Minor",
+    "info": "Minor is one of the most popular representatives of South American tetras. It’s hard to take your eyes off a flock of minors, because their rich red outfit is simply mesmerizing.",
+    "latinName": "Hyphessobrycon eques"
+  },
+  "83": {
+    "name": "Black Angelfish",
+    "info": "In pet stores the freshwater angelfish is typically placed in the semi-aggressive category, but that might prove false with some fish. For example, some tetras and barbs will usually nip at their long fins.",
+    "latinName": "Angelfish Altum"
+  },
+  "84": {
+    "name": "Whale",
+    "info": "Кит приносит дополнительные 40% опыта при покупке и продаже рыб в том аквариуме, где он обитает. Запрещает пересадку рыбок в том аквариуме, где он обитает.",
+    "latinName": ""
+  },
+  "85": {
+    "name": "Dolphine",
+    "info": "Дельфин приносит дополнительные 20% опыта и монет при покупке и продаже рыб в том аквариуме, где он обитает. Запрещает пересадку рыбок в том аквариуме, где он обитает.",
+    "latinName": ""
+  },
+  "86": {
+    "name": "Popondetta",
+    "info": "The Popondetta blue-eye or Popondetta rainbowfish, is a species of fish in the subfamily Pseudomugilinae. It is endemic to Papua New Guinea where it occurs at three localities around Popondetta in the east of the country.",
+    "latinName": "Pseudomugil connieae"
+  },
+  "87": {
+    "name": "Hammer Shark",
+    "info": "В том аквариуме, где она плавает, позволяет покупать товары, которые были бы доступны вам только через 7 уровней. Эта способность не суммируется!",
+    "latinName": ""
+  },
+  "88": {
+    "name": "AlienFish1",
+    "info": "Alien1",
+    "latinName": ""
+  },
+  "89": {
+    "name": "AlienFish2",
+    "info": "Alien2",
+    "latinName": ""
+  },
+  "90": {
+    "name": "AlienFish3",
+    "info": "Alien3",
+    "latinName": ""
+  },
+  "91": {
+    "name": "AlienFish4",
+    "info": "Alien4",
+    "latinName": ""
+  },
+  "92": {
+    "name": "Sea Lion",
+    "info": "Приносит дополнительные 20% монет при продаже морских рыб в том аквариуме, где он обитает. Запрещает пересадку рыбок в том аквариуме, где он обитает.",
+    "latinName": ""
+  },
+  "93": {
+    "name": "Baby Sea Turtle",
+    "info": "Приносит дополнительные 35% опыта при продаже рыб в том аквариуме, где она обитает. Запрещает пересадку рыбок в том аквариуме, где она обитает.",
+    "latinName": ""
+  },
+  "94": {
+    "name": "Manatee",
+    "info": "Ламантин приносит дополнительные 50% опыта при покупке рыб в том аквариуме, где он обитает. Запрещает пересадку рыбок в том аквариуме, где он обитает",
+    "latinName": ""
+  },
+  "95": {
+    "name": "Walrus",
+    "info": "Дедушка Морж. Дает в два раза выше шанс найти коллекционный предмет при продаже, оживлении или лечении рыб.",
+    "latinName": ""
+  },
+  "96": {
+    "name": "Lemon Butterfly",
+    "info": "Lemon butterfly",
+    "latinName": ""
+  },
+  "97": {
+    "name": "Frog",
+    "info": "The frog adds 50 liters of useful volume to the aquarium where it lives.",
+    "latinName": ""
+  },
+  "98": {
+    "name": "Platypus",
+    "info": "При покупке бриллиантовых рыб мгновенно повышает их уровень до 2-го. Не действует на других питомцев. Запрещает пересадку рыбок в том аквариуме, где он обитает.",
+    "latinName": ""
+  },
+  "99": {
+    "name": "Mermaid",
+    "info": "Русалочка — ваш верный морской друг! Её не нужно кормить или ухаживать — она самостоятельная и заботливая. Каждые 8 часов русалка приносит вам ценный подарок со дна моря.",
+    "latinName": ""
+  },
+  "100": {
+    "name": "Narwhal",
+    "info": "Нарвал – мирный свободолюбивый житель холодных вод Арктики.\r\nВ аквариуме где он обитает, в 2 раза чаще всплывают пузыри.",
+    "latinName": ""
+  },
+  "101": {
+    "name": "Pike",
+    "info": "The oldest pike specimen is estimated to be over 60 million years old.",
+    "latinName": ""
+  },
+  "102": {
+    "name": "Лисья акула",
+    "info": "В том аквариуме, где она плавает, удваивает найденные в аквариуме коллекционные предметы! Работает только в своем аквариуме! Запрещает пересадку рыбок в том аквариуме, где она обитает.",
+    "latinName": ""
+  },
+  "103": {
+    "name": "Orca",
+    "info": "Приносит <u><link=5109>кэшбэк</link></u> при покупке за брилилианты в аквариуме где она обитает. Эта способность не суммируется! Запрещает пересадку рыбок в том аквариуме, где она обитает.",
+    "latinName": ""
+  },
+  "104": {
+    "name": "SailFish",
+    "info": "У данного питомца уникальные способности. Каждые семь дней питомец случайным образом получает одну из способностей, присущих следующим питомцев: Морж, Лягушка, Утконос, Нарвал, Лисья акула, Косатка, Морской лев, Черепашонок, Ламантин. Пока питомец не освоит все доступные способности, повторного получения той же самой не произойдет.\r\nУзнать текущую способность питомца можно, нажав на кнопку «о питомце».\r\nКроме того, питомец накладывает запрет на пересадку рыбок в том аквариуме, где он обитает.",
+    "latinName": ""
+  },
+  "105": {
+    "name": "Red back Butterfly",
+    "info": "red back butterfly",
+    "latinName": ""
+  },
+  "106": {
+    "name": "Four eyes Butterfly",
+    "info": "Four eyes butterfly",
+    "latinName": ""
+  },
+  "107": {
+    "name": "Roa Modesta Butterfly",
+    "info": "Roa Modesta butterfly",
+    "latinName": ""
+  },
+  "108": {
+    "name": "Hawai Butterfly",
+    "info": "Hawai butterfly",
+    "latinName": ""
+  },
+  "109": {
+    "name": "Sea snake",
+    "info": "Морская змея — мудрая обитательница вашего аквариума. Каждые 8 часов она приносит вам пилюлю.",
+    "latinName": ""
+  },
+  "110": {
+    "name": "Тыквенный удильщик",
+    "info": "Результат скрещивания неизвестным ученым удильщика и тыквы.",
+    "latinName": ""
+  },
+  "2000": {
+    "name": "Ancient Vase",
+    "info": "Древняя ваза. Немного БУ.",
+    "latinName": ""
+  },
+  "2001": {
+    "name": "Инопланетное растение",
+    "info": "Просто обыкновенное инопланетное растение.",
+    "latinName": ""
+  },
+  "2002": {
+    "name": "Коряга 25",
+    "info": "Хорошо подходит для дизайна речного аквариума.",
+    "latinName": ""
+  },
+  "2003": {
+    "name": "Лого",
+    "info": "Debug logo",
+    "latinName": ""
+  },
+  "2004": {
+    "name": "RGBT пузыри",
+    "info": "Партицле сустеме обыковенный.",
+    "latinName": ""
+  },
+  "2005": {
+    "name": "Ракушка с пузырями",
+    "info": "Рак ушка с пузырями. Это не заразно.",
+    "latinName": ""
+  },
+  "2006": {
+    "name": "Plant02",
+    "info": "Роголистник - одно из самых неприхотливых растений для аквариума.",
+    "latinName": ""
+  },
+  "2007": {
+    "name": "Angel Statue",
+    "info": "Статуя ангела прекрасно сочетается с одноименными рыбками.",
+    "latinName": ""
+  },
+  "2008": {
+    "name": "Branch01",
+    "info": "Коряги - хороши для дизайна речных аквариумов.",
+    "latinName": ""
+  },
+  "2009": {
+    "name": "Branch02",
+    "info": "Коряги - хороши для дизайна речных аквариумов.",
+    "latinName": ""
+  },
+  "2010": {
+    "name": "Diver Helm",
+    "info": "Шлем ныряльщика без самого ныряльщика.",
+    "latinName": ""
+  },
+  "2011": {
+    "name": "Mossy Log",
+    "info": "Коряги - хороши для дизайна речных аквариумов.",
+    "latinName": ""
+  },
+  "2012": {
+    "name": "Rock03",
+    "info": "Камень. Состав: камень.",
+    "latinName": ""
+  },
+  "2013": {
+    "name": "Rock04",
+    "info": "Кусок скалы. Используйте в любом дизайне, не прогадаете.",
+    "latinName": ""
+  },
+  "2014": {
+    "name": "Temple",
+    "info": "Этот храм видел лучшие времена.",
+    "latinName": ""
+  },
+  "2015": {
+    "name": "Broken Capital",
+    "info": "Титан устал и выкинул колонну, которую держал тысячу лет, в море.",
+    "latinName": ""
+  },
+  "2016": {
+    "name": "Dolos",
+    "info": "Волнорез",
+    "latinName": ""
+  },
+  "2017": {
+    "name": "Dolos2",
+    "info": "Волнорез",
+    "latinName": ""
+  },
+  "2018": {
+    "name": "Dolos3",
+    "info": "Волнорез",
+    "latinName": ""
+  },
+  "2019": {
+    "name": "Skull",
+    "info": "Череп Ушка. Кем был сам Ушка нам не известно.",
+    "latinName": ""
+  },
+  "2020": {
+    "name": "Statue03",
+    "info": "Древнегреческий бог - Посейдон. Повелитель всех морей.",
+    "latinName": ""
+  },
+  "2021": {
+    "name": "Statue06",
+    "info": "Памятник веселому человечку.",
+    "latinName": ""
+  },
+  "2022": {
+    "name": "Statue04",
+    "info": "Статуя животного с хвостом.",
+    "latinName": ""
+  },
+  "2023": {
+    "name": "Rock01",
+    "info": "Хороший камень не будет лишним в любом дизайне.",
+    "latinName": ""
+  },
+  "2024": {
+    "name": "Vase03",
+    "info": "Очень старинная ваза. Возможно в ней когда-то хранились продукты.",
+    "latinName": ""
+  },
+  "2025": {
+    "name": "vase04",
+    "info": "Ваза из древней Греции.",
+    "latinName": ""
+  },
+  "2026": {
+    "name": "Carwheel",
+    "info": "Утилизируйте старые покрышки правильно",
+    "latinName": ""
+  },
+  "2027": {
+    "name": "Dead Fish",
+    "info": "А еще это грот для мелких рыб.",
+    "latinName": ""
+  },
+  "2028": {
+    "name": "Stump02",
+    "info": "Отлично подойдет для дизайна биотопных аквариумов.",
+    "latinName": ""
+  },
+  "2029": {
+    "name": "Coral01",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2030": {
+    "name": "Coral02",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2031": {
+    "name": "Coral03",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2032": {
+    "name": "Coral04",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2033": {
+    "name": "Coral05",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2034": {
+    "name": "Coral06",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2035": {
+    "name": "Coral07",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2036": {
+    "name": "Coral08",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2037": {
+    "name": "Coral09",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2038": {
+    "name": "reef01",
+    "info": "Рифы формируются в результате жизнедеятельности колониальных коралловых полипов.",
+    "latinName": ""
+  },
+  "2039": {
+    "name": "reef02",
+    "info": "Рифы формируются в результате жизнедеятельности колониальных коралловых полипов.",
+    "latinName": ""
+  },
+  "2040": {
+    "name": "Coral10",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2041": {
+    "name": "Coral11",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2042": {
+    "name": "Shell with pearl",
+    "info": "Декоративная раковина с жемчугом внутри.",
+    "latinName": ""
+  },
+  "2043": {
+    "name": "bufallo skull",
+    "info": "Проломленный череп бычары",
+    "latinName": ""
+  },
+  "2044": {
+    "name": "skeleton",
+    "info": "Он не платил налоги, теперь спит спокойно.",
+    "latinName": ""
+  },
+  "2045": {
+    "name": "stone head",
+    "info": "Голова из камня. Хотя бы не пустая внутри.",
+    "latinName": ""
+  },
+  "2046": {
+    "name": "wrecked car",
+    "info": "Когда-то владелец этого автомобиля радовался его покупке.",
+    "latinName": ""
+  },
+  "2047": {
+    "name": "Anemon blue",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2048": {
+    "name": "Coral 2 anm",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2049": {
+    "name": "Anemon red",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2050": {
+    "name": "Coral 1 anm",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2051": {
+    "name": "reef01sea",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2052": {
+    "name": "reef01sea_white",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2053": {
+    "name": "coral rock",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2054": {
+    "name": "Plant03",
+    "info": "Растительность в аквариуме поднимает настроение вашим рыбкам.",
+    "latinName": ""
+  },
+  "2055": {
+    "name": "StrangePlant",
+    "info": "Странное морское растение с иной планеты.",
+    "latinName": ""
+  },
+  "2056": {
+    "name": "RotalaRed",
+    "info": "Ротала - распространённое аквариумное растение.",
+    "latinName": ""
+  },
+  "2057": {
+    "name": "FX drop",
+    "info": "fx",
+    "latinName": ""
+  },
+  "2058": {
+    "name": "FX dirt",
+    "info": "fx",
+    "latinName": ""
+  },
+  "2059": {
+    "name": "FX gibs",
+    "info": "fx",
+    "latinName": ""
+  },
+  "2060": {
+    "name": "Cart wheel",
+    "info": "Кто-то потерял колесо от телеги. Будем надеятся, что у него была запаска.",
+    "latinName": ""
+  },
+  "2061": {
+    "name": "Trunk3",
+    "info": "Когда-то это было высокое и красивое дерево, а теперь будет служит декорацией для вашего акваруима.",
+    "latinName": ""
+  },
+  "2062": {
+    "name": "Trunk2",
+    "info": "Отлично подойдет для дизайна биотопных аквариумов.",
+    "latinName": ""
+  },
+  "2063": {
+    "name": "Japan column",
+    "info": "Колонна из Японии случайно затонула прямо в вашем аквариуме.",
+    "latinName": ""
+  },
+  "2064": {
+    "name": "Japan lattern",
+    "info": "Лампа, но не Алладина.",
+    "latinName": ""
+  },
+  "2065": {
+    "name": "Japan statue",
+    "info": "Японская фигура.",
+    "latinName": ""
+  },
+  "2066": {
+    "name": "Декоративный камень",
+    "info": "Хороший камень не будет лишним в любом дизайне.",
+    "latinName": ""
+  },
+  "2067": {
+    "name": "Декоративный камень 10",
+    "info": "Хороший камень не будет лишним в любом дизайне.",
+    "latinName": ""
+  },
+  "2068": {
+    "name": "Романская статуя",
+    "info": "Статуя без лопаты",
+    "latinName": ""
+  },
+  "2069": {
+    "name": "Long Branch",
+    "info": "Отлично подойдет для дизайна биотопных аквариумов.",
+    "latinName": ""
+  },
+  "2070": {
+    "name": "Snowball",
+    "info": "Old Snowball",
+    "latinName": ""
+  },
+  "2071": {
+    "name": "Castle01bb",
+    "info": "Замок короля Говновика пятого",
+    "latinName": ""
+  },
+  "2072": {
+    "name": "Ruins",
+    "info": "Старые развалины. Возможно тут обитают призраки.",
+    "latinName": ""
+  },
+  "2073": {
+    "name": "Buddha Head",
+    "info": "Голова Будды. Хоть из камня, а выглядит как настоящая.",
+    "latinName": ""
+  },
+  "2074": {
+    "name": "Buddha Magic",
+    "info": "Магический Будда. Сидит, медитирует, никому не мешает.",
+    "latinName": ""
+  },
+  "2075": {
+    "name": "Ruined wall",
+    "info": "Древняя стена. Немного развалилась, но все еще выполняет свою функцию.",
+    "latinName": ""
+  },
+  "2076": {
+    "name": "Mushouse",
+    "info": "Грибной дом из сказочной страны. ",
+    "latinName": ""
+  },
+  "2077": {
+    "name": "Evil Skull",
+    "info": "Весьма устрашающий грот.",
+    "latinName": ""
+  },
+  "2078": {
+    "name": "Rock Formation 1",
+    "info": "Камни на камнях остались.",
+    "latinName": ""
+  },
+  "2079": {
+    "name": "Maya temple",
+    "info": "Храм майя. Тут они поклонялись, а может просто чаи гоняли. Сейчас уже не осталось свидетелей, чтобы сказать наверняка.",
+    "latinName": ""
+  },
+  "2080": {
+    "name": "Submarine",
+    "info": "Желтая подводная лодка, где мы все живем.",
+    "latinName": ""
+  },
+  "2081": {
+    "name": "Head statue",
+    "info": "Статуя незвестного древнего художника. А может философа или алкаша. История об этом умалчивает.",
+    "latinName": ""
+  },
+  "2082": {
+    "name": "Plant 3",
+    "info": "Живая растительность позволяет рыбкам чувствовать себя как дома.",
+    "latinName": ""
+  },
+  "2083": {
+    "name": "Plant 4",
+    "info": "Живая растительность позволяет рыбкам чувствовать себя как дома.",
+    "latinName": ""
+  },
+  "2084": {
+    "name": "Bat",
+    "info": "Легендарная мышь из аквамира.",
+    "latinName": ""
+  },
+  "2085": {
+    "name": "Oak treee stump",
+    "info": "Отлично подойдет для дизайна биотопных аквариумов.",
+    "latinName": ""
+  },
+  "2086": {
+    "name": "Pafru treee stump",
+    "info": "Отлично подойдет для дизайна биотопных аквариумов.",
+    "latinName": ""
+  },
+  "2087": {
+    "name": "Каменный пьедестал",
+    "info": "Каменный пьедестал. Кажется на подобном обезьяна рассматривала львенка.",
+    "latinName": ""
+  },
+  "2088": {
+    "name": "Руины ацтеков",
+    "info": "Колонна ацтеков. Потрепалась временем.",
+    "latinName": ""
+  },
+  "2089": {
+    "name": "Пирамида ацтеков",
+    "info": "TODO fix me",
+    "latinName": ""
+  },
+  "2090": {
+    "name": "Тропический камень",
+    "info": "Тропический камень с растительностью на нем.",
+    "latinName": ""
+  },
+  "2091": {
+    "name": "Папоротник в камнях",
+    "info": "Папоротник в камнях.",
+    "latinName": ""
+  },
+  "2092": {
+    "name": "Кучка камней",
+    "info": "Камешки с зеленой растительностью",
+    "latinName": ""
+  },
+  "2093": {
+    "name": "Куча камней",
+    "info": "Каменная горка. Дешево и сердито.",
+    "latinName": ""
+  },
+  "2094": {
+    "name": "Растения на камнях",
+    "info": "It creates cozy vibe for your fish.",
+    "latinName": ""
+  },
+  "2095": {
+    "name": "Бонсай",
+    "info": "Дерево бонсай. Обычное дерево, выросшее необычным способом. ",
+    "latinName": ""
+  },
+  "2096": {
+    "name": "Камешки",
+    "info": "Камни с зеленой травой. Простенько и со вкусом.",
+    "latinName": ""
+  },
+  "2097": {
+    "name": "Растения в камнях",
+    "info": "Каменное образование с растительностью на нем",
+    "latinName": ""
+  },
+  "2098": {
+    "name": "Позеленелый камень",
+    "info": "Каменное образование с растительностью на нем",
+    "latinName": ""
+  },
+  "2099": {
+    "name": "Папоротник на камнях",
+    "info": "Каменное образование с бурной растительностью на нем.",
+    "latinName": ""
+  },
+  "2100": {
+    "name": "Old shoe",
+    "info": "Кто-то до сих пор ходит в одном ботинке.",
+    "latinName": ""
+  },
+  "2101": {
+    "name": "Educated alien",
+    "info": "Инопланетяне тоже читают книги.",
+    "latinName": ""
+  },
+  "2102": {
+    "name": "Old Column",
+    "info": "Полуразрушенная колонна",
+    "latinName": ""
+  },
+  "2103": {
+    "name": "Сломанная колонна",
+    "info": "Поистрепалась временем",
+    "latinName": ""
+  },
+  "2104": {
+    "name": "Толстенький кактус",
+    "info": "Толстенький кактус",
+    "latinName": ""
+  },
+  "2105": {
+    "name": "Парный кактус",
+    "info": "Парный кактус",
+    "latinName": ""
+  },
+  "2106": {
+    "name": "Магическая дверь",
+    "info": "Дверь в мир чудес и магии.",
+    "latinName": ""
+  },
+  "2107": {
+    "name": "Орнаментный камень",
+    "info": "Старая колонна. Сейчас таких уже не делают.",
+    "latinName": ""
+  },
+  "2108": {
+    "name": "Высокая растительность",
+    "info": "Рыбкам нравится тут прятаться.",
+    "latinName": ""
+  },
+  "2109": {
+    "name": "Auto feeder 7 days",
+    "info": "Automatic universal feeder. Feeds usual fish, predator fish and pets during 7 days period in the tank it is placed in.",
+    "latinName": ""
+  },
+  "2110": {
+    "name": "Auto feeder vacation",
+    "info": "Automatic universal feeder. Feeds usual fish, predator fish and pets during 30 days period in the tank it is placed in.",
+    "latinName": ""
+  },
+  "2111": {
+    "name": "Тыква",
+    "info": "Обычная тыква. Самая обычная из обычных.",
+    "latinName": ""
+  },
+  "2112": {
+    "name": "Разбитая тыква",
+    "info": "Будьте аккуратнее когда что-то несете.",
+    "latinName": ""
+  },
+  "2113": {
+    "name": "Испуганная тыква",
+    "info": "Эта тыква увидела цены на бензин...",
+    "latinName": ""
+  },
+  "2114": {
+    "name": "Злая тыква",
+    "info": "Обычно тыквы добрые, но лучше их не злить.",
+    "latinName": ""
+  },
+  "2115": {
+    "name": "Баночная кошка",
+    "info": "Ну мяу...",
+    "latinName": ""
+  },
+  "2116": {
+    "name": "Елка",
+    "info": "Пышная ель, укутанная в тяжёлые шапки снега и искрящийся иней. Словно молчаливый страж заснеженного леса.",
+    "latinName": ""
+  },
+  "2117": {
+    "name": "Снеговик",
+    "info": "Великан из пушистого снега с угольками-глазами и морковным носом. На нем старый шарф и ведро вместо шапки, а в руке — метла.",
+    "latinName": ""
+  },
+  "2118": {
+    "name": "Елочный шар в полоску",
+    "info": "Украшение к новому году.",
+    "latinName": ""
+  },
+  "2119": {
+    "name": "Елочный шар",
+    "info": "Украшение к новому году.",
+    "latinName": ""
+  },
+  "2120": {
+    "name": "Елочный шар со снежинками",
+    "info": "Украшение к новому году.",
+    "latinName": ""
+  },
+  "2121": {
+    "name": "Фиолетовый елочный шар в полоску",
+    "info": "Украшение к новому году.",
+    "latinName": ""
+  },
+  "2122": {
+    "name": "Синий елочный шар",
+    "info": "Украшение к новому году.",
+    "latinName": ""
+  },
+  "2123": {
+    "name": "Желтый елочный шар со снежинками",
+    "info": "Украшение к новому году.",
+    "latinName": ""
+  },
+  "2124": {
+    "name": "Horse 2026",
+    "info": "Horse is 2026 New Year symbol.",
+    "latinName": ""
+  },
+  "2125": {
+    "name": "fiery horse",
+    "info": "Horse is 2026 New Year symbol.",
+    "latinName": ""
+  },
+  "2126": {
+    "name": "Снежок",
+    "info": "Снежок",
+    "latinName": ""
+  },
+  "2127": {
+    "name": "DarkBall",
+    "info": "Что-то черное",
+    "latinName": ""
+  },
+  "2128": {
+    "name": "Розовый сердечный Шарик",
+    "info": "Шарик в виде сердца",
+    "latinName": ""
+  },
+  "2129": {
+    "name": "Рубиновое сердце",
+    "info": "Рубин в форме сердца.",
+    "latinName": ""
+  },
+  "2130": {
+    "name": "Сердечко",
+    "info": "Сердечко",
+    "latinName": ""
+  },
+  "2131": {
+    "name": "Красный сердечный Шарик",
+    "info": "Шарик в виде сердца",
+    "latinName": ""
+  },
+  "2132": {
+    "name": "Танк",
+    "info": "Защищает ваш аквариум от врагов.",
+    "latinName": ""
+  },
+  "2133": {
+    "name": "Каска с глазами",
+    "info": "Кто-то в ней есть.",
+    "latinName": ""
+  },
+  "2134": {
+    "name": "Баррикады из мешков",
+    "info": "Баррикады из мешков с песком. Останавливают пули и стрелы.",
+    "latinName": ""
+  },
+  "2135": {
+    "name": "Баррикады из бетона",
+    "info": "Укрытие для ваших рыбок.",
+    "latinName": ""
+  },
+  "2136": {
+    "name": "Высокая баррикада.",
+    "info": "Укрытие для ваших рыбок.",
+    "latinName": ""
+  },
+  "2137": {
+    "name": "Противотанковый еж",
+    "info": "Противотанковый еж. Враг на танке не проедет, придется пересаживаться электросамокат.",
+    "latinName": ""
+  },
+  "2138": {
+    "name": "Остроконечная баррикада",
+    "info": "Выглядит надежно.",
+    "latinName": ""
+  },
+  "2139": {
+    "name": "Белая роза",
+    "info": "Белоснежные розы – нежные и элегантные цветы, которые символизируют искреннюю любовь, верность и уважение.",
+    "latinName": ""
+  },
+  "2140": {
+    "name": "Пионы",
+    "info": "Пионы — это традиционный символ любви, богатства, процветания, и удачи.",
+    "latinName": ""
+  },
+  "2141": {
+    "name": "Розовый куст",
+    "info": "Этот цветок считается эталоном изысканности и утончённости",
+    "latinName": ""
+  },
+  "2142": {
+    "name": "Вьюн",
+    "info": "Вьющиеся розы, это красиво, практично и удобно.",
+    "latinName": ""
+  },
+  "2143": {
+    "name": "Большой вьюн",
+    "info": "Вьющиеся розы, это красиво, практично и удобно.",
+    "latinName": ""
+  },
+  "2144": {
+    "name": "Цветок ветреницы",
+    "info": "Этот цветок - символ любви, нежности, искренности и преданности.",
+    "latinName": ""
+  },
+  "2145": {
+    "name": "Куст ветреницы",
+    "info": "Эти цветы - символ любви, нежности, искренности и преданности.",
+    "latinName": ""
+  },
+  "2146": {
+    "name": "Пасхальное яйцо",
+    "info": "Яркое тёмно-синее пасхальное яйцо украшено крупными золотисто-жёлтыми звёздами разного размера. Благодаря глубокому синему фону и блестящим звёздам оно выглядит по-настоящему празднично и немного волшебно.",
+    "latinName": ""
+  },
+  "2147": {
+    "name": "Пасхальное яйцо",
+    "info": "Светло-бирюзовое яйцо опоясано аккуратными горизонтальными полосками оранжевого, белого и тёмно-бирюзового цвета. Простой, но очень свежий и весенний дизайн.",
+    "latinName": ""
+  },
+  "2148": {
+    "name": "Пасхальное яйцо",
+    "info": "Ярко-жёлтое яйцо покрыто крупными голубыми горошинами разного размера. Такое солнечное и радостное оформление сразу поднимает настроение.",
+    "latinName": ""
+  },
+  "2149": {
+    "name": "Пасхальное яйцо",
+    "info": "Нежно-сиреневое яйцо украшено милыми белыми цветочками с жёлтой серединкой. Дизайн очень романтичный и весенний, идеально передаёт атмосферу Пасхи.",
+    "latinName": ""
+  },
+  "2150": {
+    "name": "Пасхальное яйцо",
+    "info": "Яркое яйцо в широкие горизонтальные полосы оранжевого, жёлтого и красного цвета, дополненные рядами белых и красных точек. Очень весёлое и энергичное оформление.",
+    "latinName": ""
+  },
+  "2151": {
+    "name": "Пасхальное яйцо",
+    "info": "Оригинальное яйцо с бежево-зелёным клетчатым узором, украшенное голубыми овалами и маленькими оранжевыми точками. Дизайн выглядит уютно и по-домашнему.",
+    "latinName": ""
+  },
+  "2152": {
+    "name": "Пасхальное яйцо",
+    "info": "Светло-голубое яйцо украшено большим ярко-жёлтым цветком с оранжевой серединкой. Простой, но очень нежный и солнечный вариант, который отлично смотрится в пасхальной корзинке.",
+    "latinName": ""
+  },
+  "2153": {
+    "name": "Пасхальный кулич",
+    "info": "Классический пасхальный кулич с белой глазурью и яркой посыпкой.",
+    "latinName": ""
+  },
+  "2154": {
+    "name": "Древний камень тиранозавра",
+    "info": "Окаменелый череп доисторического ящера с оскаленными зубами и фрагментами костей, добавит аквариуму загадочную атмосферу палеонтологической находки и древних тайн.",
+    "latinName": ""
+  },
+  "2155": {
+    "name": "Древний камень трицератопса",
+    "info": "Фрагмент каменистой породы с застывшим в ней черепом рогатого динозавра и разрозненными костями станет эффектным и необычным элементом, который привнесёт в аквариум атмосферу древней палеонтологической находки.",
+    "latinName": ""
+  },
+  "2156": {
+    "name": "Древний камень динозавра",
+    "info": "Длинная фактурная каменистая плита с частично выступающими наружу окаменевшими костями и черепом древнего ящера привнесёт в аквариум атмосферу археологических раскопок и загадочной древности.",
+    "latinName": ""
+  },
+  "2157": {
+    "name": "Фигурная глыба",
+    "info": "Фигурная каменная глыба — это крупный обломок горной породы. ",
+    "latinName": ""
+  },
+  "2158": {
+    "name": "Камень с цветами",
+    "info": "На дне аквариума расположился живописный островок из ярко-зелёных водорослей и нежных жёлтых цветов, элегантно дополненный серым камнем.",
+    "latinName": ""
+  },
+  "2159": {
+    "name": "Глыба с мхом",
+    "info": "Массивный серый камень, густо поросший изумрудным мхом и окружённый пучками длинных зелёных водорослей, станет надёжным и живописным укрытием для рыб.",
+    "latinName": ""
+  },
+  "2160": {
+    "name": "Несколько глыб",
+    "info": "Группа серых скалистых глыб разного размера, покрытых пятнами ярко-зелёного мха и окружённых густой водной травой, создаёт эффект природного скалистого рельефа.",
+    "latinName": ""
+  },
+  "2161": {
+    "name": "Камень с растительностью",
+    "info": "Округлый серый валун с живописными мшистыми пятнами обрамлён пышными, раскидистыми листьями и густой травой, создавая образ тенистого уголка подводного мира.",
+    "latinName": ""
+  },
+  "2162": {
+    "name": "Глыба в тени",
+    "info": "Величественный серый утёс с глубокими трещинами, густо заросший бархатистым мхом и увенчанный тонкими травинками, гармонично дополняется у подножия пучками зелени и мелкими камнями.",
+    "latinName": ""
+  },
+  "2163": {
+    "name": "Корабль на скале",
+    "info": "Детализированные обломки корпуса, мачты и бочки на дне создают эффект настоящего кораблекрушения и станут впечатляющим центром подводного пейзажа.",
+    "latinName": ""
+  },
+  "2164": {
+    "name": "Камушек",
+    "info": "Округлый камень, густо покрытый изумрудным мхом и переплетённый извилистыми древесными корнями, привносит в аквариум естественную, лесную эстетику.",
+    "latinName": ""
+  },
+  "2165": {
+    "name": "Камень в корнях",
+    "info": "Причудливый серый валун, щедро укутанный ярко-зелёным мхом и оплетённый извилистыми корнями, с которого свешиваются изящные листья папоротника, создаёт образ настоящего тропического леса под водой.",
+    "latinName": ""
+  },
+  "2166": {
+    "name": "Череп тиранозавра",
+    "info": "Впечатляющий череп доисторического хищника, местами заросший ярким мхом и мелкими папоротниками, станет эффектным и необычным центром подводного ландшафта.",
+    "latinName": ""
+  },
+  "2167": {
+    "name": "Башня на скале",
+    "info": "Средневековая каменная башня с зубцами, уютной деревянной дверью и ступенями, живописно вписанная в скалистый склон и густо заросшая мхом и папоротниками, превратит аквариум в загадочный уголок старинного замка.",
+    "latinName": ""
+  },
+  "2168": {
+    "name": "Дерево на скале",
+    "info": "Многоярусная скалистая гряда, густо поросшая зелёным мхом и увенчанная миниатюрным деревцем с пышной кроной.",
+    "latinName": ""
+  },
+  "2169": {
+    "name": "Штурвал корабля",
+    "info": "Старинное деревянное корабельное рулевое колесо, покрытое изумрудным мхом и установленное на каменистом основании с ростками зелени, привнесёт в аквариум романтику морских странствий и атмосферу затонувшего корабля.",
+    "latinName": ""
+  },
+  "2170": {
+    "name": "Желто-зеленый коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2171": {
+    "name": "Красный коралл мозговик",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2172": {
+    "name": "Трубчатый коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2173": {
+    "name": "Розовый коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2174": {
+    "name": "Белый коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2175": {
+    "name": "Оранжевый коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2176": {
+    "name": "Коралл мозговик",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2177": {
+    "name": "Грибовидный коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2178": {
+    "name": "Морской оранжевый коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2179": {
+    "name": "Розовый грибовидный коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2180": {
+    "name": "Круглая кисть",
+    "info": "Круглая кисть",
+    "latinName": ""
+  },
+  "2181": {
+    "name": "Грубый мазок краски",
+    "info": "Грубый мазок краски",
+    "latinName": ""
+  },
+  "2182": {
+    "name": "Кисть круглым пятном",
+    "info": "Кисть круглым пятном",
+    "latinName": ""
+  },
+  "2183": {
+    "name": "Мазок краски",
+    "info": "Мазок краски",
+    "latinName": ""
+  },
+  "2184": {
+    "name": "Капля",
+    "info": "Капля",
+    "latinName": ""
+  },
+  "2185": {
+    "name": "Цветной коралл",
+    "info": "Over 6,000 species of corals are known, with up to 350 color shades in their palette.",
+    "latinName": ""
+  },
+  "2186": {
+    "name": "Зерно",
+    "info": "Кисть в форме зерна",
+    "latinName": ""
+  },
+  "2187": {
+    "name": "Зерно-Градиент",
+    "info": "Кисть с прозрачным градиентом. Наложив эту кисть на простое зерно другого цвета можно получать градиент из двух цветов.",
+    "latinName": ""
+  },
+  "2188": {
+    "name": "Круглый градиент",
+    "info": "Кисть с прозрачным градиентом.",
+    "latinName": ""
+  },
+  "2189": {
+    "name": "Линия",
+    "info": "Кисть в форме прямого отрезка.",
+    "latinName": ""
+  },
+  "2190": {
+    "name": "Дуга",
+    "info": "Кисть в форме изогнутой дуги.",
+    "latinName": ""
+  },
+  "2191": {
+    "name": "Ведьма на метле",
+    "info": "Ведьма летит на шабаш",
+    "latinName": ""
+  },
+  "2192": {
+    "name": "Луна",
+    "info": "Луна, дарующая силу полнолуния и усиливающая магические способности в ночное врем",
+    "latinName": ""
+  },
+  "2193": {
+    "name": "Зловещая улыбка",
+    "info": "Зловещая улыбка — тыквенный амулет, что в Хэллоуин исполняет желания, забирая взамен воспоминания.",
+    "latinName": ""
+  },
+  "4000": {
+    "name": "SimpleDebug",
+    "info": "bg00",
+    "latinName": ""
+  },
+  "4001": {
+    "name": "Deep water rocks",
+    "info": "bg02",
+    "latinName": ""
+  },
+  "4002": {
+    "name": "Forgotten era",
+    "info": "Возможно это был последний трицератопс на земле.",
+    "latinName": ""
+  },
+  "4003": {
+    "name": "Head in the mud",
+    "info": "Она лежит в пруду уже давно, покрыта мхом, но ей уж все равно.",
+    "latinName": ""
+  },
+  "4004": {
+    "name": "Cloudy pre",
+    "info": "Болотистый фон с плохой видимостью, но за то смотрится весьма атмосферно.",
+    "latinName": ""
+  },
+  "4005": {
+    "name": "Hunter in ambush",
+    "info": "Живет в норе мурена, сунь палец - съест мгновенно.",
+    "latinName": ""
+  },
+  "4006": {
+    "name": "Lost watch",
+    "info": "Кто-то потерял в пруду часы. До сих пор отсчитывают дни.",
+    "latinName": ""
+  },
+  "4007": {
+    "name": "Fog n snags",
+    "info": "Ночной озерный фон. Хорошая основа для биотопного аквариума.",
+    "latinName": ""
+  },
+  "4008": {
+    "name": "Flooded Forest",
+    "info": "Лес затопило. Теперь в этом лесу вместо зайчиков живут рыбы.",
+    "latinName": ""
+  },
+  "4009": {
+    "name": "Vegetable World",
+    "info": "Грунт с живыми растениями.",
+    "latinName": ""
+  },
+  "4010": {
+    "name": "I want to believe",
+    "info": "Хочу верить...",
+    "latinName": ""
+  },
+  "4011": {
+    "name": "On the seabed",
+    "info": "Морской грот на глубине.",
+    "latinName": ""
+  },
+  "4012": {
+    "name": "Wrecked ship",
+    "info": "Когда-то этот корабль бороздил просторы морей и океанов.",
+    "latinName": ""
+  },
+  "4013": {
+    "name": "White pebbles",
+    "info": "Простой фон с белой галькой.",
+    "latinName": ""
+  },
+  "4014": {
+    "name": "Bottom sand",
+    "info": "Песочная заря.",
+    "latinName": ""
+  },
+  "4015": {
+    "name": "Dark rocks",
+    "info": "На глубине темно и холодно. Впрочем то, что и нужно глубоководным рыбам.",
+    "latinName": ""
+  },
+  "4016": {
+    "name": "Sea world",
+    "info": "",
+    "latinName": ""
+  },
+  "4017": {
+    "name": "Bear skull",
+    "info": "Этот медведь любил ловить рыбу, а теперь рыбы любят его.",
+    "latinName": ""
+  },
+  "4018": {
+    "name": "Green spaces",
+    "info": "Простой фон с небольшой растительностью.",
+    "latinName": ""
+  },
+  "4019": {
+    "name": "Stone relief",
+    "info": "Каменный рельеф.",
+    "latinName": ""
+  },
+  "4020": {
+    "name": "Colored pebbles",
+    "info": "Цветная галька. Минимализм сочетающийся с разнообразием.",
+    "latinName": ""
+  },
+  "4021": {
+    "name": "Arctic",
+    "info": "Когда забыл разморозить холодильник.",
+    "latinName": ""
+  },
+  "4022": {
+    "name": "Green world",
+    "info": "Рыбам уютно среди живых растений.",
+    "latinName": ""
+  },
+  "4023": {
+    "name": "Deep ocean",
+    "info": "",
+    "latinName": ""
+  },
+  "4024": {
+    "name": "Forgotten portal",
+    "info": "",
+    "latinName": ""
+  },
+  "4025": {
+    "name": "Green grass field",
+    "info": "",
+    "latinName": ""
+  },
+  "4026": {
+    "name": "Zen garden",
+    "info": "",
+    "latinName": ""
+  },
+  "4027": {
+    "name": "Dead pirate",
+    "info": "Курение убивает.",
+    "latinName": ""
+  },
+  "4028": {
+    "name": "Magick forest",
+    "info": "Сон Кастанеды",
+    "latinName": ""
+  },
+  "4029": {
+    "name": "Empty Tank",
+    "info": "Пересадка",
+    "latinName": ""
+  },
+  "4030": {
+    "name": "Monochrome pebbles",
+    "info": "Камушки",
+    "latinName": ""
+  },
+  "4031": {
+    "name": "Magic cave",
+    "info": "Пещера",
+    "latinName": ""
+  },
+  "4032": {
+    "name": "Blue background",
+    "info": "Синие камушки",
+    "latinName": ""
+  },
+  "4033": {
+    "name": "Grassy clearing",
+    "info": "",
+    "latinName": ""
+  },
+  "4034": {
+    "name": "Abyss",
+    "info": "It's dark and cold in the depths. However, this is what deep-sea fish need.",
+    "latinName": ""
+  },
+  "4035": {
+    "name": "Cold ocean",
+    "info": "Холодное дно океана.",
+    "latinName": ""
+  },
+  "4036": {
+    "name": "Orange background",
+    "info": "Оранжевые камушки",
+    "latinName": ""
+  },
+  "4037": {
+    "name": "Green background",
+    "info": "Зеленые камушки",
+    "latinName": ""
+  },
+  "4038": {
+    "name": "Simple background",
+    "info": "камушки",
+    "latinName": ""
+  },
+  "4039": {
+    "name": "Green Pond",
+    "info": "A pond inhabited by a pike",
+    "latinName": ""
+  },
+  "4040": {
+    "name": "Жуткий лес",
+    "info": "В этом лесу даже деревья выглядят так, будто видели нечто ужасное. Местное привидение, впрочем, явно заждалось компании и с надеждой кружит между скрюченными стволами.",
+    "latinName": ""
+  },
+  "4041": {
+    "name": "Северная вьюга",
+    "info": "Небо и земля слились в одно сплошное белое полотно, прошитое стальными нитями метели. Мир исчез, растворившись в хаотичном танце ледяных игл.",
+    "latinName": ""
+  },
+  "4042": {
+    "name": "Радостная зима",
+    "info": "Выпал первый снег.  Пушистые хлопья медленно кружат, укутывая мир в безмолвие.",
+    "latinName": ""
+  },
+  "4043": {
+    "name": "Atlantis",
+    "info": "Атлантида",
+    "latinName": ""
+  },
+  "4044": {
+    "name": "Sanded Hearts",
+    "info": "Сердечный пляж.",
+    "latinName": ""
+  },
+  "4045": {
+    "name": "Песочный фон",
+    "info": "Песчаный уголок",
+    "latinName": ""
+  },
+  "4046": {
+    "name": "Песчаный просторы",
+    "info": "Бета тест. Есть явные недоработки, фон еще будет допилен.",
+    "latinName": ""
+  },
+  "4047": {
+    "name": "Лучезарные глубины",
+    "info": "Если вы видите этот фон в бете, значит Николай опять залил его не глядя.",
+    "latinName": ""
+  },
+  "5122": {
+    "name": "Pills Size Plus",
+    "info": "Увеличивают размер рыбок и питомцев. Максимальное увеличение - в два раза. Не действуют на мальков. Чтобы использовать пилюлю, кликните на рыбку, затем на соответствующую кнопку."
+  },
+  "5123": {
+    "name": "Pills Size Minus",
+    "info": "Уменьшают размер рыбок и питомцев. Максимальное уменьшение - в два раза. Не действуют на мальков. Чтобы использовать пилюлю, кликните на рыбку, затем на соответствующую кнопку."
+  },
+  "5124": {
+    "name": "Renewal Pills",
+    "info": "Эта пилюля продлевает активность уникальных функций вашего аквариумного питомца на дополнительные 7 дней. Чтобы использовать пилюлю, кликните на питомца, затем на соответствующую кнопку."
+  },
+  "5125": {
+    "name": "Pills Grow 1 day",
+    "info": "Эта пилюля делает рыбку или питомца старше на 24 часа"
+  },
+  "5127": {
+    "name": "Turbo food",
+    "info": "Это улучшение повышает эффективность вашей банки корма, увеличивая количество крошек с 3 до 6 за каждый клик, в течении 7 дней. Просто купите его в магазине — и кормёжка станет вдвое продуктивнее!"
+  }
+}

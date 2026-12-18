@@ -1,0 +1,295 @@
+{
+  "source": "Public Aquaworld 2 Unity WebGL data.unity3d",
+  "sourceSha256": "94b9e4657812905ba3515b5833250c25f8d697d6bf1592d59ec8fc81eff05b85",
+  "attribution": "Aquaworld 2 / Gladiators Software",
+  "textures": [
+    {
+      "name": "mode1arrow",
+      "file": "mode1arrow.png",
+      "width": 256,
+      "height": 256,
+      "sourceFile": "sharedassets1.assets",
+      "pathId": 5,
+      "sha256": "4d27c84ea1e183cc323e5cc233e5e4c148280a058e3252c82321c278b0bdd3ce"
+    },
+    {
+      "name": "mode5feed",
+      "file": "mode5feed.png",
+      "width": 256,
+      "height": 256,
+      "sourceFile": "sharedassets1.assets",
+      "pathId": 4,
+      "sha256": "800d331c862bb09d84bc61b6ae702477cb9466476946130f0eb501a47d20a980"
+    },
+    {
+      "name": "mode3catch",
+      "file": "mode3catch.png",
+      "width": 256,
+      "height": 256,
+      "sourceFile": "sharedassets1.assets",
+      "pathId": 6,
+      "sha256": "97dcb7ccc6de553204b521273bee04704817bc36bff790204c07ded3f011eaed"
+    },
+    {
+      "name": "mode4sponge",
+      "file": "mode4sponge.png",
+      "width": 256,
+      "height": 256,
+      "sourceFile": "sharedassets1.assets",
+      "pathId": 13,
+      "sha256": "7bfdce2c895c79451c1556839173a94f52c04f9d5634065b47a6fcb4881f260c"
+    },
+    {
+      "name": "btn_shop",
+      "file": "btn_shop.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 236,
+      "sha256": "ad3b5ec7f21fda0981a44a32dd3b0f6adebbcd5d519b72cb4d82a2ab875e2a60"
+    },
+    {
+      "name": "btn_feed",
+      "file": "btn_feed.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 249,
+      "sha256": "176f0e549cbf7b6327b148ff808e2a24d3db203eb9f6c4871a0ed4289fa2f5ce"
+    },
+    {
+      "name": "btn_catch",
+      "file": "btn_catch.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 261,
+      "sha256": "69605b63449aba19f29fb9e4bf9054aa5669467f346d1509c47fcc020e74bd24"
+    },
+    {
+      "name": "btn_chest",
+      "file": "btn_chest.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 70,
+      "sha256": "17283261ed4f5b2a7be77c69205b67b54d966d01db55bb3ee9b0db988426c3f8"
+    },
+    {
+      "name": "btn_gift",
+      "file": "btn_gift.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 227,
+      "sha256": "5c715ec24ed352790c608b90aad3e48d8f524443057c520f189806b8126d703c"
+    },
+    {
+      "name": "camera_icon",
+      "file": "camera_icon.png",
+      "width": 148,
+      "height": 148,
+      "sourceFile": "resources.assets",
+      "pathId": 207,
+      "sha256": "a0730522d0eb8490a1599837771dac5d2fdc999734bada6cbe43fbefa75f069e"
+    },
+    {
+      "name": "camera_icon_hl",
+      "file": "camera_icon_hl.png",
+      "width": 148,
+      "height": 148,
+      "sourceFile": "resources.assets",
+      "pathId": 184,
+      "sha256": "a79596b00af146a370ae3aa40441d85df646dd8db4da3c0c53beb16107fad2b0"
+    },
+    {
+      "name": "Icon_GearWheels",
+      "file": "Icon_GearWheels.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "resources.assets",
+      "pathId": 263,
+      "sha256": "a82f6af29b8713edada7652053ed55322e8db011e49604cf5b639a0a3a604011"
+    },
+    {
+      "name": "Icon_GearWheels_hl",
+      "file": "Icon_GearWheels_hl.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "resources.assets",
+      "pathId": 66,
+      "sha256": "48d8fc33837afebf23684d672ae5dec2ec5552d65204b7b14d30e62fe9f0fc51"
+    },
+    {
+      "name": "fullscreen",
+      "file": "fullscreen.png",
+      "width": 224,
+      "height": 224,
+      "sourceFile": "resources.assets",
+      "pathId": 169,
+      "sha256": "a797cdee79ae7f73184f1c4fcc5a31e4611d073f038d66fd81b98fae80048af2"
+    },
+    {
+      "name": "fullscreen_off",
+      "file": "fullscreen_off.png",
+      "width": 224,
+      "height": 224,
+      "sourceFile": "resources.assets",
+      "pathId": 219,
+      "sha256": "a2b24f90a15fb6d0072688783238e6356291341e3cc330b9ba5eff5646bbdace"
+    },
+    {
+      "name": "price_coins",
+      "file": "price_coins.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "resources.assets",
+      "pathId": 270,
+      "sha256": "c0225e9e95d8ab7c559ae1e1b24d58acab4fa6c9fa7221aefeed7f324404393f"
+    },
+    {
+      "name": "price_diamond",
+      "file": "price_diamond.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "resources.assets",
+      "pathId": 47,
+      "sha256": "074b5ae3bd3997ecc9cebb7152f27387400f997e8f1034bb47b9c64717b686f0"
+    },
+    {
+      "name": "xpstar_icon",
+      "file": "xpstar_icon.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "resources.assets",
+      "pathId": 125,
+      "sha256": "7326ce1b41e8c6d3c15a972ed02b1c5b3848a61957db5f82d61528a9c38f91e2"
+    },
+    {
+      "name": "dice_icon",
+      "file": "dice_icon.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "resources.assets",
+      "pathId": 196,
+      "sha256": "7f4b0afd7bcf601748b18286d2645295eb4b12f7ccab26856ca8454e9e9a2a36"
+    },
+    {
+      "name": "dice_icon_hl",
+      "file": "dice_icon_hl.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "resources.assets",
+      "pathId": 105,
+      "sha256": "c812f4ffe8501bc0d31375dbd77a268e4f9f71b9acfd965fdac2a7c42f4fb629"
+    },
+    {
+      "name": "cup1",
+      "file": "cup1.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "resources.assets",
+      "pathId": 78,
+      "sha256": "15b9f1d8c0943dc55c08595c55335df98f6aec7d74862895228bcc76d1921a08"
+    },
+    {
+      "name": "btn_pill",
+      "file": "btn_pill.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 80,
+      "sha256": "100040b5155847fe3a2cddb37e929c46ea7ca846d6f446aa78af28ddd2defb89"
+    },
+    {
+      "name": "Icon_PictoIcon_Close01",
+      "file": "Icon_PictoIcon_Close01.png",
+      "width": 49,
+      "height": 53,
+      "sourceFile": "resources.assets",
+      "pathId": 136,
+      "sha256": "a6cacf1f49c816f8ff882075fc6bbecdb9155322109ac427d13d541cd3cc5a0f"
+    },
+    {
+      "name": "button_info_blue",
+      "file": "button_info_blue.png",
+      "width": 63,
+      "height": 70,
+      "sourceFile": "resources.assets",
+      "pathId": 212,
+      "sha256": "4b64b9643e22402386a830b2e74fa290e1fd9f39084948ab6836c5436b74b2c4"
+    },
+    {
+      "name": "adm",
+      "file": "adm.png",
+      "width": 96,
+      "height": 96,
+      "sourceFile": "sharedassets2.assets",
+      "pathId": 3,
+      "sha256": "d5ce604e9d038f84edbbd30b53fc2cf09bfbaf956247d3e49eeb59b16aa4e096"
+    },
+    {
+      "name": "btn_cw",
+      "file": "btn_cw.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 190,
+      "sha256": "db1860acfa8695be195e5ce4e29966f04a9c99c492686e8dec33190f0d338fc4"
+    },
+    {
+      "name": "btn_ccw",
+      "file": "btn_ccw.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 260,
+      "sha256": "a6c61c228d02ba4b0b6348f780accb1701e5439e874f1e6dbcf39e49d8e8c8ff"
+    },
+    {
+      "name": "btn_fishmax",
+      "file": "btn_fishmax.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 115,
+      "sha256": "1e23e9c320ea30ad5e6d6ab93fdddb61b127f7832eac0a0d36ea272d477a174f"
+    },
+    {
+      "name": "btn_fishmin",
+      "file": "btn_fishmin.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 60,
+      "sha256": "98be8e8d26186a0f887f16cac6f91bc0fa04952452b012845762c38497accccd"
+    },
+    {
+      "name": "btn_bring",
+      "file": "btn_bring.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "resources.assets",
+      "pathId": 174,
+      "sha256": "4ebc8f73a3f6c5c9cba153a3b8202bbb5a0c656d5faabdb79098604349555613"
+    },
+    {
+      "name": "btn_clock02",
+      "file": "btn_clock02.png",
+      "width": 64,
+      "height": 64,
+      "sourceFile": "sharedassets1.assets",
+      "pathId": 9,
+      "sha256": "4fad69f4fbf74855732e4ff14eaee68d51796eafdb4ef881c513204bf18bc4e9"
+    },
+    {
+      "name": "round_list",
+      "file": "round_list.png",
+      "width": 128,
+      "height": 128,
+      "sourceFile": "sharedassets5.assets",
+      "pathId": 10,
+      "sha256": "f774d0cf9cd06685f7cfe713a6b9ab3c5d0865814a193681b08290b24c36847e"
+    }
+  ]
+}

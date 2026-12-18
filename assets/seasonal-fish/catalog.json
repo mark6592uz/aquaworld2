@@ -1,0 +1,830 @@
+[
+  {
+    "id": "seasonal_new-year",
+    "kind": "fish",
+    "name": "Midnight Starfin",
+    "originalName": "Midnight Starfin",
+    "info": "New Year collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "New Year",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/new-year/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/new-year/mesh.json",
+        "rig": "seasonal-fish/new-year/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/new-year/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "140",
+      "baby": "false",
+      "walk_speed": 0.24,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_valentines",
+    "kind": "fish",
+    "name": "Rosy Heartfin",
+    "originalName": "Rosy Heartfin",
+    "info": "Valentine's Day collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Valentine's Day",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/valentines/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/valentines/mesh.json",
+        "rig": "seasonal-fish/valentines/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/valentines/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "148",
+      "baby": "false",
+      "walk_speed": 0.275,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_st-patricks",
+    "kind": "fish",
+    "name": "Emerald Cloverfin",
+    "originalName": "Emerald Cloverfin",
+    "info": "St. Patrick's Day collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "St. Patrick's Day",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/st-patricks/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/st-patricks/mesh.json",
+        "rig": "seasonal-fish/st-patricks/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/st-patricks/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "156",
+      "baby": "false",
+      "walk_speed": 0.31,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_easter",
+    "kind": "fish",
+    "name": "Pastel Pearlfin",
+    "originalName": "Pastel Pearlfin",
+    "info": "Easter collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Easter",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/easter/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/easter/mesh.json",
+        "rig": "seasonal-fish/easter/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/easter/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "164",
+      "baby": "false",
+      "walk_speed": 0.345,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_spring",
+    "kind": "fish",
+    "name": "Cherry Blossomfin",
+    "originalName": "Cherry Blossomfin",
+    "info": "Spring collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Spring",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/spring/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/spring/mesh.json",
+        "rig": "seasonal-fish/spring/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/spring/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "140",
+      "baby": "false",
+      "walk_speed": 0.24,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_summer",
+    "kind": "fish",
+    "name": "Sunburst Reefin",
+    "originalName": "Sunburst Reefin",
+    "info": "Summer collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Summer",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/summer/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/summer/mesh.json",
+        "rig": "seasonal-fish/summer/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/summer/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "148",
+      "baby": "false",
+      "walk_speed": 0.275,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_canada-day",
+    "kind": "fish",
+    "name": "Ruby Maplefin",
+    "originalName": "Ruby Maplefin",
+    "info": "Canada Day collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Canada Day",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/canada-day/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/canada-day/mesh.json",
+        "rig": "seasonal-fish/canada-day/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/canada-day/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "156",
+      "baby": "false",
+      "walk_speed": 0.31,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_halloween",
+    "kind": "fish",
+    "name": "Pumpkin Moonfin",
+    "originalName": "Pumpkin Moonfin",
+    "info": "Halloween collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Halloween",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/halloween/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/halloween/mesh.json",
+        "rig": "seasonal-fish/halloween/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/halloween/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "164",
+      "baby": "false",
+      "walk_speed": 0.345,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_autumn",
+    "kind": "fish",
+    "name": "Amber Leaffin",
+    "originalName": "Amber Leaffin",
+    "info": "Autumn collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Autumn",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/autumn/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/autumn/mesh.json",
+        "rig": "seasonal-fish/autumn/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/autumn/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "140",
+      "baby": "false",
+      "walk_speed": 0.24,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_thanksgiving",
+    "kind": "fish",
+    "name": "Harvest Goldfin",
+    "originalName": "Harvest Goldfin",
+    "info": "Thanksgiving collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Thanksgiving",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/thanksgiving/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/thanksgiving/mesh.json",
+        "rig": "seasonal-fish/thanksgiving/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/thanksgiving/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "148",
+      "baby": "false",
+      "walk_speed": 0.275,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_christmas",
+    "kind": "fish",
+    "name": "Holly Ribbonfin",
+    "originalName": "Holly Ribbonfin",
+    "info": "Christmas collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Christmas",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/christmas/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/christmas/mesh.json",
+        "rig": "seasonal-fish/christmas/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/christmas/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "156",
+      "baby": "false",
+      "walk_speed": 0.31,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_winter",
+    "kind": "fish",
+    "name": "Frost Crystalfin",
+    "originalName": "Frost Crystalfin",
+    "info": "Winter collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Winter",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/winter/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/winter/mesh.json",
+        "rig": "seasonal-fish/winter/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/winter/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "164",
+      "baby": "false",
+      "walk_speed": 0.345,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_lunar-new-year",
+    "kind": "fish",
+    "name": "Jade Lanternfin",
+    "originalName": "Jade Lanternfin",
+    "info": "Lunar New Year collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Lunar New Year",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/lunar-new-year/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/lunar-new-year/mesh.json",
+        "rig": "seasonal-fish/lunar-new-year/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/lunar-new-year/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "140",
+      "baby": "false",
+      "walk_speed": 0.24,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_earth-day",
+    "kind": "fish",
+    "name": "Ocean Sproutfin",
+    "originalName": "Ocean Sproutfin",
+    "info": "Earth Day collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Earth Day",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/earth-day/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/earth-day/mesh.json",
+        "rig": "seasonal-fish/earth-day/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/earth-day/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "148",
+      "baby": "false",
+      "walk_speed": 0.275,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_diwali",
+    "kind": "fish",
+    "name": "Lotus Lightfin",
+    "originalName": "Lotus Lightfin",
+    "info": "Diwali collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Diwali",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/diwali/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/diwali/mesh.json",
+        "rig": "seasonal-fish/diwali/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/diwali/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "156",
+      "baby": "false",
+      "walk_speed": 0.31,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_hanukkah",
+    "kind": "fish",
+    "name": "Sapphire Starfin",
+    "originalName": "Sapphire Starfin",
+    "info": "Hanukkah collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Hanukkah",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/hanukkah/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/hanukkah/mesh.json",
+        "rig": "seasonal-fish/hanukkah/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/hanukkah/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "164",
+      "baby": "false",
+      "walk_speed": 0.345,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_eid",
+    "kind": "fish",
+    "name": "Crescent Pearlfin",
+    "originalName": "Crescent Pearlfin",
+    "info": "Eid collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Eid",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/eid/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/eid/mesh.json",
+        "rig": "seasonal-fish/eid/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/eid/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "140",
+      "baby": "false",
+      "walk_speed": 0.24,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  },
+  {
+    "id": "seasonal_birthday",
+    "kind": "fish",
+    "name": "Confetti Partyfin",
+    "originalName": "Confetti Partyfin",
+    "info": "Birthdays collection fish. Original 3D model with a seven-bone swimming rig, moving tail and fins.",
+    "seasonalTheme": "Birthdays",
+    "seasonalFish": true,
+    "folder": "seasonal-fish/birthday/",
+    "parts": [
+      {
+        "role": "body_aq3",
+        "mesh": "seasonal-fish/birthday/mesh.json",
+        "rig": "seasonal-fish/birthday/rig.json"
+      }
+    ],
+    "skins": [],
+    "preview": "seasonal-fish/birthday/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "148",
+      "baby": "false",
+      "walk_speed": 0.275,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.1
+    },
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "100",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 3,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": []
+  }
+]

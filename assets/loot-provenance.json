@@ -1,0 +1,311 @@
+{
+  "bundles": [
+    {
+      "name": "loot/loot-00pirate",
+      "fileName": "loot/loot-00pirate-74bce23d003494edddd3b9bfe224e603-20.bundle",
+      "bytes": 101669,
+      "sha256": "db200b7d6af29274770d30475f638aa39939fcc5dae7ae480a7bb73611cb4d15"
+    },
+    {
+      "name": "loot/loot-01bone",
+      "fileName": "loot/loot-01bone-273bcef48230d7963936f850247fb4f3-20.bundle",
+      "bytes": 115716,
+      "sha256": "37f10d3db161d847103bd28fbb15f8169e498c135e7a0f5f677913bf31c0f183"
+    },
+    {
+      "name": "loot/loot-02fishing",
+      "fileName": "loot/loot-02fishing-3242014f5cfa43b744cd4e0c507926c5-20.bundle",
+      "bytes": 95433,
+      "sha256": "b91f37f257385d3d48554b3371033fc47a9c10b6877b06abd759399a3ae491ea"
+    },
+    {
+      "name": "loot/loot-03magick",
+      "fileName": "loot/loot-03magick-62b2f96908b5fb98e06073bf146cf3cf-20.bundle",
+      "bytes": 133955,
+      "sha256": "d754bae46db13748a4883776c61b7f9b0eefa5f24c7683381e0459eab9822da5"
+    },
+    {
+      "name": "loot/loot-04rasberry",
+      "fileName": "loot/loot-04rasberry-700d6fcdcda693909b4566d7d4d44706-20.bundle",
+      "bytes": 140498,
+      "sha256": "eac41087347b85e1f32267fc6255873744ac8a12f0c18b8e5e19df0938a5c439"
+    },
+    {
+      "name": "loot/loot-05blacksmith",
+      "fileName": "loot/loot-05blacksmith-a245f99e42c27c07c62458e214296fb7-20.bundle",
+      "bytes": 105455,
+      "sha256": "65718907f2221116b00d3c03f3caef595f3cc526925047736e4bd796f9d2621a"
+    },
+    {
+      "name": "loot/loot-06flowers",
+      "fileName": "loot/loot-06flowers-9086d8f8749fc99739bde4448bd516d6-20.bundle",
+      "bytes": 147258,
+      "sha256": "70a8e4a40ee31b298e7e8dd792fc72e7d1a46ffcbc7e6309604d1f5c7c26046b"
+    },
+    {
+      "name": "loot/loot-07jewels",
+      "fileName": "loot/loot-07jewels-508a8ae0f4c5dc36145f3dfe53a4d0c8-20.bundle",
+      "bytes": 127157,
+      "sha256": "c2b974a5c9d4c70508704915169573d672f0379c4fcb28eafa48516ea5094c7f"
+    },
+    {
+      "name": "loot/loot-08elexirs",
+      "fileName": "loot/loot-08elexirs-0a61c0d33b9b47525c978f40799931d1-20.bundle",
+      "bytes": 130761,
+      "sha256": "5100f9720430a95355767ca183850419502505823ce2901862e8d414ff6e9619"
+    },
+    {
+      "name": "loot/loot-09gems",
+      "fileName": "loot/loot-09gems-e8477463cdbcbf2df09b37627c4e40f0-20.bundle",
+      "bytes": 117166,
+      "sha256": "8bc525ecbc34982b236aba37423c23258c1e03aab3e02b4cdaadffffb02aa93e"
+    },
+    {
+      "name": "loot/loot-10sea",
+      "fileName": "loot/loot-10sea-be5ac719ef2ebb0cc1da6837ece9cfad-20.bundle",
+      "bytes": 114932,
+      "sha256": "cb58fba453906d386eb84126016d0379783090756dad73298b648dfe9538d8bd"
+    },
+    {
+      "name": "loot/loot-11garden",
+      "fileName": "loot/loot-11garden-a488ddfe7dd89442bc00ac6f56ea09b7-20.bundle",
+      "bytes": 105163,
+      "sha256": "b72359335ee193957bdc7a4c0e461bb6f471b774d184673040b54ff6ff05d076"
+    },
+    {
+      "name": "loot/loot-12food",
+      "fileName": "loot/loot-12food-0e9cdabeaaf10c7642b792d6208de65f-20.bundle",
+      "bytes": 126895,
+      "sha256": "e6319a1d113f7d14437cb17df1637180833a17a04bf2a766510646c55884a4e7"
+    },
+    {
+      "name": "loot/loot-13vine",
+      "fileName": "loot/loot-13vine-e5f657ea0ffa83f2fda5f238690ca171-20.bundle",
+      "bytes": 105234,
+      "sha256": "90fc5d5c19c98c01792c194d6e700255542ad62f20a966f927b086323bb81082"
+    },
+    {
+      "name": "loot/loot-14woodencutter",
+      "fileName": "loot/loot-14woodencutter-e805008de10589eae0adc0b741ef7470-20.bundle",
+      "bytes": 115354,
+      "sha256": "4a686860f8a623028f1117d0baa8779e8bfc47eb1134f4e22e448918e25ffd3f"
+    },
+    {
+      "name": "loot/loot-15mage",
+      "fileName": "loot/loot-15mage-0bbcf84b34c5bf555800173249137e8f-20.bundle",
+      "bytes": 146989,
+      "sha256": "1236565631795b2e9ab5906c3401625ffef6ddf092f0da974bbb76ea10361370"
+    },
+    {
+      "name": "loot/loot-16mushroom",
+      "fileName": "loot/loot-16mushroom-2e72b38080770cf7f57dfc5737efd3bd-20.bundle",
+      "bytes": 126591,
+      "sha256": "5f73885b5998c6b8daa2939ef16e7a93054f3f9952320f7fe14b1a06be4dddbb"
+    },
+    {
+      "name": "loot/loot-17mine",
+      "fileName": "loot/loot-17mine-28ea8ded7899e17140809ff5b0c06c79-20.bundle",
+      "bytes": 118300,
+      "sha256": "f84e38b7d35b64e2488262c427bb03026f8aab2da55527d0e59fc80173aa1010"
+    },
+    {
+      "name": "loot/loot-18survival",
+      "fileName": "loot/loot-18survival-176302c2248150467fb13c815f06c8b4-20.bundle",
+      "bytes": 136530,
+      "sha256": "e537dfe463244f885648e234b69f1a9a4ee58a812062f01a984bfe16a8f75466"
+    },
+    {
+      "name": "loot/loot-19runes",
+      "fileName": "loot/loot-19runes-1ce35041010b285efef5d22c69981638-20.bundle",
+      "bytes": 128766,
+      "sha256": "6c9ce529fd39420860f5e2e580135d6d3e76586359404d90b4c72ef7db21223d"
+    },
+    {
+      "name": "loot/loot-20books",
+      "fileName": "loot/loot-20books-d71574b64539a2e5de2912d7b31d2f8a-20.bundle",
+      "bytes": 134533,
+      "sha256": "de3533a8cbdd842e6b2693c9368809c216a826cc3fd03b729ad37ae2a4453c23"
+    },
+    {
+      "name": "loot/loot-21rip",
+      "fileName": "loot/loot-21rip-613db89acc243da493ded38071095c1f-20.bundle",
+      "bytes": 124198,
+      "sha256": "ac99213a36a28288d09ebc000729d319d93a74cf974329501508660722704571"
+    },
+    {
+      "name": "loot/loot-22warrior",
+      "fileName": "loot/loot-22warrior-fac3bb10e367df98cca2e75dfd60d870-20.bundle",
+      "bytes": 119042,
+      "sha256": "ae6c4f0403bf99fff2d46cc7126e174a251e7ecabb289cd92f622ef73ace3cbd"
+    },
+    {
+      "name": "loot/loot-23skulls",
+      "fileName": "loot/loot-23skulls-bb63cccad59167f67d51b8c858672672-20.bundle",
+      "bytes": 120209,
+      "sha256": "379645634c1cfb88d0eced375de4f3d33b531e181735a91401b390f573746790"
+    },
+    {
+      "name": "loot/loot-24vegetable",
+      "fileName": "loot/loot-24vegetable-776ae69e17df5117e8f5e2e2f241c761-20.bundle",
+      "bytes": 130040,
+      "sha256": "58cda70d655191aec74e854d67c09a1b1a66f992e335afa1f681f90ae928efe1"
+    },
+    {
+      "name": "loot/loot-25alchimics",
+      "fileName": "loot/loot-25alchimics-7582634f9ed0c4fe3b5c33aa77c63b7a-20.bundle",
+      "bytes": 120651,
+      "sha256": "8f9bad204d7396507a76130836553856143ad0fd9651913e764a21f794ace7dc"
+    },
+    {
+      "name": "loot/loot-26thunter",
+      "fileName": "loot/loot-26thunter-e4294567cece7a634e4837bdcda5b83d-20.bundle",
+      "bytes": 128400,
+      "sha256": "6a8dbce8baf32939bd0d82da93bed07151123b0320d303749c896186d544493c"
+    },
+    {
+      "name": "loot/loot-27witch",
+      "fileName": "loot/loot-27witch-835904803a92031d9e5550febb520edf-20.bundle",
+      "bytes": 125828,
+      "sha256": "f8f53e9a016a16f3a5276a6e98740c8de519c402eddd58093d3b1dd931ec5524"
+    },
+    {
+      "name": "loot/loot-28poison",
+      "fileName": "loot/loot-28poison-69690d10bd0f1e74efdb38e3e41cb59d-20.bundle",
+      "bytes": 110079,
+      "sha256": "7321d7bb4318b01bf7e117650de68d935809e61bee2fc0f31116453913093ca0"
+    },
+    {
+      "name": "loot/loot-29king",
+      "fileName": "loot/loot-29king-2457de2815bdc483aca71ef46c64d1e2-20.bundle",
+      "bytes": 106707,
+      "sha256": "f9b8a273e5abb62258b0c4f5ac54be2890cc603f0dfee93b767ef59ff7985406"
+    },
+    {
+      "name": "loot/loot-30magick",
+      "fileName": "loot/loot-30magick-556f15ce1e0a7bc4a21c357b01ee76c3-20.bundle",
+      "bytes": 137380,
+      "sha256": "06cd1f7a59e4a50aabaefdc9941551890d7b223f49a6f7a9ba21147f02a28cbc"
+    },
+    {
+      "name": "loot/loot-31alien",
+      "fileName": "loot/loot-31alien-bf9bd7dcc22790c28e296e5ae4c1d807-20.bundle",
+      "bytes": 141568,
+      "sha256": "3e806ee3244c4be87b1e6d9f2500a051c9be2cb5f249969e7d80a2bda23efb1b"
+    },
+    {
+      "name": "loot/loot-32arctic",
+      "fileName": "loot/loot-32arctic-d29aeaf174796877c022f3a8648a5b4c-20.bundle",
+      "bytes": 151830,
+      "sha256": "eec89c7ebc77a8ce364ed5605c54d49ebfc5808e6d9fb24cbd61a039fc952c06"
+    },
+    {
+      "name": "loot/loot-33coins",
+      "fileName": "loot/loot-33coins-1d1ba58cdb40f9e76bd4187c65210c41-20.bundle",
+      "bytes": 147149,
+      "sha256": "ffffe8b71f57098ec4d9f7a2c9b4e4c113560e73cbdda8715cc888a99a9bd7fe"
+    },
+    {
+      "name": "loot/loot-34feathers",
+      "fileName": "loot/loot-34feathers-3f2042be37ab39257ee3770ed9577a6f-20.bundle",
+      "bytes": 151238,
+      "sha256": "45fb1823465efec9941b641109625f586f4d6d3458b3b56ddc6ea893d7228040"
+    },
+    {
+      "name": "loot/loot-35spiders",
+      "fileName": "loot/loot-35spiders-b56e99f1342ff3f31df29feee427bf2a-20.bundle",
+      "bytes": 130852,
+      "sha256": "07f24fddb69383c2eaef430ed943acca9bb0d0470778023a363c94bddb540a70"
+    },
+    {
+      "name": "loot/loot-36wings",
+      "fileName": "loot/loot-36wings-0cd09d2885a1c9e0fa3f7ba893a5ab68-20.bundle",
+      "bytes": 159842,
+      "sha256": "a207e3b0b4ec20b289733748b91a0f7b31ccbd1b2f6de1bd9bc2f7b1914e2b81"
+    },
+    {
+      "name": "loot/loot-37dragon",
+      "fileName": "loot/loot-37dragon-019a31a8dd915ac1751348c648e96a46-20.bundle",
+      "bytes": 122473,
+      "sha256": "766b98b54affb835bf52f46b43f055091c88a8d23cb4d1c9a7d4d0272b8ae093"
+    },
+    {
+      "name": "loot/loot-38botan",
+      "fileName": "loot/loot-38botan-c675cbda715bc2e023cf76bee3547789-20.bundle",
+      "bytes": 126502,
+      "sha256": "b82acb38abc606dbc41cede3c7714670294eff966f84e0ccd1e1168e685dfddf"
+    },
+    {
+      "name": "loot/loot-39eyes",
+      "fileName": "loot/loot-39eyes-c0321bc5867b48f42c6c281e27286e4a-20.bundle",
+      "bytes": 147010,
+      "sha256": "27dbe4682381dfc1243f4ba8e6a8f858c172530b8611452b8920ba568db43b89"
+    },
+    {
+      "name": "loot/loot-40dama",
+      "fileName": "loot/loot-40dama-5f424975adfd8014e3b8952833c221cf-20.bundle",
+      "bytes": 123697,
+      "sha256": "b54947ef818ebe6b9896b2033eac93c3e231ed894ca6789ff3e87978b8a46bb1"
+    },
+    {
+      "name": "loot/loot-41sweet",
+      "fileName": "loot/loot-41sweet-ecc801b24cea089a86a7c91016e4a875-20.bundle",
+      "bytes": 103343,
+      "sha256": "774fadd9e7d8a6dd1fd79b0ecc0cda8038a29b5c1a31cae2081cc71a755c480a"
+    },
+    {
+      "name": "loot/loot-42fast",
+      "fileName": "loot/loot-42fast-e113449461a8a6d46369992098c5cfb8-20.bundle",
+      "bytes": 127035,
+      "sha256": "1a3a21f45dd25dbf7d9ebf586c78a13c38da4110e35e2be1a0bbb5c8b0209b27"
+    },
+    {
+      "name": "loot/loot-43gold",
+      "fileName": "loot/loot-43gold-ddfb544e6320264b4b14ba81e58ee60a-20.bundle",
+      "bytes": 124444,
+      "sha256": "17bc4f115adf623371be0be42b43eb405a1227b9636cef29eaa41a0701190ae6"
+    },
+    {
+      "name": "loot/loot-44halloween",
+      "fileName": "loot/loot-44halloween-500d1b9e2c319bc71c101a84e5ccd9ce-20.bundle",
+      "bytes": 152310,
+      "sha256": "2b80b58bf5265ef4cc76b1f6ca83a8c3e969e9451d47f758d5211942425b8b42"
+    },
+    {
+      "name": "loot/loot-45meat",
+      "fileName": "loot/loot-45meat-8bbf7ccdb06875ed10ba73024e4f0616-20.bundle",
+      "bytes": 114953,
+      "sha256": "a45e487c3d23837363fce6ff2abf3385e517a09db22e34ceed678e7ac1801fa4"
+    },
+    {
+      "name": "loot/loot-46fruit",
+      "fileName": "loot/loot-46fruit-fcb38e7b551a9b3cf781e66f8d862e91-20.bundle",
+      "bytes": 133663,
+      "sha256": "80127398f7e77f5c8982f3e307ff191a92a839d506b61c78347b41001e4fdbbe"
+    },
+    {
+      "name": "loot/loot-47seed",
+      "fileName": "loot/loot-47seed-ac7972d93d18295e9eb0b9925ee8311e-20.bundle",
+      "bytes": 132297,
+      "sha256": "6b71c4a4ec3c5a3be55c91adb88febf9983f8d7a94d5720899ff935fd173f67d"
+    },
+    {
+      "name": "loot/loot-48aid",
+      "fileName": "loot/loot-48aid-7f09003f584b5c7dd600f0e9bf964162-20.bundle",
+      "bytes": 108502,
+      "sha256": "27e69e38bc9060f29668654aa6771a1c8bffac0166d7445e207ba7fe53843713"
+    },
+    {
+      "name": "loot/loot-49mermaid",
+      "fileName": "loot/loot-49mermaid-c9ee7ded76a021d6ff51221019e6e8d5-20.bundle",
+      "bytes": 133311,
+      "sha256": "16a3c69b83a4c0e964bac823f9ddd03215c2e4be56de30939c58371822c110c3"
+    },
+    {
+      "name": "loot/loot-50beach",
+      "fileName": "loot/loot-50beach-dd3de2bc762becaf69fb53d5530fd017-20.bundle",
+      "bytes": 132350,
+      "sha256": "d69b0e421fefedc5bdddf32261a1cf54fa2f345785cf78e77b9d4cbcf767abb2"
+    }
+  ],
+  "images": 256
+}

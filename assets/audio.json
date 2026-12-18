@@ -1,0 +1,45 @@
+{
+  "music": [
+    {
+      "id": "0",
+      "label": "Aquaworld 2 · Track 1",
+      "src": "music/Aqua2Track00.mp3"
+    },
+    {
+      "id": "1",
+      "label": "Aquaworld 2 · Track 2",
+      "src": "music/Aqua2Track01.mp3"
+    },
+    {
+      "id": "2",
+      "label": "Aquaworld 2 · Track 3",
+      "src": "music/Aqua2Track02.mp3"
+    },
+    {
+      "id": "3",
+      "label": "Aquaworld 2 · Track 4",
+      "src": "music/Aqua2Track03.mp3"
+    },
+    {
+      "id": "4",
+      "label": "Aquaworld 2 · Track 5",
+      "src": "music/Aqua2Track04.mp3"
+    },
+    {
+      "id": "5",
+      "label": "Aquaworld 2 · Track 6",
+      "src": "music/Aqua2Track05.mp3"
+    }
+  ],
+  "effects": {
+    "button_click1": "sound/click01.mp3",
+    "button_click2": "sound/click02.mp3",
+    "button_click3": "sound/click03.mp3",
+    "glass_hit": "sound/glass.mp3",
+    "magic": "sound/magic.mp3",
+    "bubble_pop": "sound/pop.mp3",
+    "bubble_pop2": "sound/pop2.mp3",
+    "camera": "sound/camera_click.mp3",
+    "sell": "sound/item_sell.mp3"
+  }
+}

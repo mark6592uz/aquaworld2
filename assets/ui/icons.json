@@ -1,0 +1,122 @@
+{
+  "wheel": [
+    "tank/fortune.png",
+    "tank/fortune_hl.png",
+    "tank/fortune_press.png"
+  ],
+  "pointer": [
+    "tank/pointer.png",
+    "ui/tank/pointer_hl.png",
+    "ui/tank/pointer_press.png"
+  ],
+  "food": [
+    "lang/eng/food01.png",
+    "lang/eng/food02.png",
+    "lang/eng/food03.png"
+  ],
+  "net": [
+    "tank/sell.png",
+    "ui/tank/sell_hl.png",
+    "ui/tank/sell_pressed.png"
+  ],
+  "shop": [
+    "tank/shop.png",
+    "ui/tank/shop_hl.png",
+    "ui/tank/shop_pressed.png"
+  ],
+  "chest": [
+    "tank/bag.png",
+    "ui/tank/bag_hl.png",
+    "ui/tank/bag_pressed.png"
+  ],
+  "gift": [
+    "tank/gift.png",
+    "ui/tank/gift_hl.png",
+    "ui/tank/gift_pressed.png"
+  ],
+  "fullscreen": [
+    "tank/fs.png",
+    "tank/fs_hl.png",
+    "tank/fs_pressed.png"
+  ],
+  "sound": [
+    "tank/music_on.png",
+    "tank/music_on_hl.png",
+    "tank/music_on_press.png"
+  ],
+  "camera": [
+    "tank/shot.png",
+    "tank/shot_hl.png",
+    "tank/shot_pressed.png"
+  ],
+  "trophy": [
+    "tank/ach.png",
+    "tank/ach_hl.png",
+    "tank/ach_pressed.png"
+  ],
+  "clean": [
+    "dirt/sponge.png",
+    "dirt/sponge.png",
+    "dirt/sponge.png"
+  ],
+  "settings": [
+    "tank/tools.png",
+    "tank/tools_hl.png",
+    "tank/tools_pressed.png"
+  ],
+  "help": [
+    "tank/help.png",
+    "tank/help_hl.png",
+    "tank/help_press.png"
+  ],
+  "admin": [
+    "icons/private48.png",
+    "icons/private48.png",
+    "icons/private48.png"
+  ],
+  "bank": [
+    "icons/coin.png",
+    "icons/coin.png",
+    "icons/coin.png"
+  ],
+  "star": [
+    "icons/star_64.png",
+    "icons/star_64.png",
+    "icons/star_64.png"
+  ],
+  "close": [
+    "shop/btn_close_off.png",
+    "shop/btn_close_on.png",
+    "shop/btn_close_on.png"
+  ],
+  "move": [
+    "ui/tank/move.png",
+    "ui/tank/move_hl.png",
+    "ui/tank/move_pressed.png"
+  ],
+  "rotate_l": [
+    "ui/tank/rotate_l.png",
+    "ui/tank/rotate_l_hl.png",
+    "ui/tank/rotate_l_pressed.png"
+  ],
+  "rotate_r": [
+    "ui/tank/rotate_r.png",
+    "ui/tank/rotate_r_hl.png",
+    "ui/tank/rotate_r_pressed.png"
+  ],
+  "scale_up": [
+    "ui/tank/scale_up.png",
+    "ui/tank/scale_up_hl.png",
+    "ui/tank/scale_up_pressed.png"
+  ],
+  "scale_dn": [
+    "ui/tank/scale_dn.png",
+    "ui/tank/scale_dn_hl.png",
+    "ui/tank/scale_dn_pressed.png"
+  ],
+  "pill": [
+    "ui/tank/pill_normal.png",
+    "ui/tank/pill_hl.png",
+    "ui/tank/pill_press.png"
+  ]
+}

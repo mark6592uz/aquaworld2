@@ -1,0 +1,60 @@
+/* Original Aquaworld 2 Unity textures. URLs are relative to this root stylesheet.
+   Keep after style.css and any foundation atlas CSS. Mapping provenance is in
+   assets/sequel-ui/provenance.json. Layout is independently reconstructed. */
+.aq2-icon{--sprite-size:36px;display:inline-block;position:relative;flex-shrink:0;width:var(--sprite-size);height:var(--sprite-size);background-position:center;background-size:contain;background-repeat:no-repeat;pointer-events:none}
+.aq2-icon::before,.aq2-icon::after{content:none!important}
+.og-button{display:grid;place-items:center;padding:0;border:0!important;background:transparent!important;box-shadow:none!important;filter:drop-shadow(0 1px 2px #00345b)}
+.og-button.square .aq2-icon{--sprite-size:48px}
+.og-button.round .aq2-icon{--sprite-size:36px}
+.og-button:hover{filter:brightness(1.15) drop-shadow(0 1px 3px #00345b)}
+.og-button:active,.og-button.active{filter:brightness(1.22) drop-shadow(0 0 4px #9eefff)}
+.og-button:active .aq2-icon{transform:translateY(1px)}
+.og-close{display:grid;place-items:center;border:0!important;background:transparent!important;font-size:0!important}
+.og-close .aq2-icon{--sprite-size:32px}
+.aq2-pointer{background-image:url('assets/sequel-ui/mode1arrow.png')}
+.aq2-food{background-image:url('assets/sequel-ui/btn_feed.png')}
+.aq2-net{background-image:url('assets/sequel-ui/btn_catch.png')}
+.aq2-shop{background-image:url('assets/sequel-ui/btn_shop.png')}
+.aq2-chest{background-image:url('assets/sequel-ui/btn_chest.png')}
+.aq2-gift{background-image:url('assets/sequel-ui/btn_gift.png')}
+.aq2-fullscreen{background-image:url('assets/sequel-ui/fullscreen.png')}
+:fullscreen .aq2-fullscreen{background-image:url('assets/sequel-ui/fullscreen_off.png')}
+.aq2-camera{background-image:url('assets/sequel-ui/camera_icon.png')}
+button:hover .aq2-camera{background-image:url('assets/sequel-ui/camera_icon_hl.png')}
+.aq2-settings{background-image:url('assets/sequel-ui/Icon_GearWheels.png')}
+button:hover .aq2-settings{background-image:url('assets/sequel-ui/Icon_GearWheels_hl.png')}
+.aq2-clean{background-image:url('assets/sequel-ui/mode4sponge.png')}
+.aq2-trophy{background-image:url('assets/sequel-ui/cup1.png')}
+.aq2-wheel{background-image:url('assets/sequel-ui/dice_icon.png')}
+button:hover .aq2-wheel{background-image:url('assets/sequel-ui/dice_icon_hl.png')}
+.aq2-updates{background-image:url('assets/sequel-ui/round_list.png')}
+.aq2-help{background-image:url('assets/sequel-ui/button_info_blue.png')}
+.aq2-admin{background-image:url('assets/sequel-ui/adm.png')}
+.aq2-bank,.aq2-coins{background-image:url('assets/sequel-ui/price_coins.png')}
+.aq2-diamond{background-image:url('assets/sequel-ui/price_diamond.png')}
+.aq2-star{background-image:url('assets/sequel-ui/xpstar_icon.png')}
+.aq2-close{background-image:url('assets/sequel-ui/Icon_PictoIcon_Close01.png')}
+.aq2-move{background-image:url('assets/sequel-ui/btn_bring.png')}
+.aq2-rotate_l{background-image:url('assets/sequel-ui/btn_ccw.png')}
+.aq2-rotate_r{background-image:url('assets/sequel-ui/btn_cw.png')}
+.aq2-scale_up{background-image:url('assets/sequel-ui/btn_fishmax.png')}
+.aq2-scale_dn{background-image:url('assets/sequel-ui/btn_fishmin.png')}
+.aq2-pill{background-image:url('assets/sequel-ui/btn_pill.png')}
+.coins,.diamond{display:inline-block;flex-shrink:0;width:38px;height:38px;background-position:center!important;background-size:contain!important;background-repeat:no-repeat;font-size:0!important;line-height:0;animation:none!important;text-shadow:none}
+.coins{background-image:url('assets/sequel-ui/price_coins.png')!important}
+.diamond{background-image:url('assets/sequel-ui/price_diamond.png')!important}
+.star.og-star{position:relative;isolation:isolate;background:none;clip-path:none;color:#fff6bc;text-shadow:0 1px 2px #765100}
+.star.og-star::before{content:'';position:absolute;inset:0;z-index:-1;background:url('assets/sequel-ui/xpstar_icon.png') center/contain no-repeat!important;width:100%!important;height:100%!important;left:0!important;top:0!important}
+.currency output{background:#071c47;color:#fff;border:1px solid #76d9fa;border-radius:3px;box-shadow:0 0 0 1px #164c80}
+.xp-track{background:#0a183c;border-color:#7bdaff}
+.xp-track>span:first-child{background:linear-gradient(#fff44f,#ffd51a)}
+#dock{background:linear-gradient(#48cffa 0,#0572b1 5px,#054582 9px,#005da4 65%,#034a8a);border-top-color:#77defc}
+.tank-card{border-color:#1e8af1;background:#02498a}
+.tank-card.current{border-color:#8defff;box-shadow:0 0 6px #5dbeff}
+.tank-card .caption{background:#063275df}
+@media(pointer:coarse){.og-button.round .aq2-icon{--sprite-size:40px}.og-close .aq2-icon{--sprite-size:40px}}
+@media(max-width:520px){.coins,.diamond{width:29px;height:29px}}
+@media(max-height:520px){.og-button.round .aq2-icon{--sprite-size:32px}.og-button.square .aq2-icon{--sprite-size:37px}.coins,.diamond{width:30px;height:30px}}
+@media(prefers-reduced-motion:reduce){.og-button:active .aq2-icon{transform:none}}
+
+@media(max-width:850px){#tank-info{display:flex;position:absolute;right:10px;top:56px;min-width:145px;padding:6px 10px;font-size:.85rem;background:#063c61df;border-radius:8px}#tank-conditions{top:112px}.tank-conditions{font-size:.85rem}}

@@ -1,0 +1,30 @@
+{
+  "models": 335,
+  "meshParts": 3566,
+  "vertices": 1955732,
+  "missingReferencedFiles": [],
+  "catalogCoverage": {
+    "fish": {
+      "total": 110,
+      "renderable": 110,
+      "missing": []
+    },
+    "decor": {
+      "total": 194,
+      "renderable": 194,
+      "missing": []
+    },
+    "background": {
+      "total": 48,
+      "renderable": 48,
+      "missing": []
+    }
+  },
+  "skeletalAnimation": "not imported; static source geometry with procedural motion",
+  "textureFormat": "WebP90 max2048; PNG previews",
+  "recoveredBackgroundBundles": [
+    "bg/bg_mushrooms",
+    "bg/bg_val",
+    "bg/bghw"
+  ]
+}

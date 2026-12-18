@@ -1,0 +1,244 @@
+{
+  "bg/bg_mushrooms": {
+    "folder": "bg/bg_mushrooms/",
+    "parts": [
+      {
+        "role": "part0_0_aq3",
+        "mesh": "bg/bg_mushrooms/part0_0.json"
+      },
+      {
+        "role": "part0_1_aq3",
+        "mesh": "bg/bg_mushrooms/part0_1.json"
+      },
+      {
+        "role": "part0_2_aq3",
+        "mesh": "bg/bg_mushrooms/part0_2.json"
+      },
+      {
+        "role": "part0_3_aq3",
+        "mesh": "bg/bg_mushrooms/part0_3.json"
+      },
+      {
+        "role": "part0_4_aq3",
+        "mesh": "bg/bg_mushrooms/part0_4.json"
+      },
+      {
+        "role": "part0_5_aq3",
+        "mesh": "bg/bg_mushrooms/part0_5.json"
+      },
+      {
+        "role": "part0_6_aq3",
+        "mesh": "bg/bg_mushrooms/part0_6.json"
+      },
+      {
+        "role": "part0_7_aq3",
+        "mesh": "bg/bg_mushrooms/part0_7.json"
+      },
+      {
+        "role": "part0_8_aq3",
+        "mesh": "bg/bg_mushrooms/part0_8.json"
+      },
+      {
+        "role": "part1_0_aq3",
+        "mesh": "bg/bg_mushrooms/part1_0.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "part0_0": "grib_bill.webp",
+        "part0_1": "tree1_alpha.webp",
+        "part0_2": "hill.webp",
+        "part0_3": "tree1_alpha.webp",
+        "part0_4": "hill.webp",
+        "part0_5": "tree1_alpha.webp",
+        "part0_6": "tree2_alpha.webp",
+        "part0_7": "tree1_alpha.webp",
+        "part0_8": "bg_00_grounded.webp",
+        "part1_0": "ball1.webp"
+      }
+    ],
+    "model": {
+      "chord_angle": "0",
+      "baby": "false"
+    },
+    "originalSkeletalTracks": false,
+    "importNotes": [],
+    "sourceSha256": "b45a13ab6409ef648151bdfa9e16161cc2156eaa1f9628bd2a4bfabc07522ec5",
+    "sourceBytes": 194888,
+    "parsedBytes": 194884
+  },
+  "bg/bg_val": {
+    "folder": "bg/bg_val/",
+    "parts": [
+      {
+        "role": "part0_0_aq3",
+        "mesh": "bg/bg_val/part0_0.json"
+      },
+      {
+        "role": "part0_1_aq3",
+        "mesh": "bg/bg_val/part0_1.json"
+      },
+      {
+        "role": "part0_2_aq3",
+        "mesh": "bg/bg_val/part0_2.json"
+      },
+      {
+        "role": "part0_3_aq3",
+        "mesh": "bg/bg_val/part0_3.json"
+      },
+      {
+        "role": "part0_4_aq3",
+        "mesh": "bg/bg_val/part0_4.json"
+      },
+      {
+        "role": "part0_5_aq3",
+        "mesh": "bg/bg_val/part0_5.json"
+      },
+      {
+        "role": "part0_6_aq3",
+        "mesh": "bg/bg_val/part0_6.json"
+      },
+      {
+        "role": "part0_7_aq3",
+        "mesh": "bg/bg_val/part0_7.json"
+      },
+      {
+        "role": "part0_8_aq3",
+        "mesh": "bg/bg_val/part0_8.json"
+      },
+      {
+        "role": "part0_9_aq3",
+        "mesh": "bg/bg_val/part0_9.json"
+      },
+      {
+        "role": "part0_10_aq3",
+        "mesh": "bg/bg_val/part0_10.json"
+      },
+      {
+        "role": "part0_11_aq3",
+        "mesh": "bg/bg_val/part0_11.json"
+      },
+      {
+        "role": "part0_12_aq3",
+        "mesh": "bg/bg_val/part0_12.json"
+      },
+      {
+        "role": "part0_13_aq3",
+        "mesh": "bg/bg_val/part0_13.json"
+      },
+      {
+        "role": "part0_14_aq3",
+        "mesh": "bg/bg_val/part0_14.json"
+      },
+      {
+        "role": "part0_15_aq3",
+        "mesh": "bg/bg_val/part0_15.json"
+      },
+      {
+        "role": "part0_16_aq3",
+        "mesh": "bg/bg_val/part0_16.json"
+      },
+      {
+        "role": "part0_17_aq3",
+        "mesh": "bg/bg_val/part0_17.json"
+      },
+      {
+        "role": "part0_18_aq3",
+        "mesh": "bg/bg_val/part0_18.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "part0_0": "pallet1e.webp",
+        "part0_1": "pallet1e_sanded2.webp",
+        "part0_2": "edge14.webp",
+        "part0_3": "bg14a.webp",
+        "part0_4": "rockpart_tex.webp",
+        "part0_5": "rockpart_tex.webp",
+        "part0_6": "rogo_1024.webp",
+        "part0_7": "rogo_1024_light.webp",
+        "part0_8": "rogo_1024.webp",
+        "part0_9": "rogo_1024_light.webp",
+        "part0_10": "rogo_1024_light.webp",
+        "part0_11": "rogo_1024.webp",
+        "part0_12": "rogo_1024_light.webp",
+        "part0_13": "rogo_1024.webp",
+        "part0_14": "rogo_1024_light.webp",
+        "part0_15": "rogo_1024.webp",
+        "part0_16": "floor_baked.webp",
+        "part0_17": "rockpart_tex.webp",
+        "part0_18": "edge14.webp"
+      }
+    ],
+    "model": {
+      "chord_angle": "0",
+      "baby": "false"
+    },
+    "originalSkeletalTracks": false,
+    "importNotes": [],
+    "sourceSha256": "3ad2ddaf29581e6d0c69654118f9f2c9d7cd533be3c49c019c459d81e5b43ed2",
+    "sourceBytes": 757909,
+    "parsedBytes": 757905
+  },
+  "bg/bghw": {
+    "folder": "bg/bghw/",
+    "parts": [
+      {
+        "role": "part0_0_aq3",
+        "mesh": "bg/bghw/part0_0.json"
+      },
+      {
+        "role": "part0_1_aq3",
+        "mesh": "bg/bghw/part0_1.json"
+      },
+      {
+        "role": "part0_2_aq3",
+        "mesh": "bg/bghw/part0_2.json"
+      },
+      {
+        "role": "part0_3_aq3",
+        "mesh": "bg/bghw/part0_3.json"
+      },
+      {
+        "role": "part0_4_aq3",
+        "mesh": "bg/bghw/part0_4.json"
+      },
+      {
+        "role": "part0_5_aq3",
+        "mesh": "bg/bghw/part0_5.json"
+      },
+      {
+        "role": "part1_0_aq3",
+        "mesh": "bg/bghw/part1_0.json"
+      },
+      {
+        "role": "part1_1_aq3",
+        "mesh": "bg/bghw/part1_1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "part0_0": "bg_fone.webp",
+        "part0_1": "bg_hf.webp",
+        "part0_2": "s1a.webp",
+        "part0_3": "s3a.webp",
+        "part0_4": "s2a.webp",
+        "part0_5": "s1a.webp",
+        "part1_0": "ghost_v1.webp",
+        "part1_1": "ghost_v1.webp"
+      }
+    ],
+    "model": {
+      "chord_angle": "0",
+      "baby": "false"
+    },
+    "originalSkeletalTracks": false,
+    "importNotes": [],
+    "sourceSha256": "9d7ede757795b8dd52c1d61e9fea6b7f4b9f4033372772dfce4303cd34484652",
+    "sourceBytes": 859679,
+    "parsedBytes": 107764
+  }
+}

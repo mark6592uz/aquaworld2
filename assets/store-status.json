@@ -1,0 +1,6 @@
+{
+  "checkoutEnabled": false,
+  "provider": null,
+  "currency": null,
+  "message": "Real-money checkout is not configured. Admin / God Mode can grant local currency."
+}

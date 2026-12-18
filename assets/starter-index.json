@@ -1,0 +1,672 @@
+{
+  "bg/bg00": {
+    "folder": "bg/bg00/",
+    "parts": [
+      {
+        "role": "part0_0_aq3",
+        "mesh": "bg/bg00/part0_0.json"
+      },
+      {
+        "role": "part0_1_aq3",
+        "mesh": "bg/bg00/part0_1.json"
+      },
+      {
+        "role": "part0_2_aq3",
+        "mesh": "bg/bg00/part0_2.json"
+      },
+      {
+        "role": "part0_3_aq3",
+        "mesh": "bg/bg00/part0_3.json"
+      },
+      {
+        "role": "part0_4_aq3",
+        "mesh": "bg/bg00/part0_4.json"
+      },
+      {
+        "role": "part0_5_aq3",
+        "mesh": "bg/bg00/part0_5.json"
+      },
+      {
+        "role": "part0_6_aq3",
+        "mesh": "bg/bg00/part0_6.json"
+      },
+      {
+        "role": "part0_7_aq3",
+        "mesh": "bg/bg00/part0_7.json"
+      },
+      {
+        "role": "part0_8_aq3",
+        "mesh": "bg/bg00/part0_8.json"
+      },
+      {
+        "role": "part0_9_aq3",
+        "mesh": "bg/bg00/part0_9.json"
+      },
+      {
+        "role": "part0_10_aq3",
+        "mesh": "bg/bg00/part0_10.json"
+      },
+      {
+        "role": "part0_11_aq3",
+        "mesh": "bg/bg00/part0_11.json"
+      },
+      {
+        "role": "part0_12_aq3",
+        "mesh": "bg/bg00/part0_12.json"
+      },
+      {
+        "role": "part0_13_aq3",
+        "mesh": "bg/bg00/part0_13.json"
+      },
+      {
+        "role": "part0_14_aq3",
+        "mesh": "bg/bg00/part0_14.json"
+      },
+      {
+        "role": "part0_15_aq3",
+        "mesh": "bg/bg00/part0_15.json"
+      },
+      {
+        "role": "part0_16_aq3",
+        "mesh": "bg/bg00/part0_16.json"
+      },
+      {
+        "role": "part0_17_aq3",
+        "mesh": "bg/bg00/part0_17.json"
+      },
+      {
+        "role": "part1_0_aq3",
+        "mesh": "bg/bg00/part1_0.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "part0_0": "base_v3rendered.webp",
+        "part0_1": "bg_low_res.webp",
+        "part0_2": "base_v3rendered.webp",
+        "part0_3": "grass_00_mini.webp",
+        "part0_4": "grass_00_mini.webp",
+        "part0_5": "grass_00_mini.webp",
+        "part0_6": "grass_00_mini.webp",
+        "part0_7": "grass_00_mini.webp",
+        "part0_8": "grass_00_mini.webp",
+        "part0_9": "grass_00_mini.webp",
+        "part0_10": "grass_00_mini.webp",
+        "part0_11": "grass_00_mini.webp",
+        "part0_12": "grass_00_mini.webp",
+        "part0_13": "grass_00_mini.webp",
+        "part0_14": "grass_00_mini.webp",
+        "part0_15": "grass_00_mini.webp",
+        "part0_16": "base_v3rendered.webp",
+        "part0_17": "ground_plane4k.webp",
+        "part1_0": "ball1.webp"
+      }
+    ],
+    "model": {
+      "chord_angle": "0",
+      "baby": "false"
+    },
+    "originalSkeletalTracks": false,
+    "importNotes": [],
+    "sourceSha256": "7b59987f25955a8adf7e8b253c1c9c4b922f8a1e96171ee649acbcf4b5cb90ae",
+    "sourceBytes": 1287746,
+    "parsedBytes": 1287742
+  },
+  "decor/vase": {
+    "folder": "decor/vase/",
+    "parts": [
+      {
+        "role": "part0_0_aq3",
+        "mesh": "decor/vase/part0_0.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "part0_0": "vase01_a.webp"
+      }
+    ],
+    "model": {
+      "chord_angle": "0",
+      "baby": "false"
+    },
+    "originalSkeletalTracks": false,
+    "importNotes": [
+      "Unsupported AQ3 field 5"
+    ],
+    "wrapperOffsetInference": 4,
+    "sourceSha256": "d7205d45412d71f778cf759214ef39fcdc2ecd6a28fbc355346fabdac77597a9",
+    "sourceBytes": 78164,
+    "parsedBytes": 77954
+  },
+  "fish/betta": {
+    "folder": "fish/betta/",
+    "parts": [
+      {
+        "role": "part0_0_aq3",
+        "mesh": "fish/betta/part0_0.json"
+      },
+      {
+        "role": "part0_1_aq3",
+        "mesh": "fish/betta/part0_1.json"
+      },
+      {
+        "role": "part0_2_aq3",
+        "mesh": "fish/betta/part0_2.json"
+      },
+      {
+        "role": "part0_3_aq3",
+        "mesh": "fish/betta/part0_3.json"
+      },
+      {
+        "role": "part0_4_aq3",
+        "mesh": "fish/betta/part0_4.json"
+      },
+      {
+        "role": "part0_5_aq3",
+        "mesh": "fish/betta/part0_5.json"
+      },
+      {
+        "role": "part0_6_aq3",
+        "mesh": "fish/betta/part0_6.json"
+      },
+      {
+        "role": "part0_7_aq3",
+        "mesh": "fish/betta/part0_7.json"
+      },
+      {
+        "role": "part0_8_aq3",
+        "mesh": "fish/betta/part0_8.json"
+      },
+      {
+        "role": "part0_9_aq3",
+        "mesh": "fish/betta/part0_9.json"
+      },
+      {
+        "role": "part0_10_aq3",
+        "mesh": "fish/betta/part0_10.json"
+      },
+      {
+        "role": "part0_11_aq3",
+        "mesh": "fish/betta/part0_11.json"
+      },
+      {
+        "role": "part0_12_aq3",
+        "mesh": "fish/betta/part0_12.json"
+      },
+      {
+        "role": "part0_13_aq3",
+        "mesh": "fish/betta/part0_13.json"
+      },
+      {
+        "role": "part0_14_aq3",
+        "mesh": "fish/betta/part0_14.json"
+      },
+      {
+        "role": "part0_15_aq3",
+        "mesh": "fish/betta/part0_15.json"
+      },
+      {
+        "role": "part0_16_aq3",
+        "mesh": "fish/betta/part0_16.json"
+      },
+      {
+        "role": "part0_17_aq3",
+        "mesh": "fish/betta/part0_17.json"
+      },
+      {
+        "role": "part0_18_aq3",
+        "mesh": "fish/betta/part0_18.json"
+      },
+      {
+        "role": "part0_19_aq3",
+        "mesh": "fish/betta/part0_19.json"
+      },
+      {
+        "role": "part0_20_aq3",
+        "mesh": "fish/betta/part0_20.json"
+      },
+      {
+        "role": "part0_21_aq3",
+        "mesh": "fish/betta/part0_21.json"
+      },
+      {
+        "role": "part0_22_aq3",
+        "mesh": "fish/betta/part0_22.json"
+      },
+      {
+        "role": "part0_23_aq3",
+        "mesh": "fish/betta/part0_23.json"
+      },
+      {
+        "role": "part0_24_aq3",
+        "mesh": "fish/betta/part0_24.json"
+      },
+      {
+        "role": "part0_25_aq3",
+        "mesh": "fish/betta/part0_25.json"
+      },
+      {
+        "role": "part0_26_aq3",
+        "mesh": "fish/betta/part0_26.json"
+      },
+      {
+        "role": "part0_27_aq3",
+        "mesh": "fish/betta/part0_27.json"
+      },
+      {
+        "role": "part0_28_aq3",
+        "mesh": "fish/betta/part0_28.json"
+      },
+      {
+        "role": "part0_29_aq3",
+        "mesh": "fish/betta/part0_29.json"
+      },
+      {
+        "role": "part0_30_aq3",
+        "mesh": "fish/betta/part0_30.json"
+      },
+      {
+        "role": "part0_31_aq3",
+        "mesh": "fish/betta/part0_31.json"
+      },
+      {
+        "role": "part0_32_aq3",
+        "mesh": "fish/betta/part0_32.json"
+      },
+      {
+        "role": "part0_33_aq3",
+        "mesh": "fish/betta/part0_33.json"
+      },
+      {
+        "role": "part0_34_aq3",
+        "mesh": "fish/betta/part0_34.json"
+      },
+      {
+        "role": "part0_35_aq3",
+        "mesh": "fish/betta/part0_35.json"
+      },
+      {
+        "role": "part0_36_aq3",
+        "mesh": "fish/betta/part0_36.json"
+      },
+      {
+        "role": "part0_37_aq3",
+        "mesh": "fish/betta/part0_37.json"
+      },
+      {
+        "role": "part0_38_aq3",
+        "mesh": "fish/betta/part0_38.json"
+      },
+      {
+        "role": "part0_39_aq3",
+        "mesh": "fish/betta/part0_39.json"
+      },
+      {
+        "role": "part0_40_aq3",
+        "mesh": "fish/betta/part0_40.json"
+      },
+      {
+        "role": "part0_41_aq3",
+        "mesh": "fish/betta/part0_41.json"
+      },
+      {
+        "role": "part0_42_aq3",
+        "mesh": "fish/betta/part0_42.json"
+      },
+      {
+        "role": "part0_43_aq3",
+        "mesh": "fish/betta/part0_43.json"
+      },
+      {
+        "role": "part0_44_aq3",
+        "mesh": "fish/betta/part0_44.json"
+      },
+      {
+        "role": "part0_45_aq3",
+        "mesh": "fish/betta/part0_45.json"
+      },
+      {
+        "role": "part0_46_aq3",
+        "mesh": "fish/betta/part0_46.json"
+      },
+      {
+        "role": "part0_47_aq3",
+        "mesh": "fish/betta/part0_47.json"
+      },
+      {
+        "role": "part0_48_aq3",
+        "mesh": "fish/betta/part0_48.json"
+      },
+      {
+        "role": "part0_49_aq3",
+        "mesh": "fish/betta/part0_49.json"
+      },
+      {
+        "role": "part0_50_aq3",
+        "mesh": "fish/betta/part0_50.json"
+      },
+      {
+        "role": "part0_51_aq3",
+        "mesh": "fish/betta/part0_51.json"
+      },
+      {
+        "role": "part0_52_aq3",
+        "mesh": "fish/betta/part0_52.json"
+      },
+      {
+        "role": "part0_53_aq3",
+        "mesh": "fish/betta/part0_53.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "part0_0": "petushok_reuw_mat_color.webp",
+        "part0_1": "petushok_reuw_mat_color.webp",
+        "part0_2": "petushok_reuw_mat_color.webp",
+        "part0_3": "petushok_reuw_mat_color.webp",
+        "part0_4": "petushok_reuw_mat_color.webp",
+        "part0_5": "petushok_reuw_mat_color.webp",
+        "part0_6": "petushok_reuw_mat_color.webp",
+        "part0_7": "petushok_reuw_mat_color.webp",
+        "part0_8": "petushok_reuw_mat_color.webp",
+        "part0_9": "petushok_reuw_mat_color.webp",
+        "part0_10": "petushok_reuw_mat_color.webp",
+        "part0_11": "petushok_reuw_mat_color.webp",
+        "part0_12": "petushok_reuw_mat_color.webp",
+        "part0_13": "petushok_reuw_mat_color.webp",
+        "part0_14": "petushok_reuw_mat_color.webp",
+        "part0_15": "petushok_reuw_mat_color.webp",
+        "part0_16": "petushok_reuw_mat_color.webp",
+        "part0_17": "petushok_reuw_mat_color.webp",
+        "part0_18": "petushok_reuw_mat_color.webp",
+        "part0_19": "petushok_reuw_mat_color.webp",
+        "part0_20": "petushok_reuw_mat_color.webp",
+        "part0_21": "petushok_reuw_mat_color.webp",
+        "part0_22": "petushok_reuw_mat_color.webp",
+        "part0_23": "petushok_reuw_mat_color.webp",
+        "part0_24": "petushok_reuw_mat_color.webp",
+        "part0_25": "petushok_reuw_mat_color.webp",
+        "part0_26": "petushok_reuw_mat_color.webp",
+        "part0_27": "petushok_reuw_mat_color.webp",
+        "part0_28": "petushok_reuw_mat_color.webp",
+        "part0_29": "petushok_reuw_mat_color.webp",
+        "part0_30": "petushok_reuw_mat_color.webp",
+        "part0_31": "petushok_reuw_mat_color.webp",
+        "part0_32": "petushok_reuw_mat_color.webp",
+        "part0_33": "petushok_reuw_mat_color.webp",
+        "part0_34": "petushok_reuw_mat_color.webp",
+        "part0_35": "petushok_reuw_mat_color.webp",
+        "part0_36": "petushok_reuw_mat_color.webp",
+        "part0_37": "petushok_reuw_mat_color.webp",
+        "part0_38": "petushok_reuw_mat_color.webp",
+        "part0_39": "petushok_reuw_mat_color.webp",
+        "part0_40": "petushok_reuw_mat_color.webp",
+        "part0_41": "petushok_reuw_mat_color.webp",
+        "part0_42": "petushok_reuw_mat_color.webp",
+        "part0_43": "petushok_reuw_mat_color.webp",
+        "part0_44": "petushok_reuw_mat_color.webp",
+        "part0_45": "petushok_reuw_mat_color.webp",
+        "part0_46": "petushok_reuw_mat_color.webp",
+        "part0_47": "petushok_reuw_mat_color.webp",
+        "part0_48": "petushok_reuw_mat_color.webp",
+        "part0_49": "petushok_reuw_mat_color.webp",
+        "part0_50": "petushok_reuw_mat_color.webp",
+        "part0_51": "petushok_reuw_mat_color.webp",
+        "part0_52": "petushok_reuw_mat_color.webp",
+        "part0_53": "petushok_reuw_mat_color.webp"
+      },
+      {
+        "id": "1",
+        "part0_0": "pet_black.webp",
+        "part0_1": "pet_black.webp",
+        "part0_2": "pet_black.webp",
+        "part0_3": "pet_black.webp",
+        "part0_4": "pet_black.webp",
+        "part0_5": "pet_black.webp",
+        "part0_6": "pet_black.webp",
+        "part0_7": "pet_black.webp",
+        "part0_8": "pet_black.webp",
+        "part0_9": "pet_black.webp",
+        "part0_10": "pet_black.webp",
+        "part0_11": "pet_black.webp",
+        "part0_12": "pet_black.webp",
+        "part0_13": "pet_black.webp",
+        "part0_14": "pet_black.webp",
+        "part0_15": "pet_black.webp",
+        "part0_16": "pet_black.webp",
+        "part0_17": "pet_black.webp",
+        "part0_18": "pet_black.webp",
+        "part0_19": "pet_black.webp",
+        "part0_20": "pet_black.webp",
+        "part0_21": "pet_black.webp",
+        "part0_22": "pet_black.webp",
+        "part0_23": "pet_black.webp",
+        "part0_24": "pet_black.webp",
+        "part0_25": "pet_black.webp",
+        "part0_26": "pet_black.webp",
+        "part0_27": "pet_black.webp",
+        "part0_28": "pet_black.webp",
+        "part0_29": "pet_black.webp",
+        "part0_30": "pet_black.webp",
+        "part0_31": "pet_black.webp",
+        "part0_32": "pet_black.webp",
+        "part0_33": "pet_black.webp",
+        "part0_34": "pet_black.webp",
+        "part0_35": "pet_black.webp",
+        "part0_36": "pet_black.webp",
+        "part0_37": "pet_black.webp",
+        "part0_38": "pet_black.webp",
+        "part0_39": "pet_black.webp",
+        "part0_40": "pet_black.webp",
+        "part0_41": "pet_black.webp",
+        "part0_42": "pet_black.webp",
+        "part0_43": "pet_black.webp",
+        "part0_44": "pet_black.webp",
+        "part0_45": "pet_black.webp",
+        "part0_46": "pet_black.webp",
+        "part0_47": "pet_black.webp",
+        "part0_48": "pet_black.webp",
+        "part0_49": "pet_black.webp",
+        "part0_50": "pet_black.webp",
+        "part0_51": "pet_black.webp",
+        "part0_52": "pet_black.webp",
+        "part0_53": "pet_black.webp"
+      },
+      {
+        "id": "2",
+        "part0_0": "petred.webp",
+        "part0_1": "petred.webp",
+        "part0_2": "petred.webp",
+        "part0_3": "petred.webp",
+        "part0_4": "petred.webp",
+        "part0_5": "petred.webp",
+        "part0_6": "petred.webp",
+        "part0_7": "petred.webp",
+        "part0_8": "petred.webp",
+        "part0_9": "petred.webp",
+        "part0_10": "petred.webp",
+        "part0_11": "petred.webp",
+        "part0_12": "petred.webp",
+        "part0_13": "petred.webp",
+        "part0_14": "petred.webp",
+        "part0_15": "petred.webp",
+        "part0_16": "petred.webp",
+        "part0_17": "petred.webp",
+        "part0_18": "petred.webp",
+        "part0_19": "petred.webp",
+        "part0_20": "petred.webp",
+        "part0_21": "petred.webp",
+        "part0_22": "petred.webp",
+        "part0_23": "petred.webp",
+        "part0_24": "petred.webp",
+        "part0_25": "petred.webp",
+        "part0_26": "petred.webp",
+        "part0_27": "petred.webp",
+        "part0_28": "petred.webp",
+        "part0_29": "petred.webp",
+        "part0_30": "petred.webp",
+        "part0_31": "petred.webp",
+        "part0_32": "petred.webp",
+        "part0_33": "petred.webp",
+        "part0_34": "petred.webp",
+        "part0_35": "petred.webp",
+        "part0_36": "petred.webp",
+        "part0_37": "petred.webp",
+        "part0_38": "petred.webp",
+        "part0_39": "petred.webp",
+        "part0_40": "petred.webp",
+        "part0_41": "petred.webp",
+        "part0_42": "petred.webp",
+        "part0_43": "petred.webp",
+        "part0_44": "petred.webp",
+        "part0_45": "petred.webp",
+        "part0_46": "petred.webp",
+        "part0_47": "petred.webp",
+        "part0_48": "petred.webp",
+        "part0_49": "petred.webp",
+        "part0_50": "petred.webp",
+        "part0_51": "petred.webp",
+        "part0_52": "petred.webp",
+        "part0_53": "petred.webp"
+      }
+    ],
+    "model": {
+      "chord_angle": "0",
+      "baby": "false"
+    },
+    "originalSkeletalTracks": false,
+    "importNotes": [
+      "AQ3 value exceeds file"
+    ],
+    "sourceSha256": "1fed66657d33c3feaad1a3fcf68416c6f025aa47fd18d3324f4e38bf28031481",
+    "sourceBytes": 259263,
+    "parsedBytes": 259260
+  },
+  "fish/guppy": {
+    "folder": "fish/guppy/",
+    "parts": [
+      {
+        "role": "part0_0_aq3",
+        "mesh": "fish/guppy/part0_0.json"
+      },
+      {
+        "role": "part0_1_aq3",
+        "mesh": "fish/guppy/part0_1.json"
+      },
+      {
+        "role": "part0_2_aq3",
+        "mesh": "fish/guppy/part0_2.json"
+      },
+      {
+        "role": "part0_3_aq3",
+        "mesh": "fish/guppy/part0_3.json"
+      },
+      {
+        "role": "part0_4_aq3",
+        "mesh": "fish/guppy/part0_4.json"
+      },
+      {
+        "role": "part0_5_aq3",
+        "mesh": "fish/guppy/part0_5.json"
+      },
+      {
+        "role": "part0_6_aq3",
+        "mesh": "fish/guppy/part0_6.json"
+      },
+      {
+        "role": "part0_7_aq3",
+        "mesh": "fish/guppy/part0_7.json"
+      },
+      {
+        "role": "part0_8_aq3",
+        "mesh": "fish/guppy/part0_8.json"
+      },
+      {
+        "role": "part0_9_aq3",
+        "mesh": "fish/guppy/part0_9.json"
+      },
+      {
+        "role": "part0_10_aq3",
+        "mesh": "fish/guppy/part0_10.json"
+      },
+      {
+        "role": "part0_11_aq3",
+        "mesh": "fish/guppy/part0_11.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "part0_0": "skin0.webp",
+        "part0_1": "skin0.webp",
+        "part0_2": "skin0.webp",
+        "part0_3": "skin0.webp",
+        "part0_4": "skin0.webp",
+        "part0_5": "skin0.webp",
+        "part0_6": "skin0.webp",
+        "part0_7": "skin0.webp",
+        "part0_8": "skin0.webp",
+        "part0_9": "skin0.webp",
+        "part0_10": "skin0.webp",
+        "part0_11": "skin0.webp"
+      },
+      {
+        "id": "1",
+        "part0_0": "skin1.webp",
+        "part0_1": "skin1.webp",
+        "part0_2": "skin1.webp",
+        "part0_3": "skin1.webp",
+        "part0_4": "skin1.webp",
+        "part0_5": "skin1.webp",
+        "part0_6": "skin1.webp",
+        "part0_7": "skin1.webp",
+        "part0_8": "skin1.webp",
+        "part0_9": "skin1.webp",
+        "part0_10": "skin1.webp",
+        "part0_11": "skin1.webp"
+      },
+      {
+        "id": "2",
+        "part0_0": "skin2.webp",
+        "part0_1": "skin2.webp",
+        "part0_2": "skin2.webp",
+        "part0_3": "skin2.webp",
+        "part0_4": "skin2.webp",
+        "part0_5": "skin2.webp",
+        "part0_6": "skin2.webp",
+        "part0_7": "skin2.webp",
+        "part0_8": "skin2.webp",
+        "part0_9": "skin2.webp",
+        "part0_10": "skin2.webp",
+        "part0_11": "skin2.webp"
+      },
+      {
+        "id": "3",
+        "part0_0": "skin3.webp",
+        "part0_1": "skin3.webp",
+        "part0_2": "skin3.webp",
+        "part0_3": "skin3.webp",
+        "part0_4": "skin3.webp",
+        "part0_5": "skin3.webp",
+        "part0_6": "skin3.webp",
+        "part0_7": "skin3.webp",
+        "part0_8": "skin3.webp",
+        "part0_9": "skin3.webp",
+        "part0_10": "skin3.webp",
+        "part0_11": "skin3.webp"
+      }
+    ],
+    "model": {
+      "chord_angle": "0",
+      "baby": "false"
+    },
+    "originalSkeletalTracks": false,
+    "importNotes": [],
+    "sourceSha256": "64a59b22c6dcb5cee726a71f9b355a6d5e47f01b831ec0322c4737a1a30a8f59",
+    "sourceBytes": 65285,
+    "parsedBytes": 59075
+  }
+}
