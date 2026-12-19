@@ -299,11 +299,13 @@ export class AquariumRenderer {
     return entity;
   }
   select(entity){this.selected=entity?entity.kind+':'+entity.data.id:null;}
-  setSnowfall(mode){
+  setSnowfall(mode, size=this.snowSize, density=this.snowDensity){
     this.snowfall=mode??'auto';
+    this.snowSize=size;
+    this.snowDensity=density;
     const theme=this.catalog[this.tank?.background]?.seasonalTheme;
     const winter=theme==='Winter'||theme==='Christmas';
-    this.waterEffects.setSnow(this.snowfall==='on'||(this.snowfall==='auto'&&winter));
+    this.waterEffects.setSnow(this.snowfall==='on'||(this.snowfall==='auto'&&winter),size,density);
   }
   setEffects(mode){
     this.waterEffects.setMode(mode);

@@ -41,23 +41,24 @@ export class WaterEffects {
       fragmentShader:`varying float isBubble;varying float fade;uniform float strength;void main(){vec2 p=gl_PointCoord*2.0-1.0;float r=length(p);if(r>1.0)discard;float ring=exp(-pow((r-0.78)/0.12,2.0));float glint=exp(-dot(p-vec2(-0.3,0.32),p-vec2(-0.3,0.32))*38.0);float alpha=mix((1.0-r)*0.16,ring*0.32+glint*0.65,isBubble);gl_FragColor=vec4(mix(vec3(0.57,0.81,0.80),vec3(0.82,0.97,1.0),isBubble),alpha*fade*strength);}`
     }));
     this.particles.frustumCulled=false;scene.add(this.particles);
-    const flakes = new Float32Array((lowPower ? 65 : 115) * 3);
+    const flakes = new Float32Array((lowPower ? 145 : 240) * 3);
     for (let i = 0; i < flakes.length; i++) flakes[i] = Math.random();
     const snowGeometry = new THREE.BufferGeometry();
     snowGeometry.setAttribute('position', new THREE.BufferAttribute(flakes, 3));
     this.snow = new THREE.Points(snowGeometry, new THREE.ShaderMaterial({
-      uniforms: { time: this.uniforms.time, pixelRatio: this.particleUniforms.pixelRatio },
+      uniforms: { time: this.uniforms.time, pixelRatio: this.particleUniforms.pixelRatio, flakeScale: { value: 1 } },
       depthTest: false, depthWrite: false, transparent: true,
       vertexShader: `
         uniform float time;
         uniform float pixelRatio;
+        uniform float flakeScale;
         varying float opacity;
         void main() {
           float seed = position.z;
           float y = fract(position.y - time * mix(0.035, 0.115, seed));
           float x = fract(position.x + 0.016 * sin(time * (0.7 + seed) + position.y * 22.0));
           gl_Position = vec4(vec2(x, y) * 2.0 - 1.0, 0.0, 1.0);
-          gl_PointSize = mix(2.0, 6.5, seed) * pixelRatio;
+          gl_PointSize = mix(3.5, 10.0, seed) * pixelRatio * flakeScale;
           opacity = mix(0.36, 0.88, seed) * smoothstep(0.0, 0.025, y)
                     * (1.0 - smoothstep(0.975, 1.0, y));
         }`,
@@ -75,7 +76,14 @@ export class WaterEffects {
     if (reducedMotion) this.snow.material.uniforms.time = { value: 0 };
     this.update(0,1);
   }
-  setSnow(visible){this.snow.visible=visible;}
+  setSnow(visible, size='large', density='dense'){
+    this.snow.visible=visible;
+    const sizeScale={small:.58,medium:.79,large:1};
+    const densityScale={light:.45,medium:.72,dense:1};
+    this.snow.material.uniforms.flakeScale.value=sizeScale[size]??1;
+    const count=this.snow.geometry.attributes.position.count;
+    this.snow.geometry.setDrawRange(0,Math.round(count*(densityScale[density]??1)));
+  }
   setMode(mode){this.mode=['natural','raytraced','subtle','off'].includes(mode)?mode:'natural';const amount=this.mode==='off'?0:this.mode==='subtle'?.45:1;this.uniforms.strength.value=amount;this.particleUniforms.strength.value=amount;this.light.visible=this.particles.visible=amount>0;this.particles.geometry.setDrawRange(0,this.mode==='subtle'?Math.floor(this.seeds.length/2):this.seeds.length);}
   update(dt,pixelRatio){
     this.elapsed+=Math.min(Math.max(dt,0),.05)*(this.reducedMotion?.2:1);this.uniforms.time.value=this.elapsed;this.particleUniforms.pixelRatio.value=pixelRatio;
