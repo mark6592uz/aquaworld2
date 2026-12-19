@@ -86,7 +86,7 @@ function renderTanks(){
   $('tanks').querySelectorAll('[data-tank]').forEach(b=>b.onclick=()=>showTank(Number(b.dataset.tank)));
   if($('add-tank'))$('add-tank').onclick=()=>aquariumDialog();
 }
-async function showTank(id){currentTankId=id;clearSelection();setMode('select');
+async function showTank(id){if(watching)watchTank(false);currentTankId=id;clearSelection();setMode('select');
   const bg=catalog[tank().background]??catalog['4018'];$('background').style.backgroundImage=`url("${assetURL(bg.folder+bg.paints[0].image)}")`;
   renderTanks();updateHud();await stage.showTank(tank());
 }
@@ -138,7 +138,45 @@ async function pointAction(point){try{
   persist();updateHud();renderTanks();
 }catch(error){toast(error.message);}}
 
+let watching=false, watchTimer;
+function revealWatchControls(){
+  const controls=$('watch-controls');
+  controls.hidden=false;
+  clearTimeout(watchTimer);
+  watchTimer=setTimeout(()=>{
+    if(watching&&!controls.querySelector(':focus-visible'))controls.hidden=true;
+  },4200);
+}
+function syncWatchControls(){
+  const fish=tank().fish.find(f=>f.id===stage.watchFishId&&f.health!=='dead');
+  const label=fish?'Following '+(catalog[fish.speciesId]?.name??'fish'):'Tap a fish to follow';
+  if($('watch-status').textContent!==label)$('watch-status').textContent=label;
+  $('watch-wide').disabled=!fish;
+  $('watch-next').disabled=!tank().fish.some(f=>f.health!=='dead');
+}
+function watchTank(active){
+  watching=active;
+  setMode(active?'watch':'select');
+  $('game').classList.toggle('watching',active);
+  stage.followFish(null);
+  stage.resize();
+  if(active){
+    syncWatchControls();
+    revealWatchControls();
+    $('watch-exit').focus({preventScroll:true});
+  }else{
+    clearTimeout(watchTimer);
+    $('watch-controls').hidden=true;
+    $('watch-entry').focus({preventScroll:true});
+  }
+}
 function selectEntity(entity){
+  if(watching){
+    if(entity?.kind==='fish'&&entity.data.health!=='dead')stage.followFish(entity.data.id);
+    syncWatchControls();
+    revealWatchControls();
+    return;
+  }
   if(!entity){clearSelection();return;}selected=entity;stage.select(entity);$('selection').classList.remove('hidden');
   const d=entity.data,item=entity.item;
   if(entity.kind==='fish'){
@@ -396,13 +434,32 @@ async function init(){
   $('actions').innerHTML=[['pointer','Select'],['food','Feed fish'],['net','Manage fish'],['shop','Shop'],['chest','Storage chest'],['gift','Rewards & gifts']].map(([k,t])=>button(k,t,'square')).join('');
   stage=new AquariumRenderer($('water'),catalog,selectEntity,pointAction,(_entity,finished)=>{if(finished)persist();});stage.setEffects(game.visualEffects??'natural');stage.setSnowfall(game.snowfall,game.snowSize??'large',game.snowDensity??'dense');await showTank(1);rewardUI.attach?.();
   rewardUI.updateBadge();
+  $('watch-entry').onclick=()=>watchTank(true);
+  $('watch-exit').onclick=()=>watchTank(false);
+  $('watch-wide').onclick=()=>{stage.followFish(null);syncWatchControls();revealWatchControls();};
+  $('watch-next').onclick=()=>{
+    const fish=tank().fish.filter(f=>f.health!=='dead');
+    if(!fish.length)return;
+    const index=fish.findIndex(f=>f.id===stage.watchFishId);
+    stage.followFish(fish[(index+1)%fish.length].id);
+    syncWatchControls();
+    revealWatchControls();
+  };
+  $('watch-controls').addEventListener('pointerenter',revealWatchControls);
+  $('watch-controls').addEventListener('pointerleave',revealWatchControls);
   document.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>action(b.dataset.action));$('achievements').onclick=achievements;$('close-modal').onclick=()=>$('modal').close();
   $('modal').addEventListener('click',e=>{if(e.target===$('modal')){const r=$('modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('modal').close();}});
-  document.addEventListener('keydown',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return;if(e.key==='Escape'){setMode('select');return;}if($('modal').open)return;if(e.key.toLowerCase()==='f')setMode('feed');if(e.key.toLowerCase()==='s')shop();if(e.key.toLowerCase()==='c')setMode('clean');});
+  document.addEventListener('keydown',e=>{
+    if(watching){
+      if(e.key==='Escape')watchTank(false);
+      if(e.key==='Tab')revealWatchControls();
+      return;
+    }
+    if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return;if(e.key==='Escape'){setMode('select');return;}if($('modal').open)return;if(e.key.toLowerCase()==='f')setMode('feed');if(e.key.toLowerCase()==='s')shop();if(e.key.toLowerCase()==='c')setMode('clean');});
   let last=Date.now();setInterval(()=>{const now=Date.now(),dt=Math.max(0,now-last)*game.speed;last=now;
     const until=game.updatedAt+dt;for(const t of game.tanks){const feeder=t.decor.find(d=>FEEDERS[d.itemId]&&d.expiresAt>game.updatedAt);if(feeder)feedFromFeeder(t,Math.min(until,feeder.expiresAt));}const events=advance(game,catalog,until,defaultRules);for(const t of game.tanks)t.dirt=adminFlag(game,'autoClean')||vipActive(game)?0:Math.min(.8,(t.dirt??0)+dt/86400000*.2);
     let eaten=0,totalEaten=0;for(const t of game.tanks){const n=huntFry(game,catalog,t).length;totalEaten+=n;if(t.id===currentTankId)eaten+=n;}if(totalEaten)renderTanks();if(selected?.kind==='fish'&&!tank().fish.includes(selected.data))clearSelection();if(eaten){toast(`${eaten} fry eaten by hungry predators.`);renderTanks();}
-    if(events.some(e=>e.type==='growth'))sound?.effect('bubble_pop2');if(eaten||events.some(e=>e.type==='growth'))stage.refreshFish().catch(console.error);updateHud();updateFishStatus();persist();
+    if(events.some(e=>e.type==='growth'))sound?.effect('bubble_pop2');if(eaten||events.some(e=>e.type==='growth'))stage.refreshFish().catch(console.error);if(watching&&!$('watch-controls').hidden)syncWatchControls();updateHud();updateFishStatus();persist();
   },1000);
   document.addEventListener('click',e=>{if(e.target.closest('button'))sound.effect('button_click1');if(e.target.closest('input[type=checkbox],select'))sound.effect('button_click2');});
   addEventListener('pagehide',persist);$('loading').remove();toast('Welcome! Click a fish, or open the shop to grow your aquarium.');persist();setupPlatform(toast);

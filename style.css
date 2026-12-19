@@ -24,3 +24,49 @@ html,body{height:100%;overscroll-behavior:none}#game{min-height:300px}#water{tou
 
 /* Let the aquarium and its cover camera use the entire display. */
 #game{max-width:none}
+
+#watch-entry {
+  position: absolute;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: 12px;
+  z-index: 2;
+  min-height: 44px;
+}
+#game.watching #aquarium { bottom: 0; }
+#game.watching :is(#hud, #side-tools, #selection, #mode-hint, #dock, #tank-conditions, #watch-entry, #toast, .sequel-reward-bubble) {
+  display: none;
+}
+#watch-controls[hidden] { display: none; }
+#watch-controls {
+  position: absolute;
+  z-index: 10;
+  left: 50%;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 24px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid #8bcbdc88;
+  border-radius: 12px;
+  background: #07344de8;
+  box-shadow: 0 4px 18px #001a2a66;
+}
+#watch-status {
+  flex: 1 0 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+  font-size: .9rem;
+  padding: 4px;
+}
+#watch-controls button {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #81bad0;
+  border-radius: 7px;
+  background: #10536e;
+}

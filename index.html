@@ -3,7 +3,7 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#075e88"><meta name="description" content="Raise fish and decorate your own living 3D aquarium. Play in your browser or install Aquaworld 2 on your phone, tablet, or PC."><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Aquaworld 2"><title>Aquaworld 2 — 3D Aquarium</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icons/icon-192.png"><link rel="icon" type="image/png" href="assets/icons/icon-192.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="assets/ui/original.css"><link rel="stylesheet" href="sequel-ui.css"></head>
 <body>
 <main id="game" aria-label="Aquaworld 2 aquarium">
-  <div id="aquarium"><div id="background"></div><canvas id="water" aria-label="Interactive 3D aquarium"></canvas><div id="bubbles" aria-hidden="true"></div><div id="dirt" aria-hidden="true"></div><button id="tank-conditions" class="tank-conditions" aria-label="Aquarium water and temperature">24°C · Freshwater</button></div>
+  <div id="aquarium"><div id="background"></div><canvas id="water" aria-label="Interactive 3D aquarium"></canvas><div id="bubbles" aria-hidden="true"></div><div id="dirt" aria-hidden="true"></div><button id="tank-conditions" class="tank-conditions" aria-label="Aquarium water and temperature">24°C · Freshwater</button><button id="watch-entry" class="blue-btn" type="button">Watch Mode</button></div>
   <header id="hud">
     <div class="currency" title="Coins"><span class="coins" aria-hidden="true">●</span><output id="coins">0</output></div>
     <div class="currency" title="Diamonds"><span class="diamond" aria-hidden="true">◆</span><output id="diamonds">0</output></div>
@@ -17,6 +17,12 @@
     <section id="tank-strip" aria-label="Your aquariums"><div class="strip-title">MY AQUARIUMS <span>Saved on this device</span></div><div id="tanks"></div></section>
     <nav id="actions" aria-label="Game actions"></nav>
   </footer>
+  <nav id="watch-controls" aria-label="Watch Mode controls" hidden>
+    <span id="watch-status" role="status">Tap a fish to follow</span>
+    <button id="watch-next" type="button">Next fish</button>
+    <button id="watch-wide" type="button">Full tank</button>
+    <button id="watch-exit" type="button">Exit</button>
+  </nav>
   <div id="toast" role="status" class="hidden"></div>
   <div id="loading"><div class="loading-fish">Aquaworld 2</div><p>Opening your underwater world…</p></div>
   <dialog id="modal"><header><h1 id="modal-title"></h1><button id="close-modal" aria-label="Close">×</button></header><div id="modal-body"></div></dialog>

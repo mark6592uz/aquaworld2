@@ -191,11 +191,20 @@ export class AquariumRenderer {
     this.renderer.outputColorSpace=THREE.SRGBColorSpace;
     this.waterEffects=new WaterEffects(this.scene,this.camera,{lowPower:matchMedia('(pointer:coarse)').matches,reducedMotion:matchMedia('(prefers-reduced-motion:reduce)').matches});
     this.entities=new Map();this.food=[];this.revision=0;this.selected=null;
+    this.watchFrame=new THREE.Vector3(0,0,1);this.watchProjection=new THREE.Vector3();
     this.ray=new THREE.Raycaster();this.pointer=new THREE.Vector2();
     this.resizeObserver=new ResizeObserver(()=>this.resize());this.resizeObserver.observe(canvas.parentElement);
     canvas.addEventListener('pointerdown',e=>{
       const rect=canvas.getBoundingClientRect();this.pointer.set((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1);
       this.ray.setFromCamera(this.pointer,this.camera);
+      if(this.mode==='watch'){
+        const fish=[...this.entities.values()].filter(e=>e.kind==='fish'&&e.data.health!=='dead');
+        const hit=this.ray.intersectObjects(fish.map(e=>e.group),true).find(h=>h.object.visible);
+        let object=hit?.object;
+        while(object&&!object.userData.entity)object=object.parent;
+        this.onSelect(object?.userData.entity??null);
+        return;
+      }
       const point=this.ray.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0,0,1),-180),new THREE.Vector3());
       if(this.mode!=='select') return this.onPoint(point);
       this.ray.setFromCamera(this.pointer,this.camera);
@@ -222,7 +231,8 @@ export class AquariumRenderer {
     this.last=performance.now();this.tick=this.tick.bind(this);requestAnimationFrame(this.tick);
   }
   resize(){
-    const r=this.canvas.parentElement.getBoundingClientRect();
+    const r={width:this.canvas.parentElement.clientWidth,height:this.canvas.parentElement.clientHeight};
+    if(!r.width||!r.height)return;
     this.renderer.setSize(r.width,r.height,false);
     this.camera.aspect=r.width/r.height;
     const viewHeight=Math.max(700,1200/this.camera.aspect);
@@ -316,7 +326,35 @@ export class AquariumRenderer {
       this.rayTracedWater=null;
     }
   }
-  setMode(mode){this.dragging=null;this.mode=mode;this.canvas.className=mode==='select'?'':mode;}
+  setMode(mode){
+    this.dragging=null;this.mode=mode;this.canvas.className=mode==='select'?'':mode;
+    if(mode!=='watch'){
+      this.watchFishId=null;
+      this.watchFrame.set(0,0,1);
+      this.canvas.parentElement.style.transform='';
+    }
+  }
+  followFish(id){this.watchFishId=id;}
+  updateWatchFrame(dt){
+    const entity=this.entities.get('fish:'+this.watchFishId);
+    const target=entity&&entity.data.health!=='dead'?entity:null;
+    const frame=this.watchFrame, aquarium=this.canvas.parentElement;
+    const zoom=target?1.55:1;
+    if(!target&&frame.z===1)return;
+    const point=target?this.watchProjection.copy(target.group.position).project(this.camera):null;
+    const x=point?THREE.MathUtils.clamp(-point.x*zoom,1-zoom,zoom-1)*aquarium.clientWidth/2:0;
+    const y=point?THREE.MathUtils.clamp(point.y*zoom,1-zoom,zoom-1)*aquarium.clientHeight/2:0;
+    const t=1-Math.exp(-dt*4);
+    frame.x=THREE.MathUtils.lerp(frame.x,x,t);
+    frame.y=THREE.MathUtils.lerp(frame.y,y,t);
+    frame.z=THREE.MathUtils.lerp(frame.z,zoom,t);
+    if(!target&&Math.abs(frame.z-1)<.001){
+      frame.set(0,0,1);
+      aquarium.style.transform='';
+    }else{
+      aquarium.style.transform='translate('+frame.x+'px,'+frame.y+'px) scale('+frame.z+')';
+    }
+  }
   dropFood(point){
     for(let i=0;i<12;i++){
       const mesh=new THREE.Mesh(new THREE.SphereGeometry(2,5,4),new THREE.MeshBasicMaterial({color:0xc7973a}));
@@ -367,6 +405,7 @@ export class AquariumRenderer {
       });
     }
     for(let i=this.food.length-1;i>=0;i--){const p=this.food[i];p.age+=dt;p.mesh.position.y-=dt*17;if(p.age>12){this.dispose(p.mesh);this.food.splice(i,1);}}
+    if(this.mode==='watch')this.updateWatchFrame(dt);
     this.waterEffects.update(dt,this.renderer.getPixelRatio());
     this.renderer.autoClear=false;
     this.rayTracedWater?.begin(this.camera,this.viewHeight,this.waterEffects.elapsed);
