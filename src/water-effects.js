@@ -108,6 +108,7 @@ export class RayTracedWater {
       cameraPositionZ: {value: 1800},
       surfaceHeight: {value: 300},
       elapsed: {value: 0},
+      resolution: {value: new THREE.Vector2()},
     };
     this.scene = new THREE.Scene();
     this.camera = new THREE.Camera();
@@ -129,6 +130,7 @@ export class RayTracedWater {
         uniform float surfaceHeight;
         uniform float cameraPositionZ;
         uniform float elapsed;
+        uniform vec2 resolution;
 
         float viewZ(vec2 uv, float depth) {
           vec4 view = inverseProjection * vec4(uv * 2.0 - 1.0, depth * 2.0 - 1.0, 1.0);
@@ -172,7 +174,8 @@ export class RayTracedWater {
           float glassDistance = frontZ / incident.z;
           vec3 glass = incident * glassDistance;
 
-          if (depth < 0.99999 && viewZ(screenUV, depth) < frontZ) {
+          float sceneZ = viewZ(screenUV, depth);
+          if (depth < 0.99999 && sceneZ < frontZ) {
             vec2 wave = vec2(
               sin(glass.x * 0.017 + glass.y * 0.010 + elapsed * 1.3),
               cos(glass.y * 0.020 - glass.x * 0.008 - elapsed * 1.1)
@@ -180,18 +183,35 @@ export class RayTracedWater {
             // Apply the Snell-law deflection relative to a flat pane so the
             // aquarium's editing and picking coordinates remain aligned.
             vec3 flatNormal = vec3(0.0, 0.0, 1.0);
-            vec3 rippledNormal = normalize(vec3(wave * 0.065, 1.0));
+            vec3 rippledNormal = normalize(vec3(wave * 0.045, 1.0));
             vec3 bent = normalize(incident + refract(incident, rippledNormal, 0.75)
                                           - refract(incident, flatNormal, 0.75));
-            vec4 transmitted = trace(glass, bent, 42.0);
-            if (transmitted.a > 0.02) base = mix(base, transmitted, 0.46);
+            // Project a single refracted sample at the visible surface depth.
+            // Keep the original sample at silhouette and depth discontinuities.
+            float distance = (sceneZ - glass.z) / bent.z;
+            vec2 offset = projectRay(glass + bent * distance) - screenUV;
+            vec2 pixelLimit = 2.0 / resolution;
+            vec2 refractedUV = screenUV + clamp(offset, -pixelLimit, pixelLimit);
+            if (!outside(refractedUV)) {
+              float refractedDepth = texture2D(sceneDepth, refractedUV).r;
+              vec4 transmitted = texture2D(sceneColor, refractedUV);
+              if (refractedDepth < 0.99999 && abs(viewZ(refractedUV, refractedDepth) - sceneZ) < 15.0
+                  && abs(transmitted.a - base.a) < 0.03) {
+                base = transmitted;
+              }
+            }
           }
 
           if (depth < 0.99999) {
-            float waterPath = max(0.0, (frontZ - viewZ(screenUV, depth)) / -incident.z);
-            vec3 transmission = exp(-vec3(0.00068, 0.00029, 0.00016) * waterPath);
+            float waterPath = max(0.0, (frontZ - sceneZ) / -incident.z);
+            vec3 transmission = exp(-vec3(0.00048, 0.00023, 0.00011) * waterPath);
             base.rgb = base.rgb * transmission
                      + vec3(0.025, 0.16, 0.21) * (1.0 - transmission) * base.a;
+            vec3 point = incident * (sceneZ / incident.z);
+            float waveA = sin(point.x * 0.040 + point.z * 0.028 + sin(point.y * 0.026 + elapsed * 0.8));
+            float waveB = sin(point.z * 0.051 - point.x * 0.023 + point.y * 0.018 - elapsed * 1.15);
+            float caustic = pow(max(0.0, waveA * waveB), 3.5) * exp(-waterPath * 0.00065);
+            base.rgb += vec3(0.13, 0.24, 0.27) * caustic * base.a;
           }
 
           if (incident.y > 0.001) {
@@ -199,7 +219,7 @@ export class RayTracedWater {
             vec3 surface = incident * surfaceDistance;
             float worldZ = surface.z + cameraPositionZ;
             if (worldZ > -425.0 && worldZ < 350.0 &&
-                (depth >= 0.99999 || surface.z > viewZ(screenUV, depth))) {
+                (depth >= 0.99999 || surface.z > sceneZ)) {
               vec3 normal = normalize(vec3(
                 0.055 * sin(surface.x * 0.017 + surface.z * 0.009 + elapsed * 1.5),
                 1.0,
@@ -219,6 +239,20 @@ export class RayTracedWater {
             }
           }
 
+          // Shafts from the surface remain visible over both solid geometry
+          // and image backgrounds behind the transparent canvas.
+          float shafts = 0.0;
+          for (int beam = 0; beam < 4; ++beam) {
+            float lane = float(beam);
+            float center = 0.12 + lane * 0.23 + (1.0 - screenUV.y) * 0.15
+                           + 0.025 * sin(elapsed * 0.33 + lane * 2.2);
+            float width = 0.021 + (1.0 - screenUV.y) * 0.024;
+            float spread = (screenUV.x - center) / width;
+            shafts += exp(-spread * spread) * (0.73 + 0.27 * sin(elapsed * 0.54 + lane));
+          }
+          float scatter = min(0.22, shafts * smoothstep(0.04, 0.97, screenUV.y) * 0.22);
+          base = vec4(vec3(0.36, 0.75, 0.79) * scatter, scatter) + base * (1.0 - scatter);
+
           gl_FragColor = vec4(base.rgb / max(base.a, 0.00001), base.a);
           #include <colorspace_fragment>
           gl_FragColor.rgb *= gl_FragColor.a;
@@ -233,7 +267,9 @@ export class RayTracedWater {
   begin(camera, viewHeight, elapsed) {
     const renderer = this.renderer;
     renderer.getDrawingBufferSize(this.size);
-    this.target.setSize(Math.max(1, Math.floor(this.size.x * .8)), Math.max(1, Math.floor(this.size.y * .8)));
+    this.size.set(Math.max(1, this.size.x), Math.max(1, this.size.y));
+    this.target.setSize(this.size.x, this.size.y);
+    this.uniforms.resolution.value.copy(this.size);
     this.uniforms.projection.value.copy(camera.projectionMatrix);
     this.uniforms.inverseProjection.value.copy(camera.projectionMatrixInverse);
     this.uniforms.cameraPositionZ.value = camera.position.z;

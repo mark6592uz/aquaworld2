@@ -366,10 +366,14 @@ export class AquariumRenderer {
     const frameStarted=performance.now();
     const dt=Math.min((now-this.last)/1000,.05);this.last=now;
     const swimmers=[...this.entities.values()].filter(e=>e.kind==='fish'&&e.data.health!=='dead').map(e=>e.motion);
+    const schoolLeaders=new Map();
+    for(const swimmer of swimmers){
+      if(swimmer.schoolId!==null&&!schoolLeaders.has(swimmer.schoolId))schoolLeaders.set(swimmer.schoolId,swimmer);
+    }
     for(const [key,e] of this.entities){
       if(e.kind==='fish'){
         if(e.data.health==='dead'){e.group.rotation.z=Math.PI;e.group.position.y=Math.min(275,e.group.position.y+dt*8);continue;}
-        stepSwimmer(e.motion,dt,swimmers);
+        stepSwimmer(e.motion,dt,swimmers,schoolLeaders.get(e.motion.schoolId));
         e.animationTime+=dt*THREE.MathUtils.clamp(.4+e.motion.speed/Math.max(.001,e.motion.cruiseSpeed)*.6,.35,1.8);
         for(const rig of e.group.userData.rigs??[]){
           stepFishRig(rig,dt,{motion:e.motion,config:e.item.originalMotion});

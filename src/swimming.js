@@ -5,6 +5,7 @@ const X=new Vector3(1,0,0);
 const bounds={x:525,y:240,zMin:-180,zMax:270};
 const clamp=MathUtils.clamp;
 const delta=new Vector3(),heading=new Vector3(),separation=new Vector3();
+const schoolHeading=new Vector3(),neighborHeading=new Vector3();
 const desiredQuaternion=new Quaternion(),rotation=new Euler(0,0,0,'YZX'),schoolCenter=new Vector3();
 
 function catalogSchoolId(model) {
@@ -60,7 +61,6 @@ function sourcePulse(s) {
     s.waterAnimation={slot:'9',phase:0};s.sourceNoseFrames=0;
     s.state='coast';s.stateTime=m.wpush_prepare_t*SOURCE_STEP_SECONDS;
   }else sourceRun(s,chill);
-  chooseTarget(s);
 }
 
 function sourceAdvance(s) {
@@ -151,7 +151,8 @@ export function createSwimmer(position, quaternion, model={}, random=Math.random
       waveAmplitude:0,waveFrequency:0,waveRenderAmplitude:0,sourceSpeed:0,smoothedSourceSpeed:0,steadyPhase:0,stepStart:new Vector3(),
       sourceMotion:true,sourceSteps:[],navigationFidelity:'reconstructed steering with recovered source motion settings'});
     sourcePulse(swimmer);
-  }else chooseTarget(swimmer);
+  }
+  chooseTarget(swimmer);
   return swimmer;
 }
 
@@ -161,7 +162,11 @@ export function chooseTarget(s) {
   const floor=motion?Math.max(0,motion.pref_walk_ground)+Math.max(0,motion.pref_walk_gnd_explore):Number(s.model.prefer_walk_floor??0);
   const walk=motion?Math.max(0,motion.pref_walk_std)+Math.max(0,motion.pref_walk_glass):Number(s.model.prefer_walk??1);
   const y=floor>0&&r()<floor/(floor+walk)?-205+r()*55:clamp(s.position.y+(r()-.5)*240,-210,220);
-  s.target.set((r()-.5)*980,y,-130+r()*350);
+  // Cross the tank toward an outer lane, then pick a new depth on the return.
+  // A propulsion pulse can end several times before a fish reaches this waypoint.
+  const side=Math.abs(s.position.x)>bounds.x*.21?-Math.sign(s.position.x):r()<.5?-1:1;
+  s.target.set(side*bounds.x*(.66+r()*.13),y,-130+r()*350);
+  s.targetExpiresAt=s.age+clamp(20+3*s.position.distanceTo(s.target)/Math.max(7,s.cruiseSpeed),35,180);
 }
 
 export function pursueFood(s,point) {
@@ -171,13 +176,13 @@ export function pursueFood(s,point) {
 }
 
 // Motion follows the fish's heading. It cannot slide sideways while turning.
-export function stepSwimmer(s,dt,neighbours=[]) {
+export function stepSwimmer(s,dt,neighbours=[],leader=null) {
   if(s.sourceMotion){
     s.sourceSteps.length=0;
     s.sourceAccumulator+=clamp(dt,0,.05);
     while(s.sourceAccumulator>SOURCE_STEP_SECONDS){
       s.stepStart.copy(s.position);
-      sourceAdvance(s);stepSwimmerFrame(s,SOURCE_STEP_SECONDS,neighbours);s.sourceAccumulator-=SOURCE_STEP_SECONDS;
+      sourceAdvance(s);stepSwimmerFrame(s,SOURCE_STEP_SECONDS,neighbours,leader);s.sourceAccumulator-=SOURCE_STEP_SECONDS;
       s.sourceSpeed=s.position.distanceTo(s.stepStart)/sourceMovementProfile(s.model).scale;
       const weight=Math.min(.0625,1/Math.max(1,s.model.speedFrameCount??1));
       s.smoothedSourceSpeed=s.sourceSpeed*weight+s.smoothedSourceSpeed*(1-weight);
@@ -189,40 +194,54 @@ export function stepSwimmer(s,dt,neighbours=[]) {
     }
     return s;
   }
-  return stepSwimmerFrame(s,dt,neighbours);
+  return stepSwimmerFrame(s,dt,neighbours,leader);
 }
 
-function stepSwimmerFrame(s,dt,neighbours=[]) {
+function stepSwimmerFrame(s,dt,neighbours,leader) {
   dt=clamp(dt,0,.05);
   s.age+=dt;
-  if(!s.sourceMotion)s.stateTime-=dt;s.feedingTime=Math.max(0,s.feedingTime-dt);
-  delta.copy(s.target).sub(s.position);
-  if(delta.lengthSq()<55*55 && s.feedingTime===0)chooseTarget(s);
+  if(!s.sourceMotion)s.stateTime-=dt;
+  const wasFeeding=s.feedingTime>0;
+  s.feedingTime=Math.max(0,s.feedingTime-dt);
+  const cruisingWithSchool=!s.feedingTime&&leader&&leader!==s&&!leader.feedingTime;
+  if(!s.feedingTime&&!cruisingWithSchool){
+    delta.copy(s.target).sub(s.position);
+    const reachedLane=Math.abs(s.target.x)>bounds.x*.6&&Math.abs(delta.x)<48;
+    if(wasFeeding||reachedLane||delta.lengthSq()<55*55||s.age>=s.targetExpiresAt)chooseTarget(s);
+  }
   if(!s.sourceMotion&&s.stateTime<=0 && s.feedingTime===0){
     const restPreference=Number(s.model.prefer_rest??.1),walkPreference=Number(s.model.prefer_walk??1);
     const rests=clamp(Number(s.model.walk_pauses??.2)+restPreference/(walkPreference+restPreference+1),0,.85);
     s.state=s.state==='cruise'&&s.random()<rests?'hover':s.state==='cruise'?'coast':'cruise';
     const pauseMin=Number(s.model.walk_pause_min??400)/1000,pauseMax=Number(s.model.walk_pause_max??1100)/1000;
     s.stateTime=s.state==='hover'?Math.max(.05,pauseMin+s.random()*Math.max(0,pauseMax-pauseMin)):s.state==='coast'?1+s.random()*1.5:3+s.random()*5;
-    if(s.state==='cruise')chooseTarget(s);
   }
-  heading.copy(s.target).sub(s.position).normalize();
+  heading.copy(cruisingWithSchool?leader.target:s.target);
+  if(cruisingWithSchool){
+    heading.y+=Math.sin(s.phase)*42;
+    heading.z+=Math.cos(s.phase)*68;
+  }
+  heading.sub(s.position).normalize();
   // A shallow pitch preserves the upright posture used by real aquarium fish.
   heading.y=clamp(heading.y,-.35,.35);
   separation.set(0,0,0);
-  let schoolCount=0;schoolCenter.set(0,0,0);
+  let schoolCount=0;schoolCenter.set(0,0,0);schoolHeading.set(0,0,0);
   for(const n of neighbours){
     if(n===s)continue;
     delta.copy(s.position).sub(n.position);
     const distance=delta.length();
     const spacing=Math.max(55,Math.min(130,(Number(s.model.chord_length??155)+Number(n.model.chord_length??155))*.18));
     if(distance>0&&distance<spacing)separation.addScaledVector(delta,(spacing-distance)/(spacing*distance));
-    if(s.schoolId!==null&&n.schoolId===s.schoolId&&distance<230){
-      heading.addScaledVector(n.velocity.clone().normalize(),.08);schoolCount++;
+    if(s.feedingTime===0&&s.schoolId!==null&&n.schoolId===s.schoolId&&distance<230){
+      schoolHeading.add(neighborHeading.copy(n.velocity).normalize());schoolCount++;
       schoolCenter.add(n.position);
     }
   }
-  if(schoolCount&&s.feedingTime===0){schoolCenter.multiplyScalar(1/schoolCount).sub(s.position);if(schoolCenter.lengthSq()>80*80)heading.addScaledVector(schoolCenter.normalize(),.22);}
+  if(schoolCount){
+    heading.addScaledVector(schoolHeading,.23/schoolCount);
+    schoolCenter.multiplyScalar(1/schoolCount).sub(s.position);
+    if(schoolCenter.lengthSq()>100*100)heading.addScaledVector(schoolCenter.normalize(),.14);
+  }
   heading.addScaledVector(separation,1.8);
   // Turn before the glass rather than snapping or bouncing at its surface.
   const forward=X.clone().applyQuaternion(s.quaternion);
