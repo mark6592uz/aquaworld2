@@ -1,7 +1,7 @@
 import * as THREE from '../vendor/three.module.js';
 import { createSwimmer, stepSwimmer, pursueFood, animationSample, fishModelTransform } from './swimming.js';
 import { SIZE_STEPS } from './biology.js';
-import { WaterEffects, RayTracedWater } from './water-effects.js';
+import { WaterEffects, RayTracedWater, causticGLSL } from './water-effects.js';
 import { assetURL } from './content.js';
 import { createFishRig, bindFishMesh, stepFishRig } from './skeletal-animation.js';
 import { stepOriginalSpine } from './aq3-spine.js';
@@ -114,12 +114,16 @@ async function makeModel(item, fry=false) {
           shader.uniforms.waterStrength={value:1};
           shader.vertexShader='varying vec3 fishWorldPosition;\n'+shader.vertexShader;
           shader.vertexShader=shader.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nfishWorldPosition=(modelMatrix*vec4(transformed,1.0)).xyz;');
-          shader.fragmentShader='uniform float waterTime; uniform float waterStrength; varying vec3 fishWorldPosition;\n'+shader.fragmentShader;
-          shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
-            float causticA=sin(fishWorldPosition.x*.028+fishWorldPosition.y*.018+waterTime*.65);
-            float causticB=sin(fishWorldPosition.z*.035-fishWorldPosition.y*.025-waterTime*.43);
-            float caustic=pow(max(0.0,causticA*causticB),6.0);
-            diffuseColor.rgb*=1.0+(-0.04+caustic*0.24)*waterStrength;`);
+          shader.fragmentShader='uniform float waterTime; uniform float waterStrength; varying vec3 fishWorldPosition;\n'+causticGLSL+shader.fragmentShader;
+          if(item.kind!=='background'){
+            shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>',`
+              vec2 litPoint = fishWorldPosition.xz * 0.032
+                + fishWorldPosition.y * vec2(0.015, 0.023);
+              float lightRipple = aquariumCaustic(litPoint, waterTime) * waterStrength;
+              outgoingLight += (vec3(0.075, 0.105, 0.12) + outgoingLight * 0.5) * lightRipple;
+              #include <opaque_fragment>
+            `);
+          }
         }
         mat.userData.shader=shader;
       };

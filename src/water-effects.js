@@ -1,5 +1,17 @@
 import * as THREE from '../vendor/three.module.js';
 
+// A drifting, warped grid approximates light focused by overlapping surface waves.
+export const causticGLSL = `
+  float aquariumCaustic(vec2 p, float t) {
+    vec2 q = p + 0.55 * sin(p.yx * vec2(0.81, 1.22) + t * vec2(0.69, -0.53));
+    float a = sin(q.x + 0.58 * sin(q.y * 0.9 - t * 0.85) + t * 0.37);
+    float b = sin(q.y + 0.62 * sin(q.x * 0.82 + t * 0.66) - t * 0.44);
+    float filament = 1.0 - smoothstep(0.025, 0.28, abs(a * b));
+    float flicker = 0.65 + 0.35 * sin(q.x * 0.61 - q.y * 0.42 + t * 1.4);
+    return filament * flicker;
+  }
+`;
+
 // A small, fixed particle pool: no new geometry or objects during animation.
 export class WaterEffects {
   constructor(scene,camera,{lowPower=false,reducedMotion=false}={}){
@@ -9,6 +21,7 @@ export class WaterEffects {
       uniforms:this.uniforms,transparent:true,depthWrite:false,depthTest:false,
       vertexShader:`varying vec2 waterUV;void main(){waterUV=uv;gl_Position=vec4(position.xy,0.999,1.0);}`,
       fragmentShader:`varying vec2 waterUV;uniform float time;uniform float strength;
+        ${causticGLSL}
         void main(){
           vec2 p=waterUV;float rays=0.0;
           for(int i=0;i<5;i++){
@@ -19,12 +32,15 @@ export class WaterEffects {
             rays+=beam*(0.65+0.35*sin(time*0.24+f*1.7));
           }
           rays*=smoothstep(0.02,0.95,p.y)*0.12;
-          vec2 q=p*vec2(15.0,11.0);
-          float ripple=sin(q.x+sin(q.y+time*0.3))+sin(q.y*1.2-time*0.24+sin(q.x*0.8));
-          float caustic=pow(1.0-abs(sin(ripple*2.2)),14.0)*(1.0-smoothstep(0.15,0.65,p.y))*0.065;
+          // Perspective compression puts the small ripples at the far edge
+          // of the floor and wider light patches against the front glass.
+          float depth = 1.0 / (0.31 + p.y * 2.35);
+          vec2 floorPoint = vec2((p.x - 0.5) * depth * 24.0, depth * 8.0);
+          float floorMask = 1.0 - smoothstep(0.17, 0.32, p.y);
+          float caustic = aquariumCaustic(floorPoint, time) * floorMask * 0.30;
           float edge=pow(abs(p.x-0.5)*2.0,2.0)*0.035;
           float haze=(1.0-p.y)*0.025+edge;
-          vec3 lightColour=mix(vec3(0.13,0.48,0.55),vec3(0.72,0.93,0.91),clamp((rays+caustic)*6.0,0.0,1.0));
+          vec3 lightColour=mix(vec3(0.13,0.48,0.55),vec3(0.72,0.93,0.91),clamp(rays*5.0+caustic*9.0,0.0,1.0));
           gl_FragColor=vec4(lightColour,(rays+caustic+haze)*strength);
         }`
     }));
@@ -207,11 +223,6 @@ export class RayTracedWater {
             vec3 transmission = exp(-vec3(0.00048, 0.00023, 0.00011) * waterPath);
             base.rgb = base.rgb * transmission
                      + vec3(0.025, 0.16, 0.21) * (1.0 - transmission) * base.a;
-            vec3 point = incident * (sceneZ / incident.z);
-            float waveA = sin(point.x * 0.040 + point.z * 0.028 + sin(point.y * 0.026 + elapsed * 0.8));
-            float waveB = sin(point.z * 0.051 - point.x * 0.023 + point.y * 0.018 - elapsed * 1.15);
-            float caustic = pow(max(0.0, waveA * waveB), 3.5) * exp(-waterPath * 0.00065);
-            base.rgb += vec3(0.13, 0.24, 0.27) * caustic * base.a;
           }
 
           if (incident.y > 0.001) {
