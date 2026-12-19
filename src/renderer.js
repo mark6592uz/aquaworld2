@@ -236,6 +236,7 @@ export class AquariumRenderer {
   }
   async showTank(tank) {
     const revision=++this.revision;this.clear();this.tank=tank;
+    this.setSnowfall(this.snowfall);
     const background=this.catalog[tank.background];if(background?.parts?.length){const group=await makeModel(background);if(this.revision!==revision){this.dispose(group);return;}
       group.scale.z=-1;this.backgroundRoot=group;this.backgroundScene=new THREE.Scene();this.backgroundScene.add(group);
       this.backgroundCamera=new THREE.OrthographicCamera(-1,1,1,-1,1,100000);
@@ -298,6 +299,12 @@ export class AquariumRenderer {
     return entity;
   }
   select(entity){this.selected=entity?entity.kind+':'+entity.data.id:null;}
+  setSnowfall(mode){
+    this.snowfall=mode??'auto';
+    const theme=this.catalog[this.tank?.background]?.seasonalTheme;
+    const winter=theme==='Winter'||theme==='Christmas';
+    this.waterEffects.setSnow(this.snowfall==='on'||(this.snowfall==='auto'&&winter));
+  }
   setEffects(mode){
     this.waterEffects.setMode(mode);
     if(mode==='raytraced'){
