@@ -269,6 +269,7 @@ export class AquariumRenderer {
       const unit=e.deltaMode===1?16:e.deltaMode===2?canvas.clientWidth:1;
       this.panTo(this.panX+(e.deltaX||e.deltaY)*unit*this.viewWidth/canvas.clientWidth);
     },{passive:false});
+    this.resize();
     this.last=performance.now();this.tick=this.tick.bind(this);requestAnimationFrame(this.tick);
   }
   resize(){
