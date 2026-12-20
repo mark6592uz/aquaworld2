@@ -16,9 +16,20 @@ export function fitBackground(group,camera,aspect) {
   const size=bounds.getSize(new Vector3()),center=bounds.getCenter(new Vector3());
   aspect=Math.max(.01,aspect);
   // Trim the transparent outer border of the original scene textures.
-  const width=Math.min(Math.max(size.x,1),Math.max(size.y,1)*aspect)*.94,height=width/aspect;
-  camera.left=center.x-width/2;camera.right=center.x+width/2;
+  const safeWidth=Math.max(size.x,1)*.94;
+  const width=Math.min(safeWidth,Math.max(size.y,1)*aspect*.94),height=width/aspect;
+  const frame={width,height,bounds,centerX:center.x,panLimit:Math.min(width*.25,(safeWidth-width)/2)};
+  camera.clearViewOffset();
   camera.bottom=bounds.min.y+size.y*.03;camera.top=camera.bottom+height;
+  panBackground(camera,frame,0);
+  return frame;
+}
+
+// Move only through artwork outside the fitted frame. Keep the original scale
+// and the floor line fixed while the player pans the interactive aquarium.
+export function panBackground(camera,frame,pan) {
+  const center=frame.centerX+Math.max(-1,Math.min(1,pan))*frame.panLimit;
+  camera.left=center-frame.width/2;
+  camera.right=center+frame.width/2;
   camera.updateProjectionMatrix();
-  return {width,height,bounds};
 }

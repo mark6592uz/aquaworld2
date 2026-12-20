@@ -6,7 +6,7 @@ import { assetURL } from './content.js';
 import { createFishRig, bindFishMesh, stepFishRig } from './skeletal-animation.js';
 import { stepOriginalSpine } from './aq3-spine.js';
 import { batchFishMeshes } from './fish-meshes.js';
-import { fitBackground } from './background-fit.js';
+import { fitBackground, panBackground } from './background-fit.js';
 
 const PANORAMA_WIDTH=1.5, FISH_DISPLAY_SCALE=1.22;
 const jsonCache = new Map(), textureCache = new Map();
@@ -280,7 +280,7 @@ export class AquariumRenderer {
     this.viewHeight=viewHeight;this.viewWidth=viewHeight*this.camera.aspect;
     this.tankBounds.x=this.viewWidth*PANORAMA_WIDTH/2-35;
     this.floorY=-viewHeight/2+35;
-    if(this.backgroundRoot){fitBackground(this.backgroundRoot,this.backgroundCamera,this.camera.aspect*PANORAMA_WIDTH);this.decorFloorY=this.floorY;}
+    if(this.backgroundRoot){this.backgroundFrame=fitBackground(this.backgroundRoot,this.backgroundCamera,this.camera.aspect);this.decorFloorY=this.floorY;}
     for(const e of this.entities?.values()??[])if(e.kind==='decor')e.group.position.y=(this.decorFloorY??this.floorY)+(e.data.y??-300)+300;
     if(this.floorMesh)this.floorMesh.position.y=this.floorY;
     this.camera.fov=THREE.MathUtils.radToDeg(2*Math.atan(viewHeight/(2*1800)));
@@ -296,15 +296,9 @@ export class AquariumRenderer {
     this.camera.updateMatrixWorld();
     const aquarium=this.canvas.parentElement;
     const background=aquarium.querySelector('#background');
-    if(background){
-      background.style.backgroundSize=(PANORAMA_WIDTH*100)+'% 100%';
-      background.style.backgroundPosition=(50+50*this.panX/limit)+'% center';
-    }
-    if(this.backgroundCamera){
-      const width=aquarium.clientWidth,height=aquarium.clientHeight;
-      const offset=width*(PANORAMA_WIDTH-1)/2+this.panX*width/this.viewWidth;
-      this.backgroundCamera.setViewOffset(width*PANORAMA_WIDTH,height,offset,0,width,height);
-    }
+    this.backgroundPosition=(1+this.panX/limit)/2;
+    if(background)background.style.backgroundPosition=(this.backgroundPosition*100)+'% bottom';
+    if(this.backgroundFrame)panBackground(this.backgroundCamera,this.backgroundFrame,this.panX/limit);
   }
   async showTank(tank) {
     const revision=++this.revision;this.clear();
@@ -315,7 +309,7 @@ export class AquariumRenderer {
       group.scale.z=-1;this.backgroundRoot=group;this.backgroundScene=new THREE.Scene();this.backgroundScene.add(group);
       this.backgroundCamera=new THREE.OrthographicCamera(-1,1,1,-1,1,100000);
       this.backgroundCamera.position.set(0,6000,30000);this.backgroundCamera.lookAt(0,0,0);
-      fitBackground(group,this.backgroundCamera,this.camera.aspect*PANORAMA_WIDTH);this.decorFloorY=this.floorY??-300;
+      this.backgroundFrame=fitBackground(group,this.backgroundCamera,this.camera.aspect);this.decorFloorY=this.floorY??-300;
       this.panTo(this.panX);
 
     }
@@ -348,7 +342,7 @@ export class AquariumRenderer {
     entity.group.scale.setScalar(FISH_DISPLAY_SCALE*length/Math.max(entity.group.userData.size.x,1)*(SIZE_STEPS[4+(entity.data.sizeStep??0)]??1));
     if(entity.motion)entity.motion.model.sourceScale=entity.group.scale.x*entity.group.userData.size.x/FISH_DISPLAY_SCALE/Math.max(1,Number(entity.item.originalMotion?.adult_size??entity.group.userData.size.x));
   }
-  clear(){if(this.floorMesh){this.floorMesh.material.map?.dispose();this.dispose(this.floorMesh);this.floorMesh=null;}if(this.backgroundRoot){this.dispose(this.backgroundRoot);this.backgroundRoot=null;this.backgroundScene=null;}for(const e of this.entities.values())this.dispose(e.group);this.entities.clear();for(const p of this.food)this.dispose(p.mesh);this.food=[];}
+  clear(){if(this.floorMesh){this.floorMesh.material.map?.dispose();this.dispose(this.floorMesh);this.floorMesh=null;}if(this.backgroundRoot){this.dispose(this.backgroundRoot);this.backgroundRoot=null;this.backgroundScene=null;this.backgroundCamera=null;this.backgroundFrame=null;}for(const e of this.entities.values())this.dispose(e.group);this.entities.clear();for(const p of this.food)this.dispose(p.mesh);this.food=[];}
   dispose(group){this.scene.remove(group);for(const rig of group.userData.rigs??[])rig.skeleton.dispose();group.traverse(o=>{o.geometry?.dispose();if(o.material)o.material.dispose();});}
   async add(data,kind,revision=this.revision) {
     const baseItem=this.catalog[data.speciesId??data.itemId];if(!baseItem)return;const item=data.skin!==undefined?{...baseItem,skin:String(data.skin)}:baseItem;
