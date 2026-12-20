@@ -6,7 +6,7 @@ import { assetURL } from './content.js';
 import { createFishRig, bindFishMesh, stepFishRig } from './skeletal-animation.js';
 import { stepOriginalSpine } from './aq3-spine.js';
 import { batchFishMeshes } from './fish-meshes.js';
-import { fitBackground, panBackground } from './background-fit.js';
+import { fitBackground, panBackground, extendBackgroundPixels } from './background-fit.js';
 
 const PANORAMA_WIDTH=1.5, FISH_DISPLAY_SCALE=1.22;
 const jsonCache = new Map(), textureCache = new Map();
@@ -281,7 +281,7 @@ export class AquariumRenderer {
     this.viewHeight=viewHeight;this.viewWidth=viewHeight*this.camera.aspect;
     this.tankBounds.x=this.viewWidth*PANORAMA_WIDTH/2-35;
     this.floorY=-viewHeight/2+35;
-    if(this.backgroundRoot){this.backgroundFrame=fitBackground(this.backgroundRoot,this.backgroundCamera,this.camera.aspect);this.decorFloorY=this.floorY;}
+    if(this.backgroundRoot){this.backgroundFrame=fitBackground(this.backgroundRoot,this.backgroundCamera,this.camera.aspect,this.backgroundCoverage);this.decorFloorY=this.floorY;}
     for(const e of this.entities?.values()??[])if(e.kind==='decor')e.group.position.y=(this.decorFloorY??this.floorY)+(e.data.y??-300)+300;
     if(this.floorMesh)this.floorMesh.position.y=this.floorY;
     this.camera.fov=THREE.MathUtils.radToDeg(2*Math.atan(viewHeight/(2*1800)));
@@ -299,7 +299,16 @@ export class AquariumRenderer {
     const background=aquarium.querySelector('#background');
     this.backgroundPosition=(1+this.panX/limit)/2;
     if(background)background.style.backgroundPosition=(this.backgroundPosition*100)+'% bottom';
-    if(this.backgroundFrame)panBackground(this.backgroundCamera,this.backgroundFrame,this.panX/limit);
+    if(this.backgroundFrame){
+      panBackground(this.backgroundCamera,this.backgroundFrame,this.panX/limit);
+      const uniforms=this.backgroundFill?.material.uniforms;
+      if(uniforms){
+        const {bounds}=this.backgroundFrame,camera=this.backgroundCamera;
+        const width=bounds.max.x-bounds.min.x,height=bounds.max.y-bounds.min.y;
+        uniforms.origin.value.set((camera.left-bounds.min.x)/width,(camera.bottom-bounds.min.y)/height);
+        uniforms.span.value.set((camera.right-camera.left)/width,(camera.top-camera.bottom)/height);
+      }
+    }
   }
   async showTank(tank) {
     const revision=++this.revision;this.clear();
@@ -310,11 +319,60 @@ export class AquariumRenderer {
       group.scale.z=-1;this.backgroundRoot=group;this.backgroundScene=new THREE.Scene();this.backgroundScene.add(group);
       this.backgroundCamera=new THREE.OrthographicCamera(-1,1,1,-1,1,100000);
       this.backgroundCamera.position.set(0,6000,30000);this.backgroundCamera.lookAt(0,0,0);
-      this.backgroundFrame=fitBackground(group,this.backgroundCamera,this.camera.aspect);this.decorFloorY=this.floorY??-300;
+      const fit=fitBackground(group,this.backgroundCamera,this.camera.aspect);
+      this.backgroundCoverage=fit?this.measureBackground(fit.bounds):null;
+      if(this.backgroundCoverage)this.attachBackgroundFill();
+      this.backgroundFrame=fitBackground(group,this.backgroundCamera,this.camera.aspect,this.backgroundCoverage);
+      this.decorFloorY=this.floorY??-300;
       this.panTo(this.panX);
 
     }
     await Promise.all([...tank.decor.map(d=>this.add(d,'decor',revision)),...tank.fish.map(f=>this.add(f,'fish',revision))]);
+  }
+  measureBackground(bounds){
+    const columns=384,rows=256;
+    const pixels=new Uint8Array(columns*rows*4);
+    const renderer=this.renderer,camera=this.backgroundCamera;
+    const probe=new THREE.WebGLRenderTarget(columns,rows);
+    const previous=renderer.getRenderTarget(),alpha=renderer.getClearAlpha();
+    camera.clearViewOffset();
+    camera.left=bounds.min.x;camera.right=bounds.max.x;
+    camera.bottom=bounds.min.y;camera.top=bounds.max.y;
+    camera.updateProjectionMatrix();
+    try{
+      renderer.setClearAlpha(0);
+      renderer.setRenderTarget(probe);
+      renderer.clear();
+      renderer.render(this.backgroundScene,camera);
+      renderer.readRenderTargetPixels(probe,0,0,columns,rows,pixels);
+    }finally{
+      renderer.setRenderTarget(previous);
+      renderer.setClearAlpha(alpha);
+      probe.dispose();
+    }
+    return {pixels,columns,rows};
+  }
+  attachBackgroundFill(){
+    const coverage=this.backgroundCoverage;
+    const pixels=extendBackgroundPixels(coverage);
+    if(!pixels)return;
+    const texture=new THREE.DataTexture(pixels,coverage.columns,coverage.rows,THREE.RGBAFormat);
+    texture.minFilter=texture.magFilter=THREE.LinearFilter;
+    texture.needsUpdate=true;
+    const fill=new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMaterial({
+      uniforms:{backdrop:{value:texture},origin:{value:new THREE.Vector2()},span:{value:new THREE.Vector2(1,1)}},
+      depthTest:false,depthWrite:false,
+      vertexShader:'varying vec2 backdropUV;void main(){backdropUV=uv;gl_Position=vec4(position.xy,0.99,1.0);}',
+      fragmentShader: `uniform sampler2D backdrop;uniform vec2 origin;uniform vec2 span;varying vec2 backdropUV;
+        void main(){
+          gl_FragColor=texture2D(backdrop,clamp(origin+backdropUV*span,0.0,1.0));
+          #include <colorspace_fragment>
+        }`,
+    }));
+    fill.frustumCulled=false;
+    fill.renderOrder=-100;
+    this.backgroundFill=fill;
+    this.backgroundScene.add(fill);
   }
   // Growth must not clear the scene or reset the currently active tool.
   async refreshFish(){
@@ -343,7 +401,13 @@ export class AquariumRenderer {
     entity.group.scale.setScalar(FISH_DISPLAY_SCALE*length/Math.max(entity.group.userData.size.x,1)*(SIZE_STEPS[4+(entity.data.sizeStep??0)]??1));
     if(entity.motion)entity.motion.model.sourceScale=entity.group.scale.x*entity.group.userData.size.x/FISH_DISPLAY_SCALE/Math.max(1,Number(entity.item.originalMotion?.adult_size??entity.group.userData.size.x));
   }
-  clear(){if(this.floorMesh){this.floorMesh.material.map?.dispose();this.dispose(this.floorMesh);this.floorMesh=null;}if(this.backgroundRoot){this.dispose(this.backgroundRoot);this.backgroundRoot=null;this.backgroundScene=null;this.backgroundCamera=null;this.backgroundFrame=null;}for(const e of this.entities.values())this.dispose(e.group);this.entities.clear();for(const p of this.food)this.dispose(p.mesh);this.food=[];}
+  clear(){
+    if(this.backgroundFill){
+      this.backgroundFill.material.uniforms.backdrop.value.dispose();
+      this.dispose(this.backgroundFill);
+      this.backgroundFill=null;
+    }
+    if(this.floorMesh){this.floorMesh.material.map?.dispose();this.dispose(this.floorMesh);this.floorMesh=null;}if(this.backgroundRoot){this.dispose(this.backgroundRoot);this.backgroundRoot=null;this.backgroundScene=null;this.backgroundCamera=null;this.backgroundFrame=null;this.backgroundCoverage=null;}for(const e of this.entities.values())this.dispose(e.group);this.entities.clear();for(const p of this.food)this.dispose(p.mesh);this.food=[];}
   dispose(group){this.scene.remove(group);for(const rig of group.userData.rigs??[])rig.skeleton.dispose();group.traverse(o=>{o.geometry?.dispose();if(o.material)o.material.dispose();});}
   async add(data,kind,revision=this.revision) {
     const baseItem=this.catalog[data.speciesId??data.itemId];if(!baseItem)return;const item=data.skin!==undefined?{...baseItem,skin:String(data.skin)}:baseItem;
