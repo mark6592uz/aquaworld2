@@ -293,7 +293,50 @@ function achievements(){
   $('modal-body').querySelectorAll('[data-achievement]').forEach(b=>b.onclick=()=>{try{const before=level();claimAchievement(game,b.dataset.achievement);game.diamonds+=Math.max(0,level()-before);persist();updateHud();achievements();}catch(e){toast(e.message);}});
 }
 
-function help(){modal('AquaWorld Online',`<div class="help-grid"><section class="help-card"><h2>Raise fish</h2><p>Buy fry, feed them, and sell adults. Hungry fish stop growing and may become sick. Sale value reaches its maximum at level 5.</p><p>Every species uses its catalog volume. Start with 50 liters, expand to 500, and own up to ten aquariums.</p></section><section class="help-card"><h2>Build your aquarium</h2><p>Open Shop for fish, pets, decorations and backgrounds. Select decorations to drag, rotate, resize or store them. Use the sponge to clean glass.</p><p>Pets work while fed and healthy during their work period. Some abilities stack; active pets can restrict transfers.</p></section><section class="help-card"><h2>Collect rewards</h2><p>Pop reward bubbles, collect daily visit gifts, open chests and complete five-piece collections. Rewards stay in the inbox until you place them.</p></section><section class="help-card"><h2>Your independent game</h2><p>Uses recovered sequel catalog and artwork with a local simulation. Swimming, reward rolls and scheduling are reconstructed. OK friends, competitions, gifts between accounts and real payments are not connected.</p><p>Settings includes save backups, Developer Content Manager, Admin / God Mode and offline installation.</p></section></div>`);}
+const tutorialSteps=[
+  {tool:'pointer',title:'Meet your fish',body:'Tap a fish to see its growth and hunger. Your starter aquarium already has fish to look after.'},
+  {tool:'food',title:'Feed your fish',body:'Choose Feed fish on the bottom toolbar, then tap the water to drop food. Fed fish grow over time. Choose Select to put the food away.'},
+  {tool:'shop',title:'Build your aquarium',body:'Open Shop to buy fish, decorations, and backgrounds. For fish or decorations, choose an item and tap the tank to place it. Check the available space before buying more fish.'},
+  {tool:'clean',title:'Keep the glass clear',body:'Choose Clean aquarium on the side toolbar and tap the glass. Use Manage fish to see options for selling or moving a fish.'},
+  {tool:'gift',title:'Collect rewards',body:'Pop floating reward bubbles and open Rewards & gifts to claim daily rewards, open chests, and see your collections. Tap Watch Mode any time you want to sit back and enjoy the tank.'},
+];
+let tutorialStep=null;
+function dismissTutorial(){
+  if(tutorialStep===null)return;
+  tutorialStep=null;
+  if(game.tutorialPending){
+    delete game.tutorialPending;
+    persist();
+  }
+  $('side-tools').querySelector('[data-action="help"]')?.focus({preventScroll:true});
+}
+function closeTutorial(){
+  $('modal').close();
+  dismissTutorial();
+}
+function showTutorial(step=0){
+  tutorialStep=step;
+  const {tool,title,body}=tutorialSteps[step];
+  const last=step===tutorialSteps.length-1;
+  modal('How to play',`<section class="tutorial-card" aria-labelledby="tutorial-title">
+    <div class="tutorial-progress">Step ${step+1} of ${tutorialSteps.length}</div>
+    <div class="tutorial-intro">
+      <span class="tutorial-icon ${ORIGINAL_ICONS.has(tool)?'tutorial-original-icon':''}" aria-hidden="true">${icon(tool)}</span>
+      <h2 id="tutorial-title" tabindex="-1">${title}</h2>
+    </div>
+    <p>${body}</p>
+    <div class="tutorial-actions">
+      <button type="button" id="tutorial-skip" class="blue-btn">Skip tutorial</button>
+      <button type="button" id="tutorial-back" class="blue-btn" ${step===0?'hidden':''}>Back</button>
+      <button type="button" id="tutorial-next" class="blue-btn">${last?'Start playing':'Next'}</button>
+    </div>
+  </section>`);
+  $('tutorial-title').focus({preventScroll:true});
+  $('tutorial-skip').onclick=closeTutorial;
+  $('tutorial-back').onclick=()=>showTutorial(step-1);
+  $('tutorial-next').onclick=()=>last?closeTutorial():showTutorial(step+1);
+}
+function help(){modal('AquaWorld Online',`<p><button type="button" id="help-tutorial" class="blue-btn">Play tutorial</button></p><div class="help-grid"><section class="help-card"><h2>Raise fish</h2><p>Buy fry, feed them, and sell adults. Hungry fish stop growing and may become sick. Sale value reaches its maximum at level 5.</p><p>Every species uses its catalog volume. Start with 50 liters, expand to 500, and own up to ten aquariums.</p></section><section class="help-card"><h2>Build your aquarium</h2><p>Open Shop for fish, pets, decorations and backgrounds. Select decorations to drag, rotate, resize or store them. Use the sponge to clean glass.</p><p>Pets work while fed and healthy during their work period. Some abilities stack; active pets can restrict transfers.</p></section><section class="help-card"><h2>Collect rewards</h2><p>Pop reward bubbles, collect daily visit gifts, open chests and complete five-piece collections. Rewards stay in the inbox until you place them.</p></section><section class="help-card"><h2>Your independent game</h2><p>Uses recovered sequel catalog and artwork with a local simulation. Swimming, reward rolls and scheduling are reconstructed. OK friends, competitions, gifts between accounts and real payments are not connected.</p><p>Settings includes save backups, Developer Content Manager, Admin / God Mode and offline installation.</p></section></div>`);$('help-tutorial').onclick=()=>showTutorial();}
 
 function bankPanel(){
  modal('Bank',`<p>${fmt(game.coins)} coins · ${fmt(game.diamonds)} diamonds</p><p>Real payments are not connected. Use Admin / God Mode to test currency packs in your independent aquarium.</p><button class="blue-btn" id="bank-admin">Admin / God Mode</button><button class="blue-btn" id="bank-catalog">Return to shop</button>`);
@@ -422,11 +465,14 @@ async function init(){
   }return [i.id,i];}));
   baseItems=items.slice();baseCatalog={...catalog};
   let raw;try{raw=localStorage.getItem(STORE);if(raw){const s=JSON.parse(raw);validateSave(s);game=s;}}catch{toast('A previous save could not be loaded. Starting a new aquarium.');}
-  if(!game)game=newGame();syncContentCatalog(game.developerContent??[]);ensureAdmin(game);sound=new AquariumAudio(audioConfig,game.audio,toast);game.audio=sound.settings;if(raw&&game){const away=Math.max(0,Date.now()-(game.savedAt??Date.now()))*game.speed;const until=game.updatedAt+away;for(const t of game.tanks){const feeder=t.decor.find(d=>FEEDERS[d.itemId]&&d.expiresAt>game.updatedAt);if(feeder)feedFromFeeder(t,Math.min(until,feeder.expiresAt));}advance(game,catalog,until,defaultRules);}
+  if(!game){game=newGame();game.tutorialPending=true;}syncContentCatalog(game.developerContent??[]);ensureAdmin(game);sound=new AquariumAudio(audioConfig,game.audio,toast);game.audio=sound.settings;if(raw&&game){const away=Math.max(0,Date.now()-(game.savedAt??Date.now()))*game.speed;const until=game.updatedAt+away;for(const t of game.tanks){const feeder=t.decor.find(d=>FEEDERS[d.itemId]&&d.expiresAt>game.updatedAt);if(feeder)feedFromFeeder(t,Math.min(until,feeder.expiresAt));}advance(game,catalog,until,defaultRules);}
   environmentUI=environmentPanels({getGame:()=>game,getTank:tank,catalog,modal,persist,toast,refresh:()=>{syncContentCatalog(game.developerContent??[]);updateHud();updateFishStatus();}});
   $('tank-conditions').onclick=()=>environmentUI.conditions();
   contentManager=developerContentManager({base:baseCatalog,getGame:()=>game,modal,commit:commitContent,download,toast,shop});
-  $('modal').addEventListener('close',()=>contentManager.closePreview());
+  $('modal').addEventListener('close',()=>{
+    contentManager.closePreview();
+    dismissTutorial();
+  });
   rewardUI=rewardPanels({achievements,getGame:()=>game,getTank:tank,catalog,definitions:rewardDefinitions,announcements,modal,persist,refresh:()=>{updateHud();renderTanks();},level,toast,redeem:redeemReward});rewardUI.state();
   $('level').classList.add('og-star');$('close-modal').classList.add('og-close');$('close-modal').innerHTML=originalIcon('close');
   $('side-tools').innerHTML=[['fullscreen','Fullscreen'],['sound','Music & sounds'],['camera','Save aquarium picture'],['trophy','Achievements'],['wheel','Collections & chests'],['updates','Developer updates'],['clean','Clean aquarium'],['settings','Settings'],['bank','Bank / Purchases'],['admin','Admin / God Mode'],['install','Install / Offline play'],['help','How to play']].map(([k,t])=>button(k,t)).join('');
@@ -462,7 +508,11 @@ async function init(){
     if(events.some(e=>e.type==='growth'))sound?.effect('bubble_pop2');if(eaten||events.some(e=>e.type==='growth'))stage.refreshFish().catch(console.error);if(watching&&!$('watch-controls').hidden)syncWatchControls();updateHud();updateFishStatus();persist();
   },1000);
   document.addEventListener('click',e=>{if(e.target.closest('button'))sound.effect('button_click1');if(e.target.closest('input[type=checkbox],select'))sound.effect('button_click2');});
-  addEventListener('pagehide',persist);$('loading').remove();toast('Welcome! Click a fish, or open the shop to grow your aquarium.');persist();setupPlatform(toast);
+  addEventListener('pagehide',persist);
+  $('loading').remove();
+  if(game.tutorialPending===true)showTutorial();
+  persist();
+  setupPlatform(toast);
 }
 async function action(name){switch(name){case'pointer':setMode('select');break;case'food':setMode('feed');break;case'net':setMode('net');break;case'shop':shop();break;case'chest':chest();break;case'trophy':achievements();break;case'clean':setMode('clean');break;case'help':help();break;case'settings':settings();break;case'admin':adminPanel();break;case'install':platformPanel();break;case'bank':bankPanel();break;case'gift':rewardUI.rewards();break;case'wheel':rewardUI.wheel();break;case'updates':rewardUI.news();break;case'fullscreen':try{if(document.fullscreenElement)await document.exitFullscreen();else await $('game').requestFullscreen();}catch{toast('Fullscreen is unavailable in this browser.');}break;case'camera':try{const bg=catalog[tank().background]??catalog['4018'];picturePanel(await aquariumPicture(stage,assetURL(bg.folder+bg.paints[0].image)));}catch(e){toast(e.message);}break;case'sound':audioPanel();break;}}
 init().catch(error=>{console.error(error);if($('loading'))$('loading').remove();const box=document.createElement('div');box.id='fatal';box.innerHTML='<h1 class="error-title">The aquarium could not open</h1><p>'+esc(error.message)+'</p><p>This game needs WebGL and must be opened through its local server or hosted URL.</p>';$('game').append(box);});
