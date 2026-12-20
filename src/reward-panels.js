@@ -27,7 +27,7 @@ export function rewardPanels({achievements,getGame,getTank,catalog,definitions,a
     $('modal-body').querySelectorAll('[data-open-chest]').forEach(b=>b.onclick=act(()=>{const p=openChest(getGame(),definitions,b.dataset.openChest);toast('Chest prize: '+prize(p));}));
     $('modal-body').querySelectorAll('[data-redeem]').forEach(b=>b.onclick=async()=>{if(redeeming)return;redeeming=true;b.disabled=true;try{await redeem(Number(b.dataset.redeem));}catch(e){toast(e.message);}finally{redeeming=false;if($('modal').open)rewards();}});
   }
-  function news(){const r=state();modal('Developer updates',`<p>Updates for this independent Aquaworld 2 recreation.</p>${announcements.map(x=>`<article class="help-card"><time>${esc(x.date)}</time><h2>${esc(x.title)}</h2><p>${esc(x.body)}</p></article>`).join('')||'<p>No announcements yet.</p>'}`);r.announcementsRead=announcements.map(x=>x.id);persist();updateBadge();}
+  function news(){const r=state();modal('Developer updates',`<p>Updates for this independent AquaWorld Online recreation.</p>${announcements.map(x=>`<article class="help-card"><time>${esc(x.date)}</time><h2>${esc(x.title)}</h2><p>${esc(x.body)}</p></article>`).join('')||'<p>No announcements yet.</p>'}`);r.announcementsRead=announcements.map(x=>x.id);persist();updateBadge();}
   const perks=()=>getTank?petPerks(getTank(),catalog,getGame().updatedAt):{};
   function activity(type,speciesId,context={}){try{const p=perks(),ids=activityReward(getGame(),definitions,type,speciesId,{...context,collectionChance:p.collectionChance,collectionFactor:p.collectionFactor});if(ids.length){persist();toast('Collection found: '+ids.map(name).join(', '));}return ids;}catch(e){toast(e.message);return [];}}
   function scheduleBubble(first=false){

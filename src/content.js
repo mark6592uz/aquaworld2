@@ -62,7 +62,7 @@ export function resolveContent(record,base,useDraft=false){
 export function isContentUsed(game,id){return game.tanks.some(t=>t.background===id||t.fish.some(f=>f.speciesId===id)||t.decor.some(d=>d.itemId===id))||game.chest.some(d=>d.itemId===id)||game.rewards?.inbox.includes(id);}
 export function contentPack(records){return {format:'aquaworld2-content',version:1,items:records};}
 export function importContentPack(pack,existing,base){
-  if(pack?.format!=='aquaworld2-content'||pack.version!==1)throw new Error('This is not an Aquaworld 2 content pack.');
+  if(pack?.format!=='aquaworld2-content'||pack.version!==1)throw new Error('This is not an AquaWorld Online content pack.');
   validateRecords(pack.items,base);
   const merged=new Map(existing.map(r=>[r.id,r]));
   for(const item of pack.items){const old=merged.get(item.id);if(old&&old.templateId!==item.templateId)throw new Error('An existing custom item cannot change its template.');merged.set(item.id,item);}

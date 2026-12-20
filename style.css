@@ -70,3 +70,5 @@ html,body{height:100%;overscroll-behavior:none}#game{min-height:300px}#water{tou
   border-radius: 7px;
   background: #10536e;
 }
+
+.loading-wordmark{display:block;width:min(78vw,340px);max-height:28dvh;object-fit:contain}

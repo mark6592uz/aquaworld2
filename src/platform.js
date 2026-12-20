@@ -2,7 +2,7 @@ let installPrompt,registration;
 export const installed=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 export async function setupPlatform(onMessage){
   addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;});
-  addEventListener('appinstalled',()=>{installPrompt=null;onMessage('Aquaworld 2 installed.');});
+  addEventListener('appinstalled',()=>{installPrompt=null;onMessage('AquaWorld Online installed.');});
   addEventListener('offline',()=>onMessage('Offline play: previously downloaded fish and decorations remain available.'));
   if('serviceWorker' in navigator&&isSecureContext){
     try{registration=await navigator.serviceWorker.register('sw.js');
