@@ -294,7 +294,7 @@ function achievements(){
 }
 
 const tutorialSteps=[
-  {tool:'pointer',title:'Meet your fish',body:'Tap a fish to see its growth and hunger. Your starter aquarium already has fish to look after.'},
+  {tool:'pointer',title:'Meet your fish',body:'Tap a fish to see its growth and hunger. Your starter aquarium already has fish to look after. Drag left or right across the glass to explore both ends.'},
   {tool:'food',title:'Feed your fish',body:'Choose Feed fish on the bottom toolbar, then tap the water to drop food. Fed fish grow over time. Choose Select to put the food away.'},
   {tool:'shop',title:'Build your aquarium',body:'Open Shop to buy fish, decorations, and backgrounds. For fish or decorations, choose an item and tap the tank to place it. Check the available space before buying more fish.'},
   {tool:'clean',title:'Keep the glass clear',body:'Choose Clean aquarium on the side toolbar and tap the glass. Use Manage fish to see options for selling or moving a fish.'},

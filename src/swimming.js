@@ -2,7 +2,7 @@ import { Vector3, Quaternion, Euler, Matrix4, MathUtils } from '../vendor/three.
 import { SOURCE_STEP_SECONDS, SOURCE_STEP_HZ } from './aq3-clock.js';
 
 const X=new Vector3(1,0,0);
-const bounds={x:525,y:240,zMin:-180,zMax:270};
+const defaultBounds={x:525,y:240,zMin:-180,zMax:270};
 const clamp=MathUtils.clamp;
 const delta=new Vector3(),heading=new Vector3(),separation=new Vector3();
 const schoolHeading=new Vector3(),neighborHeading=new Vector3();
@@ -108,6 +108,7 @@ function sourceAdvance(s) {
 }
 
 function steerSourceFromGlass(s,forward,baseRate) {
+  const bounds=s.model.tankBounds??defaultBounds;
   // Navigation adaptation for the smaller browser tank: the source speed is
   // unchanged, so turning radius and lookahead must follow body size/speed.
   const profile=sourceMovementProfile(s.model);
@@ -157,6 +158,7 @@ export function createSwimmer(position, quaternion, model={}, random=Math.random
 }
 
 export function chooseTarget(s) {
+  const bounds=s.model.tankBounds??defaultBounds;
   const r=s.random;
   const motion=s.sourceMotion?s.model.motion:null;
   const floor=motion?Math.max(0,motion.pref_walk_ground)+Math.max(0,motion.pref_walk_gnd_explore):Number(s.model.prefer_walk_floor??0);
@@ -165,12 +167,14 @@ export function chooseTarget(s) {
   // Cross the tank toward an outer lane, then pick a new depth on the return.
   // A propulsion pulse can end several times before a fish reaches this waypoint.
   const side=Math.abs(s.position.x)>bounds.x*.21?-Math.sign(s.position.x):r()<.5?-1:1;
-  s.target.set(side*bounds.x*(.66+r()*.13),y,-130+r()*350);
+  const outerLane=s.model.tankBounds ? .78 : .66;
+  s.target.set(side*bounds.x*(outerLane+r()*.13),y,-130+r()*350);
   s.targetExpiresAt=s.age+clamp(20+3*s.position.distanceTo(s.target)/Math.max(7,s.cruiseSpeed),35,180);
 }
 
 export function pursueFood(s,point) {
-  s.target.set(clamp(point.x,-500,500),clamp(point.y-15,-220,230),220);
+  const edge=(s.model.tankBounds??defaultBounds).x-25;
+  s.target.set(clamp(point.x,-edge,edge),clamp(point.y-15,-220,230),220);
   s.feedingTime=7;s.state='cruise';s.stateTime=8;
   if(s.sourceMotion&&s.waterMode==='prepare'){s.waterMode=null;s.waterAnimation=null;}
 }
@@ -198,6 +202,7 @@ export function stepSwimmer(s,dt,neighbours=[],leader=null) {
 }
 
 function stepSwimmerFrame(s,dt,neighbours,leader) {
+  const bounds=s.model.tankBounds??defaultBounds;
   dt=clamp(dt,0,.05);
   s.age+=dt;
   if(!s.sourceMotion)s.stateTime-=dt;
@@ -206,7 +211,7 @@ function stepSwimmerFrame(s,dt,neighbours,leader) {
   const cruisingWithSchool=!s.feedingTime&&leader&&leader!==s&&!leader.feedingTime;
   if(!s.feedingTime&&!cruisingWithSchool){
     delta.copy(s.target).sub(s.position);
-    const reachedLane=Math.abs(s.target.x)>bounds.x*.6&&Math.abs(delta.x)<48;
+    const reachedLane=Math.abs(s.target.x)>bounds.x*.6&&Math.abs(delta.x)<(s.model.tankBounds?94:48);
     if(wasFeeding||reachedLane||delta.lengthSq()<55*55||s.age>=s.targetExpiresAt)chooseTarget(s);
   }
   if(!s.sourceMotion&&s.stateTime<=0 && s.feedingTime===0){

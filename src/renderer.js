@@ -8,6 +8,7 @@ import { stepOriginalSpine } from './aq3-spine.js';
 import { batchFishMeshes } from './fish-meshes.js';
 import { fitBackground } from './background-fit.js';
 
+const PANORAMA_WIDTH=1.5, FISH_DISPLAY_SCALE=1.22;
 const jsonCache = new Map(), textureCache = new Map();
 async function readJson(path) {
   if (!jsonCache.has(path)) jsonCache.set(path, fetch('assets/'+path).then(async r=>{
@@ -195,43 +196,79 @@ export class AquariumRenderer {
     this.renderer.outputColorSpace=THREE.SRGBColorSpace;
     this.waterEffects=new WaterEffects(this.scene,this.camera,{lowPower:matchMedia('(pointer:coarse)').matches,reducedMotion:matchMedia('(prefers-reduced-motion:reduce)').matches});
     this.entities=new Map();this.food=[];this.revision=0;this.selected=null;
+    this.panX=0;this.tankBounds={x:870,y:240,zMin:-180,zMax:270};
     this.watchFrame=new THREE.Vector3(0,0,1);this.watchProjection=new THREE.Vector3();
     this.ray=new THREE.Raycaster();this.pointer=new THREE.Vector2();
     this.resizeObserver=new ResizeObserver(()=>this.resize());this.resizeObserver.observe(canvas.parentElement);
-    canvas.addEventListener('pointerdown',e=>{
-      const rect=canvas.getBoundingClientRect();this.pointer.set((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1);
+    const projectPointer=e=>{
+      const rect=canvas.getBoundingClientRect();
+      this.pointer.set((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1);
       this.ray.setFromCamera(this.pointer,this.camera);
-      if(this.mode==='watch'){
-        const fish=[...this.entities.values()].filter(e=>e.kind==='fish'&&e.data.health!=='dead');
-        const hit=this.ray.intersectObjects(fish.map(e=>e.group),true).find(h=>h.object.visible);
-        let object=hit?.object;
-        while(object&&!object.userData.entity)object=object.parent;
-        this.onSelect(object?.userData.entity??null);
+    };
+    canvas.addEventListener('pointerdown',e=>{
+      if(!e.isPrimary||e.button!==0)return;
+      projectPointer(e);
+      if(this.mode!=='select'&&this.mode!=='watch'){
+        const point=this.ray.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0,0,1),-180),new THREE.Vector3());
+        if(point)this.onPoint(point);
         return;
       }
-      const point=this.ray.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0,0,1),-180),new THREE.Vector3());
-      if(this.mode!=='select') return this.onPoint(point);
-      this.ray.setFromCamera(this.pointer,this.camera);
-      const hits=this.ray.intersectObjects([...this.entities.values()].map(e=>e.group),true);
-      const hit=hits.find(h=>h.object.visible);
-      if(hit){let obj=hit.object;while(obj&&!obj.userData.entity)obj=obj.parent;if(obj){const entity=obj.userData.entity;this.onSelect(entity);
-        if(entity.kind==='decor'){
-          const plane=new THREE.Plane(new THREE.Vector3(0,0,1),-entity.group.position.z),grab=this.ray.ray.intersectPlane(plane,new THREE.Vector3());
-          if(grab){this.dragging={entity,plane,offset:entity.group.position.clone().sub(grab),pointerId:e.pointerId,x:e.clientX,y:e.clientY,moved:false};canvas.setPointerCapture(e.pointerId);}
-        }
-      }}
-      else this.onSelect(null);
+      const candidates=[...this.entities.values()].filter(entity=>this.mode!=='watch'||(entity.kind==='fish'&&entity.data.health!=='dead'));
+      const hit=this.ray.intersectObjects(candidates.map(entity=>entity.group),true).find(h=>h.object.visible);
+      let object=hit?.object;
+      while(object&&!object.userData.entity)object=object.parent;
+      const entity=object?.userData.entity??null;
+      const drag={entity,pointerId:e.pointerId,x:e.clientX,y:e.clientY,moved:false,pan:this.panX};
+      if(entity?.kind==='decor'){
+        const plane=new THREE.Plane(new THREE.Vector3(0,0,1),-entity.group.position.z);
+        const grab=this.ray.ray.intersectPlane(plane,new THREE.Vector3());
+        if(grab){drag.plane=plane;drag.offset=entity.group.position.clone().sub(grab);}
+        this.onSelect(entity);
+      }
+      this.dragging=drag;
+      canvas.setPointerCapture(e.pointerId);
     });
     canvas.addEventListener('pointermove',e=>{
-      const drag=this.dragging;if(!drag||drag.pointerId!==e.pointerId)return;
-      if(!drag.moved&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<4)return;
-      drag.moved=true;const rect=canvas.getBoundingClientRect();this.pointer.set((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1);this.ray.setFromCamera(this.pointer,this.camera);
-      const point=this.ray.ray.intersectPlane(drag.plane,new THREE.Vector3());if(!point)return;point.add(drag.offset);
-      const data=drag.entity.data;data.x=THREE.MathUtils.clamp(point.x,-560,560);data.y=THREE.MathUtils.clamp(point.y,-310,-150);drag.entity.group.position.set(data.x,(this.decorFloorY??this.floorY??-300)+data.y+300,data.z??40);
+      const drag=this.dragging;
+      if(!drag||drag.pointerId!==e.pointerId)return;
+      const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+      if(!drag.moved&&(drag.plane?Math.hypot(dx,dy):Math.abs(dx))<6)return;
+      drag.moved=true;
+      if(!drag.plane){
+        this.followFish(null);
+        this.panTo(drag.pan-dx*this.viewWidth/canvas.getBoundingClientRect().width);
+        return;
+      }
+      projectPointer(e);
+      const point=this.ray.ray.intersectPlane(drag.plane,new THREE.Vector3());
+      if(!point)return;
+      point.add(drag.offset);
+      const data=drag.entity.data;
+      const edge=this.tankBounds.x+35;
+      data.x=THREE.MathUtils.clamp(point.x,-edge,edge);
+      data.y=THREE.MathUtils.clamp(point.y,-310,-150);
+      drag.entity.group.position.set(data.x,(this.decorFloorY??this.floorY??-300)+data.y+300,data.z??40);
       this.onTransform(drag.entity,false);
     });
-    const finishDrag=e=>{const drag=this.dragging;if(!drag||drag.pointerId!==e.pointerId)return;this.dragging=null;if(canvas.hasPointerCapture(e.pointerId))canvas.releasePointerCapture(e.pointerId);if(drag.moved)this.onTransform(drag.entity,true);};
-    canvas.addEventListener('pointerup',finishDrag);canvas.addEventListener('pointercancel',finishDrag);
+    const finishDrag=e=>{
+      const drag=this.dragging;
+      if(!drag||drag.pointerId!==e.pointerId)return;
+      this.dragging=null;
+      if(canvas.hasPointerCapture(e.pointerId))canvas.releasePointerCapture(e.pointerId);
+      if(drag.plane&&drag.moved)this.onTransform(drag.entity,true);
+      if(!drag.moved&&e.type==='pointerup'&&drag.entity?.kind!=='decor')this.onSelect(drag.entity);
+    };
+    canvas.addEventListener('pointerup',finishDrag);
+    canvas.addEventListener('pointercancel',finishDrag);
+    canvas.addEventListener('lostpointercapture',finishDrag);
+    canvas.addEventListener('wheel',e=>{
+      if(this.mode!=='select'&&this.mode!=='watch')return;
+      if(e.ctrlKey)return;
+      e.preventDefault();
+      this.followFish(null);
+      const unit=e.deltaMode===1?16:e.deltaMode===2?canvas.clientWidth:1;
+      this.panTo(this.panX+(e.deltaX||e.deltaY)*unit*this.viewWidth/canvas.clientWidth);
+    },{passive:false});
     this.last=performance.now();this.tick=this.tick.bind(this);requestAnimationFrame(this.tick);
   }
   resize(){
@@ -240,22 +277,46 @@ export class AquariumRenderer {
     this.renderer.setSize(r.width,r.height,false);
     this.camera.aspect=r.width/r.height;
     const viewHeight=Math.max(700,1200/this.camera.aspect);
-    this.viewHeight=viewHeight;this.floorY=-viewHeight/2+35;
-    if(this.backgroundRoot){fitBackground(this.backgroundRoot,this.backgroundCamera,r.width/r.height);this.decorFloorY=this.floorY;}
+    this.viewHeight=viewHeight;this.viewWidth=viewHeight*this.camera.aspect;
+    this.tankBounds.x=this.viewWidth*PANORAMA_WIDTH/2-35;
+    this.floorY=-viewHeight/2+35;
+    if(this.backgroundRoot){fitBackground(this.backgroundRoot,this.backgroundCamera,this.camera.aspect*PANORAMA_WIDTH);this.decorFloorY=this.floorY;}
     for(const e of this.entities?.values()??[])if(e.kind==='decor')e.group.position.y=(this.decorFloorY??this.floorY)+(e.data.y??-300)+300;
     if(this.floorMesh)this.floorMesh.position.y=this.floorY;
     this.camera.fov=THREE.MathUtils.radToDeg(2*Math.atan(viewHeight/(2*1800)));
     this.camera.setViewOffset(r.width,r.height,0,-r.height*.12,r.width,r.height);
     this.camera.updateProjectionMatrix();
+    this.panTo(this.panX);
+  }
+  panTo(x){
+    if(!this.viewWidth)return;
+    const limit=this.viewWidth*(PANORAMA_WIDTH-1)/2;
+    this.panX=THREE.MathUtils.clamp(x,-limit,limit);
+    this.camera.position.x=this.panX;
+    this.camera.updateMatrixWorld();
+    const aquarium=this.canvas.parentElement;
+    const background=aquarium.querySelector('#background');
+    if(background){
+      background.style.backgroundSize=(PANORAMA_WIDTH*100)+'% 100%';
+      background.style.backgroundPosition=(50+50*this.panX/limit)+'% center';
+    }
+    if(this.backgroundCamera){
+      const width=aquarium.clientWidth,height=aquarium.clientHeight;
+      const offset=width*(PANORAMA_WIDTH-1)/2+this.panX*width/this.viewWidth;
+      this.backgroundCamera.setViewOffset(width*PANORAMA_WIDTH,height,offset,0,width,height);
+    }
   }
   async showTank(tank) {
-    const revision=++this.revision;this.clear();this.tank=tank;
+    const revision=++this.revision;this.clear();
+    if(this.tank!==tank)this.panX=0;
+    this.tank=tank;this.panTo(this.panX);
     this.setSnowfall(this.snowfall);
     const background=this.catalog[tank.background];if(background?.parts?.length){const group=await makeModel(background);if(this.revision!==revision){this.dispose(group);return;}
       group.scale.z=-1;this.backgroundRoot=group;this.backgroundScene=new THREE.Scene();this.backgroundScene.add(group);
       this.backgroundCamera=new THREE.OrthographicCamera(-1,1,1,-1,1,100000);
       this.backgroundCamera.position.set(0,6000,30000);this.backgroundCamera.lookAt(0,0,0);
-      fitBackground(group,this.backgroundCamera,this.camera.aspect);this.decorFloorY=this.floorY??-300;
+      fitBackground(group,this.backgroundCamera,this.camera.aspect*PANORAMA_WIDTH);this.decorFloorY=this.floorY??-300;
+      this.panTo(this.panX);
 
     }
     await Promise.all([...tank.decor.map(d=>this.add(d,'decor',revision)),...tank.fish.map(f=>this.add(f,'fish',revision))]);
@@ -284,8 +345,8 @@ export class AquariumRenderer {
   sizeFish(entity){
     const adultLength=THREE.MathUtils.clamp(Number(entity.item.model?.chord_length??155)*.8,50,300);
     const length=adultLength*(entity.data.level===1?.42:Math.min(1,.62+entity.data.level*.075));
-    entity.group.scale.setScalar(length/Math.max(entity.group.userData.size.x,1)*(SIZE_STEPS[4+(entity.data.sizeStep??0)]??1));
-    if(entity.motion)entity.motion.model.sourceScale=entity.group.scale.x*entity.group.userData.size.x/Math.max(1,Number(entity.item.originalMotion?.adult_size??entity.group.userData.size.x));
+    entity.group.scale.setScalar(FISH_DISPLAY_SCALE*length/Math.max(entity.group.userData.size.x,1)*(SIZE_STEPS[4+(entity.data.sizeStep??0)]??1));
+    if(entity.motion)entity.motion.model.sourceScale=entity.group.scale.x*entity.group.userData.size.x/FISH_DISPLAY_SCALE/Math.max(1,Number(entity.item.originalMotion?.adult_size??entity.group.userData.size.x));
   }
   clear(){if(this.floorMesh){this.floorMesh.material.map?.dispose();this.dispose(this.floorMesh);this.floorMesh=null;}if(this.backgroundRoot){this.dispose(this.backgroundRoot);this.backgroundRoot=null;this.backgroundScene=null;}for(const e of this.entities.values())this.dispose(e.group);this.entities.clear();for(const p of this.food)this.dispose(p.mesh);this.food=[];}
   dispose(group){this.scene.remove(group);for(const rig of group.userData.rigs??[])rig.skeleton.dispose();group.traverse(o=>{o.geometry?.dispose();if(o.material)o.material.dispose();});}
@@ -303,7 +364,7 @@ export class AquariumRenderer {
       group.position.set(data.x??(Math.random()-.5)*900,data.y??(Math.random()-.5)*400,Math.random()*320-100);
       const authoredClips=group.userData.rigs?.flatMap(r=>r.data.clips)??[];
       const speedFrameCount=authoredClips.find(clip=>clip.id==='6')?.tracks[0]?.times.length;
-      entity.motion=createSwimmer(group.position,group.quaternion,{...item.model,motion:item.originalMotion,sourceScale:group.scale.x*size.x/Math.max(1,Number(item.originalMotion?.adult_size??size.x)),school_id:item.school_id,speedFrameCount,waterPushAvailable:authoredClips.some(clip=>clip.id==='9')});
+      entity.motion=createSwimmer(group.position,group.quaternion,{...item.model,motion:item.originalMotion,tankBounds:this.tankBounds,sourceScale:group.scale.x*size.x/FISH_DISPLAY_SCALE/Math.max(1,Number(item.originalMotion?.adult_size??size.x)),school_id:item.school_id,speedFrameCount,waterPushAvailable:authoredClips.some(clip=>clip.id==='9')});
       entity.phase=Math.random()*6.28;
     } else {
       group.scale.setScalar(data.scale??.3);
@@ -331,6 +392,7 @@ export class AquariumRenderer {
     }
   }
   setMode(mode){
+    if(this.dragging&&this.canvas.hasPointerCapture?.(this.dragging.pointerId))this.canvas.releasePointerCapture(this.dragging.pointerId);
     this.dragging=null;this.mode=mode;this.canvas.className=mode==='select'?'':mode;
     if(mode!=='watch'){
       this.watchFishId=null;
@@ -345,6 +407,7 @@ export class AquariumRenderer {
     const frame=this.watchFrame, aquarium=this.canvas.parentElement;
     const zoom=target?1.55:1;
     if(!target&&frame.z===1)return;
+    if(target&&this.viewWidth)this.panTo(THREE.MathUtils.damp(this.panX,target.group.position.x,3,dt));
     const point=target?this.watchProjection.copy(target.group.position).project(this.camera):null;
     const x=point?THREE.MathUtils.clamp(-point.x*zoom,1-zoom,zoom-1)*aquarium.clientWidth/2:0;
     const y=point?THREE.MathUtils.clamp(point.y*zoom,1-zoom,zoom-1)*aquarium.clientHeight/2:0;
