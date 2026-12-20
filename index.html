@@ -24,7 +24,13 @@
     <button id="watch-exit" type="button">Exit</button>
   </nav>
   <div id="toast" role="status" class="hidden"></div>
-  <div id="loading"><img class="loading-wordmark" src="assets/icons/aquaworld-wordmark.png" alt="AquaWorld"><div class="loading-fish">Online</div><p>Opening your underwater world…</p></div>
+  <div id="loading" role="status">
+    <div class="loading-art" role="img" aria-label="AquaWorld Online">
+      <img src="assets/icons/aquaworld-online-splash.jpg" alt="" width="1672" height="941" fetchpriority="high">
+      <span class="loading-online" aria-hidden="true">Online</span>
+    </div>
+    <p class="loading-status">Opening your underwater world…</p>
+  </div>
   <dialog id="modal"><header><h1 id="modal-title"></h1><button id="close-modal" aria-label="Close">×</button></header><div id="modal-body"></div></dialog>
 </main>
 <script type="module" src="src/app.js"></script>
