@@ -134,3 +134,14 @@ html,body{height:100%;overscroll-behavior:none}#game{min-height:300px}#water{tou
 .tutorial-actions button { min-height: 44px; }
 .tutorial-actions button[hidden] { display: none; }
 #tutorial-skip { margin-right: auto; }
+
+.community-panel label { display: block; margin-bottom: 6px; }
+.community-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.community-actions button, .community-rankings button { min-height: 44px; }
+.community-actions button[aria-pressed="true"] { outline: 2px solid #e5f8ff; outline-offset: 1px; }
+.community-actions input { max-width: 100%; min-height: 44px; }
+.community-rankings { padding-left: 28px; }
+.community-rankings li { border-bottom: 1px solid #4891aa; padding: 9px 0; }
+.community-rankings li > div { display: inline-block; min-width: min(50%, 160px); vertical-align: middle; }
+.community-rankings li button { vertical-align: middle; margin-left: 8px; }
+.community-rankings small { display: block; color: #caeff6; }

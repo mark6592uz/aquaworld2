@@ -18,6 +18,7 @@ import { createGame, buyFish, advance, feedFish, sellFish, moveFish, saleValue }
 import { ensureAdmin,validateAdmin,adminFlag,addCurrency,spendCurrency,careForAll,setExperience,setPlayerLevel,setFishLevel,playerLevel,playerXpFloor } from './admin.js';
 import { FEEDERS,PET_ABILITIES,petActive,fishHunger,catalogTimings,petPerks,saleBonuses,feedPortion,feedPredator,huntFry,eligiblePrey,buyPill,usePill,treatmentQuote,treatFish,refillFeeder,decorationSaleValue,vipActive,buyVip,claimVipDaily } from './biology.js';
 import { AquariumRenderer } from './renderer.js';
+import { communityPanel } from './community.js';
 
 const $=id=>document.getElementById(id);
 let rewardDefinitions,announcements,rewardUI,environmentUI,contentManager,baseItems,baseCatalog;
@@ -26,6 +27,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=n=>Math.floor(n).toLocaleString('en-US');
 const paths={wheel:'M22 12a10 10 0 1 1-20 0a10 10 0 0 1 20 0 M12 2v20 M2 12h20 M5 5l14 14 M5 19L19 5',updates:'M5 3h14v18H5Z M8 7h8 M8 11h8 M8 15h5',pointer:'M4 3l5 18 4-7 7-4Z M13 14l5 6',food:'M9 3h6l4 5-4 10H9L5 8Z M8 8h8 M9 12h6 M5 19v2 M12 20v2 M19 19v2',net:'M4 3l9 10 M10 4c4-3 11 1 10 6s-6 7-10 3S7 6 10 4Z M11 5l7 9 M9 8l9-1',shop:'M3 4h3l3 12h10l3-9H7 M10 21h.01 M18 21h.01',chest:'M3 8h18v12H3Z M3 8c0-7 18-7 18 0 M3 12h18 M10 10h4v6h-4Z',gift:'M3 9h18v4H3Z M5 13v8h14v-8 M12 9v12 M12 8C2 8 5 0 9 4L12 8C22 8 19 0 15 4Z',fullscreen:'M3 9V3h6 M15 3h6v6 M21 15v6h-6 M9 21H3v-6',sound:'M3 9h4l5-5v16l-5-5H3Z M16 8q5 4 0 8 M19 5q8 7 0 14',camera:'M3 7h5l2-3h5l2 3h4v14H3Z M16 13a4 4 0 1 1-8 0a4 4 0 0 1 8 0',trophy:'M7 3h10v6c0 7-10 7-10 0Z M7 5H3v4q0 4 5 4 M17 5h4v4q0 4-5 4 M12 15v5 M7 21h10',clean:'M4 11l7-7 10 10-7 7Z M8 7l9 9 M3 3h.01 M19 4h.01 M3 19h.01',help:'M9 8a3 3 0 1 1 5 2c-2 1-2 2-2 4 M12 18h.01 M22 12a10 10 0 1 1-20 0a10 10 0 0 1 20 0',settings:'M9 3h6l1 4 4 1v7l-4 1-1 5H9l-1-5-5-1V8l5-1Z M16 12a4 4 0 1 1-8 0a4 4 0 0 1 8 0'};
 const icon=name=>ORIGINAL_ICONS.has(name)?originalIcon(name):`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[name]??paths.help}"/></svg>`;
+paths.community='M4 19v-3a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v3 M9 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6 M16 12h1a4 4 0 0 1 4 4v3 M15 4a3 3 0 0 1 0 6';
 paths.install='M12 3v11 M7 9l5 5 5-5 M4 16v5h16v-5';
 paths.admin='M12 2l9 4v6c0 5-9 10-9 10S3 17 3 12V6Z M8 11h8 M12 7v8';
 const button=(name,label,klass='round')=>`<button class="${klass} ${ORIGINAL_ICONS.has(name)?'og-button':''}" data-action="${name}" aria-label="${label}" title="${label}">${icon(name)}<span class="tool-label">${label}</span></button>`;
@@ -86,7 +88,7 @@ function renderTanks(){
   $('tanks').querySelectorAll('[data-tank]').forEach(b=>b.onclick=()=>showTank(Number(b.dataset.tank)));
   if($('add-tank'))$('add-tank').onclick=()=>aquariumDialog();
 }
-async function showTank(id){if(watching)watchTank(false);currentTankId=id;clearSelection();setMode('select');
+async function showTank(id){if(watching){visitedTank=null;watchTank(false);}currentTankId=id;clearSelection();setMode('select');
   const bg=catalog[tank().background]??catalog['4018'];$('background').style.backgroundImage=`url("${assetURL(bg.folder+bg.paints[0].image)}")`;
   renderTanks();updateHud();await stage.showTank(tank());
 }
@@ -138,7 +140,44 @@ async function pointAction(point){try{
   persist();updateHud();renderTanks();
 }catch(error){toast(error.message);}}
 
-let watching=false, watchTimer;
+let watching=false, watchTimer, visitedTank=null, community;
+const watchFish=()=>visitedTank?.fish??tank().fish;
+
+function publishableTank(){
+  const current=tank();
+  const included=(id,kind)=>Object.hasOwn(baseCatalog,id)&&baseCatalog[id].kind===kind&&!baseCatalog[id].unavailable;
+  const fish=current.fish.filter(f=>f.health!=='dead'&&included(f.speciesId,'fish')).map(f=>({
+    speciesId:String(f.speciesId), level:f.level, sizeStep:f.sizeStep??0, x:f.x??0, y:f.y??0,
+  }));
+  const decor=current.decor.filter(d=>included(d.itemId,'decor')).map(d=>({
+    itemId:String(d.itemId),x:d.x??0,y:d.y??-300,z:d.z??40,scale:d.scale??.3,rotation:d.rotation??0,
+  }));
+  if(!included(current.background,'background'))throw Error('Choose a built-in background before sharing this tank.');
+  return {name:current.name,background:String(current.background),fish,decor};
+}
+
+async function visitCommunityTank({tank:shared,player}){
+  const included=(id,kind)=>Object.hasOwn(baseCatalog,id)&&baseCatalog[id].kind===kind&&!baseCatalog[id].unavailable;
+  const view={
+    background:included(shared.background,'background')?shared.background:'4018',player:player||'Community player',
+    fish:shared.fish.filter(f=>included(f.speciesId,'fish')).map((f,index)=>({...f,id:index+1,health:'healthy'})),
+    decor:shared.decor.filter(d=>included(d.itemId,'decor')).map((d,index)=>({...d,id:index+1})),
+  };
+  const bg=catalog[view.background];
+  $('modal').close();
+  visitedTank=view;
+  watchTank(true);
+  $('background').style.backgroundImage='url("'+assetURL(bg.folder+bg.paints[0].image)+'")';
+  try{await stage.showTank(view);}
+  catch(error){exitWatch();throw error;}
+}
+
+function exitWatch(){
+  const visiting=visitedTank!==null;
+  visitedTank=null;
+  watchTank(false);
+  if(visiting)showTank(currentTankId).catch(error=>toast(error.message));
+}
 function revealWatchControls(){
   const controls=$('watch-controls');
   controls.hidden=false;
@@ -148,11 +187,11 @@ function revealWatchControls(){
   },4200);
 }
 function syncWatchControls(){
-  const fish=tank().fish.find(f=>f.id===stage.watchFishId&&f.health!=='dead');
-  const label=fish?'Following '+(catalog[fish.speciesId]?.name??'fish'):'Tap a fish to follow';
+  const fish=watchFish().find(f=>f.id===stage.watchFishId&&f.health!=='dead');
+  const label=fish?'Following '+(catalog[fish.speciesId]?.name??'fish'):visitedTank?'Visiting '+visitedTank.player+' · Tap a fish to follow':'Tap a fish to follow';
   if($('watch-status').textContent!==label)$('watch-status').textContent=label;
   $('watch-wide').disabled=!fish;
-  $('watch-next').disabled=!tank().fish.some(f=>f.health!=='dead');
+  $('watch-next').disabled=!watchFish().some(f=>f.health!=='dead');
 }
 function watchTank(active){
   watching=active;
@@ -474,17 +513,18 @@ async function init(){
     dismissTutorial();
   });
   rewardUI=rewardPanels({achievements,getGame:()=>game,getTank:tank,catalog,definitions:rewardDefinitions,announcements,modal,persist,refresh:()=>{updateHud();renderTanks();},level,toast,redeem:redeemReward});rewardUI.state();
+  community=communityPanel({modal,snapshot:publishableTank,visit:visitCommunityTank,toast});
   $('level').classList.add('og-star');$('close-modal').classList.add('og-close');$('close-modal').innerHTML=originalIcon('close');
-  $('side-tools').innerHTML=[['fullscreen','Fullscreen'],['sound','Music & sounds'],['camera','Save aquarium picture'],['trophy','Achievements'],['wheel','Collections & chests'],['updates','Developer updates'],['clean','Clean aquarium'],['settings','Settings'],['bank','Bank / Purchases'],['admin','Admin / God Mode'],['install','Install / Offline play'],['help','How to play']].map(([k,t])=>button(k,t)).join('');
+  $('side-tools').innerHTML=[['fullscreen','Fullscreen'],['sound','Music & sounds'],['camera','Save aquarium picture'],['trophy','Achievements'],['community','Community: rankings and tank visits'],['wheel','Collections & chests'],['updates','Developer updates'],['clean','Clean aquarium'],['settings','Settings'],['bank','Bank / Purchases'],['admin','Admin / God Mode'],['install','Install / Offline play'],['help','How to play']].map(([k,t])=>button(k,t)).join('');
   for(const id of ['coins','diamonds']){$(id).parentElement.style.pointerEvents='auto';$(id).parentElement.style.cursor='pointer';$(id).parentElement.onclick=bankPanel;$(id).parentElement.setAttribute('title','Open Bank');}
   $('actions').innerHTML=[['pointer','Select'],['food','Feed fish'],['net','Manage fish'],['shop','Shop'],['chest','Storage chest'],['gift','Rewards & gifts']].map(([k,t])=>button(k,t,'square')).join('');
   stage=new AquariumRenderer($('water'),catalog,selectEntity,pointAction,(_entity,finished)=>{if(finished)persist();});stage.setEffects(game.visualEffects??'natural');stage.setSnowfall(game.snowfall,game.snowSize??'large',game.snowDensity??'dense');await showTank(1);rewardUI.attach?.();
   rewardUI.updateBadge();
   $('watch-entry').onclick=()=>watchTank(true);
-  $('watch-exit').onclick=()=>watchTank(false);
+  $('watch-exit').onclick=exitWatch;
   $('watch-wide').onclick=()=>{stage.followFish(null);syncWatchControls();revealWatchControls();};
   $('watch-next').onclick=()=>{
-    const fish=tank().fish.filter(f=>f.health!=='dead');
+    const fish=watchFish().filter(f=>f.health!=='dead');
     if(!fish.length)return;
     const index=fish.findIndex(f=>f.id===stage.watchFishId);
     stage.followFish(fish[(index+1)%fish.length].id);
@@ -497,7 +537,7 @@ async function init(){
   $('modal').addEventListener('click',e=>{if(e.target===$('modal')){const r=$('modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('modal').close();}});
   document.addEventListener('keydown',e=>{
     if(watching){
-      if(e.key==='Escape')watchTank(false);
+      if(e.key==='Escape')exitWatch();
       if(e.key==='Tab')revealWatchControls();
       return;
     }
@@ -505,7 +545,7 @@ async function init(){
   let last=Date.now();setInterval(()=>{const now=Date.now(),dt=Math.max(0,now-last)*game.speed;last=now;
     const until=game.updatedAt+dt;for(const t of game.tanks){const feeder=t.decor.find(d=>FEEDERS[d.itemId]&&d.expiresAt>game.updatedAt);if(feeder)feedFromFeeder(t,Math.min(until,feeder.expiresAt));}const events=advance(game,catalog,until,defaultRules);for(const t of game.tanks)t.dirt=adminFlag(game,'autoClean')||vipActive(game)?0:Math.min(.8,(t.dirt??0)+dt/86400000*.2);
     let eaten=0,totalEaten=0;for(const t of game.tanks){const n=huntFry(game,catalog,t).length;totalEaten+=n;if(t.id===currentTankId)eaten+=n;}if(totalEaten)renderTanks();if(selected?.kind==='fish'&&!tank().fish.includes(selected.data))clearSelection();if(eaten){toast(`${eaten} fry eaten by hungry predators.`);renderTanks();}
-    if(events.some(e=>e.type==='growth'))sound?.effect('bubble_pop2');if(eaten||events.some(e=>e.type==='growth'))stage.refreshFish().catch(console.error);if(watching&&!$('watch-controls').hidden)syncWatchControls();updateHud();updateFishStatus();persist();
+    if(events.some(e=>e.type==='growth'))sound?.effect('bubble_pop2');if(!visitedTank&&(eaten||events.some(e=>e.type==='growth')))stage.refreshFish().catch(console.error);if(watching&&!$('watch-controls').hidden)syncWatchControls();updateHud();updateFishStatus();persist();
   },1000);
   document.addEventListener('click',e=>{if(e.target.closest('button'))sound.effect('button_click1');if(e.target.closest('input[type=checkbox],select'))sound.effect('button_click2');});
   addEventListener('pagehide',persist);
@@ -514,5 +554,5 @@ async function init(){
   persist();
   setupPlatform(toast);
 }
-async function action(name){switch(name){case'pointer':setMode('select');break;case'food':setMode('feed');break;case'net':setMode('net');break;case'shop':shop();break;case'chest':chest();break;case'trophy':achievements();break;case'clean':setMode('clean');break;case'help':help();break;case'settings':settings();break;case'admin':adminPanel();break;case'install':platformPanel();break;case'bank':bankPanel();break;case'gift':rewardUI.rewards();break;case'wheel':rewardUI.wheel();break;case'updates':rewardUI.news();break;case'fullscreen':try{if(document.fullscreenElement)await document.exitFullscreen();else await $('game').requestFullscreen();}catch{toast('Fullscreen is unavailable in this browser.');}break;case'camera':try{const bg=catalog[tank().background]??catalog['4018'];picturePanel(await aquariumPicture(stage,assetURL(bg.folder+bg.paints[0].image)));}catch(e){toast(e.message);}break;case'sound':audioPanel();break;}}
+async function action(name){switch(name){case'pointer':setMode('select');break;case'food':setMode('feed');break;case'net':setMode('net');break;case'shop':shop();break;case'chest':chest();break;case'trophy':achievements();break;case'community':community.open();break;case'clean':setMode('clean');break;case'help':help();break;case'settings':settings();break;case'admin':adminPanel();break;case'install':platformPanel();break;case'bank':bankPanel();break;case'gift':rewardUI.rewards();break;case'wheel':rewardUI.wheel();break;case'updates':rewardUI.news();break;case'fullscreen':try{if(document.fullscreenElement)await document.exitFullscreen();else await $('game').requestFullscreen();}catch{toast('Fullscreen is unavailable in this browser.');}break;case'camera':try{const bg=catalog[tank().background]??catalog['4018'];picturePanel(await aquariumPicture(stage,assetURL(bg.folder+bg.paints[0].image)));}catch(e){toast(e.message);}break;case'sound':audioPanel();break;}}
 init().catch(error=>{console.error(error);if($('loading'))$('loading').remove();const box=document.createElement('div');box.id='fatal';box.innerHTML='<h1 class="error-title">The aquarium could not open</h1><p>'+esc(error.message)+'</p><p>This game needs WebGL and must be opened through its local server or hosted URL.</p>';$('game').append(box);});
