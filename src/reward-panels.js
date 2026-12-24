@@ -27,7 +27,31 @@ export function rewardPanels({achievements,getGame,getTank,catalog,definitions,a
     $('modal-body').querySelectorAll('[data-open-chest]').forEach(b=>b.onclick=act(()=>{const p=openChest(getGame(),definitions,b.dataset.openChest);toast('Chest prize: '+prize(p));}));
     $('modal-body').querySelectorAll('[data-redeem]').forEach(b=>b.onclick=async()=>{if(redeeming)return;redeeming=true;b.disabled=true;try{await redeem(Number(b.dataset.redeem));}catch(e){toast(e.message);}finally{redeeming=false;if($('modal').open)rewards();}});
   }
-  function news(){const r=state();modal('Developer updates',`<p>Updates for this independent AquaWorld Online recreation.</p>${announcements.map(x=>`<article class="help-card"><time>${esc(x.date)}</time><h2>${esc(x.title)}</h2><p>${esc(x.body)}</p></article>`).join('')||'<p>No announcements yet.</p>'}`);r.announcementsRead=announcements.map(x=>x.id);persist();updateBadge();}
+  let newsVersion=0;
+  async function news(){
+    const version=++newsVersion;
+    const render=status=>{
+      modal('Developer updates',`<div class="rewards-nav"><button id="news-refresh" class="blue-btn">Refresh updates</button></div><p role="status">${esc(status)}</p>${announcements.map(x=>`<article class="help-card"><time>${esc(x.date)}</time><h2>${esc(x.title)}</h2><p>${esc(x.body)}</p></article>`).join('')||'<p>No announcements yet.</p>'}`);
+      $('news-refresh').onclick=news;
+      state().announcementsRead=announcements.map(x=>x.id);
+      persist();
+      updateBadge();
+    };
+    const stillOpen=()=>version===newsVersion&&$('modal').open&&$('news-refresh');
+    render('Checking for the latest updates…');
+    try{
+      // The query also bypasses announcement entries held by older service workers.
+      const response=await fetch('assets/announcements.json?refresh='+Date.now(),{cache:'no-store'});
+      if(!response.ok)throw new Error('Updates unavailable.');
+      const latest=await response.json();
+      if(!Array.isArray(latest)||latest.some(x=>!x||['id','date','title','body'].some(key=>typeof x[key]!=='string')))throw new Error('Invalid update feed.');
+      if(!stillOpen())return;
+      announcements=latest;
+      render('Latest updates loaded.');
+    }catch{
+      if(stillOpen())render('Showing saved updates. Reconnect and tap Refresh updates to try again.');
+    }
+  }
   const perks=()=>getTank?petPerks(getTank(),catalog,getGame().updatedAt):{};
   function activity(type,speciesId,context={}){try{const p=perks(),ids=activityReward(getGame(),definitions,type,speciesId,{...context,collectionChance:p.collectionChance,collectionFactor:p.collectionFactor});if(ids.length){persist();toast('Collection found: '+ids.map(name).join(', '));}return ids;}catch(e){toast(e.message);return [];}}
   function scheduleBubble(first=false){
