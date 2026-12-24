@@ -1,0 +1,787 @@
+[
+  {
+    "id": "claw_bear",
+    "name": "Bear Plush",
+    "originalName": "Bear Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/bear/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/bear/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/bear/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/bear/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Bear_01.fbx",
+    "sourceFileSha256": "d24f8ebec4633f1ce34b4881d89dde434e74cb41c18f560111bf6ef3324603d4"
+  },
+  {
+    "id": "claw_cat",
+    "name": "Cat Plush",
+    "originalName": "Cat Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/cat/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/cat/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/cat/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/cat/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Cat_01.fbx",
+    "sourceFileSha256": "363b41d37db700287c3b659c0ab1fde8e9796911454d256a5941a952fb8de11f"
+  },
+  {
+    "id": "claw_chick",
+    "name": "Chick Plush",
+    "originalName": "Chick Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/chick/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/chick/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/chick/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/chick/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Chick_01.fbx",
+    "sourceFileSha256": "0ef1d5fcf809852b8d5da4898b4884f6d4c753ccb752daa0fd960661c85ce569"
+  },
+  {
+    "id": "claw_claw_cabinet_01",
+    "name": "Claw Cabinet 01",
+    "originalName": "Claw Cabinet 01",
+    "kind": "decor",
+    "info": "A claw arcade decoration.",
+    "folder": "claw-decor/claw-cabinet-01/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/claw-cabinet-01/material0.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Colorset_01.png"
+      }
+    ],
+    "preview": "claw-decor/claw-cabinet-01/preview.png",
+    "money": "1500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "375",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "ColorSet_01.fbx",
+    "sourceFileSha256": "d640832c220f56cdfdae9a6b6d01fb76eca0d5423db0264e2b65c0cf3b037a17"
+  },
+  {
+    "id": "claw_claw_cabinet_02",
+    "name": "Claw Cabinet 02",
+    "originalName": "Claw Cabinet 02",
+    "kind": "decor",
+    "info": "A claw arcade decoration.",
+    "folder": "claw-decor/claw-cabinet-02/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/claw-cabinet-02/material0.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Colorset_02.png"
+      }
+    ],
+    "preview": "claw-decor/claw-cabinet-02/preview.png",
+    "money": "1500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "375",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "ColorSet_02.fbx",
+    "sourceFileSha256": "d64bd74442f897775d50724af0c391fb0b47e1672e113096f598f8df5e0a6de3"
+  },
+  {
+    "id": "claw_claw_cabinet_03",
+    "name": "Claw Cabinet 03",
+    "originalName": "Claw Cabinet 03",
+    "kind": "decor",
+    "info": "A claw arcade decoration.",
+    "folder": "claw-decor/claw-cabinet-03/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/claw-cabinet-03/material0.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Colorset_03.png"
+      }
+    ],
+    "preview": "claw-decor/claw-cabinet-03/preview.png",
+    "money": "1500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "375",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "ColorSet_03.fbx",
+    "sourceFileSha256": "f0ebadc1d1040f90a601f7d81c3e72b46506ba0fd1342275536b84010c0c2ee6"
+  },
+  {
+    "id": "claw_claw_cabinet_04",
+    "name": "Claw Cabinet 04",
+    "originalName": "Claw Cabinet 04",
+    "kind": "decor",
+    "info": "A claw arcade decoration.",
+    "folder": "claw-decor/claw-cabinet-04/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/claw-cabinet-04/material0.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Colorset_04.png"
+      }
+    ],
+    "preview": "claw-decor/claw-cabinet-04/preview.png",
+    "money": "1500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "375",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "ColorSet_04.fbx",
+    "sourceFileSha256": "28f13437d3cf06deb6a3f0d180ccfa7ce7e4b5b466aee5b2cd6d7867b2e3f024"
+  },
+  {
+    "id": "claw_crocodile",
+    "name": "Crocodile Plush",
+    "originalName": "Crocodile Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/crocodile/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/crocodile/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/crocodile/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/crocodile/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Crocodile_01.fbx",
+    "sourceFileSha256": "3fcea5febe617e54f97eea1fac90313940bae162215c06d2224faf4aa2387a8e"
+  },
+  {
+    "id": "claw_dog",
+    "name": "Dog Plush",
+    "originalName": "Dog Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/dog/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/dog/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/dog/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/dog/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Dog_01.fbx",
+    "sourceFileSha256": "2f18fd237bb6df16903197344e855cf93c17cb1128be4cd9f517514786d23240"
+  },
+  {
+    "id": "claw_elephant",
+    "name": "Elephant Plush",
+    "originalName": "Elephant Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/elephant/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/elephant/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/elephant/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/elephant/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Elephant_01.fbx",
+    "sourceFileSha256": "a1a719a837a0c26fd81c6d4d8ec69a15462b267d03d58914ab0b4a73fd837f89"
+  },
+  {
+    "id": "claw_fox",
+    "name": "Fox Plush",
+    "originalName": "Fox Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/fox/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/fox/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/fox/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/fox/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Fox_01.fbx",
+    "sourceFileSha256": "a4ed106f5ffc01c205ae8181560380d0475771417f2b7dd743f9f188034c4192"
+  },
+  {
+    "id": "claw_koala",
+    "name": "Koala Plush",
+    "originalName": "Koala Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/koala/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/koala/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/koala/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/koala/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Koala_01.fbx",
+    "sourceFileSha256": "e2f22810537687e717b1a45041bb5ef48a7362901d9dd17e46c7230f94833cd3"
+  },
+  {
+    "id": "claw_lion",
+    "name": "Lion Plush",
+    "originalName": "Lion Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/lion/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/lion/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/lion/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/lion/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Lion_01.fbx",
+    "sourceFileSha256": "098e5a1a4ed7b0fd2374c4b8b74b1bb1ff5030fc27837a66d7faf26b5fe322b1"
+  },
+  {
+    "id": "claw_panda",
+    "name": "Panda Plush",
+    "originalName": "Panda Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/panda/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/panda/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/panda/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/panda/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Panda_01.fbx",
+    "sourceFileSha256": "3916cf46abf42816325873f6d6127e9ea1a0e2dc4889c2b4b4a75cd1ba8abb9b"
+  },
+  {
+    "id": "claw_penguin",
+    "name": "Penguin Plush",
+    "originalName": "Penguin Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/penguin/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/penguin/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/penguin/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/penguin/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Penguin_01.fbx",
+    "sourceFileSha256": "92ad83e154cef213a523017d9f16e4c388aa925ed494b5416431a1365867fba0"
+  },
+  {
+    "id": "claw_pig",
+    "name": "Pig Plush",
+    "originalName": "Pig Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/pig/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/pig/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/pig/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/pig/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Pig_01.fbx",
+    "sourceFileSha256": "4ed9bd381025537ef9e704bb97971ac5f1d20789dbd34dee382aaba33fceac4b"
+  },
+  {
+    "id": "claw_rabbit",
+    "name": "Rabbit Plush",
+    "originalName": "Rabbit Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/rabbit/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/rabbit/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/rabbit/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/rabbit/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Rabbit_01.fbx",
+    "sourceFileSha256": "90b1401d48622707067c8832d3e970858e5347629cfa82a9a9a2c9f0e3f6ddd7"
+  },
+  {
+    "id": "claw_shark",
+    "name": "Shark Plush",
+    "originalName": "Shark Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/shark/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/shark/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/shark/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/shark/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Shark_01.fbx",
+    "sourceFileSha256": "56adc9082d5d0dc7eebc9d218893c83be173a85daba0a87db2a761b3dafb3cf0"
+  },
+  {
+    "id": "claw_toy_claw",
+    "name": "Toy Claw Machine",
+    "originalName": "Toy Claw Machine",
+    "kind": "decor",
+    "info": "A claw arcade decoration.",
+    "folder": "claw-decor/toy-claw/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/toy-claw/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/toy-claw/material1.json"
+      },
+      {
+        "role": "material2",
+        "mesh": "claw-decor/toy-claw/material2.json"
+      },
+      {
+        "role": "material3",
+        "mesh": "claw-decor/toy-claw/material3.json"
+      },
+      {
+        "role": "material4",
+        "mesh": "claw-decor/toy-claw/material4.json"
+      },
+      {
+        "role": "material5",
+        "mesh": "claw-decor/toy-claw/material5.json"
+      },
+      {
+        "role": "material6",
+        "mesh": "claw-decor/toy-claw/material6.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png",
+        "material2": "../textures/Colorset_01.png",
+        "material3": "../textures/Color.png",
+        "material4": "../textures/Prize.png",
+        "material5": "../textures/Cat.png",
+        "material6": "../textures/Paw.png"
+      }
+    ],
+    "preview": "claw-decor/toy-claw/preview.png",
+    "money": "1500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "375",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Toy_Claw_01.fbx",
+    "sourceFileSha256": "3906769189cc40460e9653f70a75164d56614ee16d4427b38f20d9bb09a2fadb"
+  },
+  {
+    "id": "claw_unicorn",
+    "name": "Unicorn Plush",
+    "originalName": "Unicorn Plush",
+    "kind": "decor",
+    "info": "A plush animal decoration from the claw arcade collection.",
+    "folder": "claw-decor/unicorn/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "claw-decor/unicorn/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "claw-decor/unicorn/material1.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "../textures/Color.png",
+        "material1": "../textures/Color.png"
+      }
+    ],
+    "preview": "claw-decor/unicorn/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Claw Arcade",
+    "sourceFile": "Unicorn_01.fbx",
+    "sourceFileSha256": "16b8e710330d4b26063ffc6fa00a5c808f43dc5641cbf68acdf916cdc20858fa"
+  }
+]

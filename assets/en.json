@@ -1778,5 +1778,85 @@
   "5127": {
     "name": "Turbo food",
     "info": "Это улучшение повышает эффективность вашей банки корма, увеличивая количество крошек с 3 до 6 за каждый клик, в течении 7 дней. Просто купите его в магазине — и кормёжка станет вдвое продуктивнее!"
+  },
+  "claw_bear": {
+    "name": "Bear Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_cat": {
+    "name": "Cat Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_chick": {
+    "name": "Chick Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_claw_cabinet_01": {
+    "name": "Claw Cabinet 01",
+    "info": "A claw arcade decoration."
+  },
+  "claw_claw_cabinet_02": {
+    "name": "Claw Cabinet 02",
+    "info": "A claw arcade decoration."
+  },
+  "claw_claw_cabinet_03": {
+    "name": "Claw Cabinet 03",
+    "info": "A claw arcade decoration."
+  },
+  "claw_claw_cabinet_04": {
+    "name": "Claw Cabinet 04",
+    "info": "A claw arcade decoration."
+  },
+  "claw_crocodile": {
+    "name": "Crocodile Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_dog": {
+    "name": "Dog Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_elephant": {
+    "name": "Elephant Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_fox": {
+    "name": "Fox Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_koala": {
+    "name": "Koala Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_lion": {
+    "name": "Lion Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_panda": {
+    "name": "Panda Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_penguin": {
+    "name": "Penguin Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_pig": {
+    "name": "Pig Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_rabbit": {
+    "name": "Rabbit Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_shark": {
+    "name": "Shark Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "claw_toy_claw": {
+    "name": "Toy Claw Machine",
+    "info": "A claw arcade decoration."
+  },
+  "claw_unicorn": {
+    "name": "Unicorn Plush",
+    "info": "A plush animal decoration from the claw arcade collection."
   }
 }

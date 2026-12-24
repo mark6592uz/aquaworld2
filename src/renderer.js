@@ -91,9 +91,10 @@ async function makeModel(item, fry=false) {
           geometry.morphAttributes.position=positions.map(p=>new THREE.Float32BufferAttribute(p,3).applyMatrix4(modelTransform));
         }
       }
+      const opacity=m.opacity??(tex||m.colors?1:.24);
       const materialOptions={map:tex,color:tex||m.colors?0xffffff:0x9be6e8,vertexColors:!!m.colors,
-        side:THREE.DoubleSide,transparent:true,alphaTest:.09,depthWrite:true,
-        opacity:tex||m.colors?1:.24};
+        side:THREE.DoubleSide,transparent:true,alphaTest:.09,depthWrite:opacity>=1,
+        opacity};
       const mat=item.seasonalFish?new THREE.MeshStandardMaterial({...materialOptions,metalness:.22,roughness:.42}):item.kind==='background'?new THREE.MeshBasicMaterial(materialOptions):item.kind==='fish'
         ?new THREE.MeshPhongMaterial({...materialOptions,specular:0x294954,shininess:55})
         :new THREE.MeshLambertMaterial(materialOptions);

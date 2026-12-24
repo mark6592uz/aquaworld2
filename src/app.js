@@ -492,7 +492,11 @@ async function init(){
     if (!response.ok) throw new Error('The holiday catalog is missing.');
     return response.json();
   });
-  items.push(...seasonal, ...holiday.catalog);
+  const clawDecor = await fetch('assets/claw-decor/catalog.json').then(response => {
+    if (!response.ok) throw new Error('The claw decoration catalog is missing.');
+    return response.json();
+  });
+  items.push(...seasonal, ...holiday.catalog, ...clawDecor);
   for (const kind of ['background', 'decor', 'item', 'collectable', 'collection']) {
     rewardDefinitions[kind].push(...holiday[kind]);
   }
