@@ -1,5 +1,101 @@
 [
   {
+    "id": "claw-arcade-decorations-2026-12-24",
+    "date": "2026-12-24",
+    "title": "20 new Claw Arcade decorations",
+    "body": "Add arcade machines and plush animals to your aquarium. Open Shop, choose Decorations, and search Claw Arcade. Plush animals cost 250 coins. The machine and cabinets cost 1,500 coins. All unlock at level 1. The collection includes Bear Plush, Cat Plush, Chick Plush, Claw Cabinet 01, Claw Cabinet 02, Claw Cabinet 03, Claw Cabinet 04, Crocodile Plush, Dog Plush, Elephant Plush, Fox Plush, Koala Plush, Lion Plush, Panda Plush, Penguin Plush, Pig Plush, Rabbit Plush, Shark Plush, Toy Claw Machine, Unicorn Plush. Place them in your tank, then move, rotate, resize, store, or sell them."
+  },
+  {
+    "id": "background-coverage-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Background coverage and desktop framing fixes",
+    "body": "Aquarium backgrounds now cover the view throughout horizontal panning. Desktop framing initializes before the first scroll, and the background framing and pan limits have been adjusted to prevent empty edges."
+  },
+  {
+    "id": "community-rankings-visits-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Community Top 50, Weekly XP, and tank visits",
+    "body": "Open Community to view the Top 50 and Weekly XP leaderboards, publish your aquarium to your player profile, and visit other players' shared tanks. Tank visits open in Watch Mode. Community features require an internet connection."
+  },
+  {
+    "id": "panoramic-tanks-fish-size-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Wider tank views and larger fish",
+    "body": "Fish appear larger, and the aquarium view extends beyond the screen. Drag across the water or scroll with your mouse or trackpad to explore the tank from end to end."
+  },
+  {
+    "id": "first-run-tutorial-2026-12-20",
+    "date": "2026-12-20",
+    "title": "A tutorial for new players",
+    "body": "First-time players receive a guided aquarium tutorial. Use Next and Back to follow the steps, skip it when you are ready, or replay it through How to play."
+  },
+  {
+    "id": "aquaworld-online-branding-2026-12-20",
+    "date": "2026-12-20",
+    "title": "AquaWorld Online name and loading screen",
+    "body": "The game is now AquaWorld Online. The underwater loading artwork and new branding adapt to desktop, tablet, and phone screens."
+  },
+  {
+    "id": "moving-underwater-lights-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Moving light patterns on fish and the tank floor",
+    "body": "Animated underwater light patterns bring movement to the ground and fish surfaces. Choose your preferred Water & lighting effects in Settings."
+  },
+  {
+    "id": "water-clarity-swimming-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Clearer water effects and broader swimming routes",
+    "body": "Ray-traced water clarity has been improved so fish remain easier to see. Fish school routes have been adjusted to use more of the tank. Settings offers Natural, Ray-traced water, Subtle / battery saving, and Off."
+  },
+  {
+    "id": "watch-mode-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Watch Mode",
+    "body": "Use Watch Mode to enjoy your aquarium with fewer controls on screen. Switch between the wide tank view and following a fish, or cycle to the next fish."
+  },
+  {
+    "id": "snowfall-controls-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Snowfall with size and density controls",
+    "body": "Snowfall can run automatically with Winter and Christmas backgrounds, stay on, or be switched off. Settings includes Small, Medium, and Large flakes, plus Light, Medium, and Dense snowfall."
+  },
+  {
+    "id": "holiday-decorations-2026-12-18",
+    "date": "2026-12-18",
+    "title": "36 holiday decorations across 18 celebrations",
+    "body": "Find the earlier themed decorations in Shop, Decorations, Holiday collection. The collection includes Golden Star Arch, Celebration Treasure, Heart Stone Arch, Rose Quartz Garden, Shamrock Hideout, Lucky Gold Pot, Pastel Egg Basket, Spring Egg Hideout, Blossom Driftwood, Water Lily Garden, Sandcastle, Seashell Arch, Maple Leaf Monument, Cedar Canoe Garden, Pumpkin Hideout, Haunted Shipwreck, Amber Driftwood, Autumn Stone Bridge, Harvest Basket, Pumpkin Garden, Holiday Tree, Gift Sleigh, Ice Arch, Frost Crystal Garden, Red Lantern Gate, Jade Coin Garden, Reef Restoration, Rooted Sanctuary, Diya Garden, Marigold Arch, Dreidel Garden, Star Pearl Arch, Crescent Lantern, Geometric Gate, Cake Gift Garden, Balloon Party Arch. Each can be positioned, rotated, and resized in your aquarium."
+  },
+  {
+    "id": "holiday-backgrounds-seasonal-fish-2026-12-18",
+    "date": "2026-12-18",
+    "title": "36 themed backgrounds and 18 seasonal fish",
+    "body": "The holiday collection adds 36 aquarium backgrounds across 18 celebrations and seasons. Seasonal fish include Midnight Starfin, Rosy Heartfin, Emerald Cloverfin, Pastel Pearlfin, Cherry Blossomfin, Sunburst Reefin, Ruby Maplefin, Pumpkin Moonfin, Amber Leaffin, Harvest Goldfin, Holly Ribbonfin, Frost Crystalfin, Jade Lanternfin, Ocean Sproutfin, Lotus Lightfin, Sapphire Starfin, Crescent Pearlfin, Confetti Partyfin. Browse Backgrounds and the Seasonal fish section of the Shop."
+  },
+  {
+    "id": "holiday-chests-collections-2026-12-18",
+    "date": "2026-12-18",
+    "title": "Holiday chests and collectible sets",
+    "body": "The themed reward collection includes 36 chests, 90 collectible pieces, and 18 collection sets. Pop reward bubbles, open chests, and exchange completed sets through Rewards & collections. Daily visit rewards and achievements are also available."
+  },
+  {
+    "id": "browser-platform-saves-2026-12-18",
+    "date": "2026-12-18",
+    "title": "Phone, desktop, offline play, and save backups",
+    "body": "Play AquaWorld Online in a browser with mouse or touch controls. Install / Offline play provides device installation instructions and a full offline asset download. Progress saves on your device. Use Settings to export and import save backups, and the camera button to save an aquarium picture."
+  },
+  {
+    "id": "developer-content-tools-2026-12-18",
+    "date": "2026-12-18",
+    "title": "Create and share custom aquarium content",
+    "body": "Settings includes the Developer Content Manager for creating custom fish, decorations, and backgrounds from available templates and uploaded artwork or mesh data. Publish items into your local shop, and export or import content packs to share them."
+  },
+  {
+    "id": "original-catalog-2026-12-18",
+    "date": "2026-12-18",
+    "title": "The original aquarium catalog",
+    "body": "The original catalog includes 110 fish entries, 194 decorations, 48 backgrounds, and five consumables. Use shop search, category filters, level and price filters, and sorting to find items. Tank upgrades, fish growth and feeding, decoration storage, achievements, and aquarium conditions are available in the game."
+  },
+  {
     "id": "sequel-first-build",
     "date": "2026-12-01",
     "title": "Welcome to Aquaworld 2",
