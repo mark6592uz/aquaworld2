@@ -963,7 +963,7 @@
     "buy_xp": "0",
     "model": {
       "scale_min": 0.25,
-      "scale_max": 1.5
+      "scale_max": 2.5
     },
     "seasonalTheme": "WillowBoxArt Halloween",
     "seasonalHoliday": true,
