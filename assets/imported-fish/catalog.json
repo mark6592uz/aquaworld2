@@ -228,5 +228,63 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "modifications": "Mesh optimized, converted, and rigged for AquaWorld Online."
     }
+  },
+  {
+    "id": "prismatic_challenge_pet",
+    "name": "Prismatic Challenge Fish",
+    "originalName": "Prismatic Challenge Fish",
+    "kind": "fish",
+    "info": "A prismatic fish with pale blue fins, metallic-looking scales, and an animated seven-bone swimming rig. The mesh and texture are optimized for phones.",
+    "folder": "imported-fish/prismatic-challenge-pet/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "imported-fish/prismatic-challenge-pet/mesh.json",
+        "rig": "imported-fish/prismatic-challenge-pet/rig.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "texture.jpg"
+      }
+    ],
+    "preview": "imported-fish/prismatic-challenge-pet/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "220",
+      "baby": "false",
+      "walk_speed": 0.2,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.12
+    },
+    "money": "750",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "true",
+    "predator": "0",
+    "sell": "250",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 6,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": [],
+    "sourceFile": "model.dae",
+    "sourceFileSha256": "54d1bee7c0cfbbce9c08909dab2972a036eb0ce13cb52441a7d72b216a815767",
+    "petDurationMs": 2592000000,
+    "petBonuses": {
+      "buyXp": 0.05,
+      "saleXp": 0.05
+    },
+    "petAbilityText": "+5% purchase and sale XP while fed and healthy. Ability lasts 30 days and supports pet renewal pills.",
+    "sourcePack": "sketchfab-texturing-challenge-fish-challenge.zip"
   }
 ]

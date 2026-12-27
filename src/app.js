@@ -501,10 +501,10 @@ async function init(){
     if (!response.ok) throw new Error('The decoration catalog is missing: ' + folder);
     return response.json();
   }));
-  const importedFish = await fetch('assets/imported-fish/catalog.json').then(response => {
-    if (!response.ok) throw new Error('The imported fish catalog is missing.');
-    return response.json();
-  });
+  let importedFishResponse = await fetch('assets/imported-fish/catalog.json?refresh=' + Date.now(), {cache: 'no-store'}).catch(() => null);
+  if (!importedFishResponse?.ok) importedFishResponse = await fetch('assets/imported-fish/catalog.json');
+  if (!importedFishResponse.ok) throw new Error('The imported fish catalog is missing.');
+  const importedFish = await importedFishResponse.json();
   items.push(...seasonal, ...importedFish, ...holiday.catalog, ...clawDecor, ...importedDecor.flat());
   for (const kind of ['background', 'decor', 'item', 'collectable', 'collection']) {
     rewardDefinitions[kind].push(...holiday[kind]);

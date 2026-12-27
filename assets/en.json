@@ -2010,5 +2010,9 @@
   "voodoo_fish_pet": {
     "name": "Voodoo Fish",
     "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins. Model by Scott Thompson (SelflessWon), CC BY 4.0. Mesh optimized, converted, and rigged for AquaWorld Online."
+  },
+  "prismatic_challenge_pet": {
+    "name": "Prismatic Challenge Fish",
+    "info": "A prismatic fish with pale blue fins, metallic-looking scales, and an animated seven-bone swimming rig. The mesh and texture are optimized for phones."
   }
 }
