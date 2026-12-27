@@ -82,9 +82,11 @@ async function makeModel(item, fry=false) {
       const geometry=new THREE.BufferGeometry();
       geometry.setAttribute('position',new THREE.Float32BufferAttribute(m.positions,3));
       geometry.setIndex(m.indices);
+      if(m.normals)geometry.setAttribute('normal',new THREE.Float32BufferAttribute(m.normals,3));
       if(m.uv) geometry.setAttribute('uv',new THREE.Float32BufferAttribute(m.uv,2));
       if(m.colors) geometry.setAttribute('color',new THREE.Float32BufferAttribute(m.colors,m.colorSize??3));
-      geometry.applyMatrix4(modelTransform);geometry.computeVertexNormals();
+      geometry.applyMatrix4(modelTransform);
+      if(!m.normals)geometry.computeVertexNormals();
       if(frames){
         const positions=frames.map(frame=>frame.find(f=>f.name===m.name)?.positions);
         if(positions.every(p=>p?.length===m.positions.length)){

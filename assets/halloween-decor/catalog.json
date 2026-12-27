@@ -1,0 +1,974 @@
+[
+  {
+    "id": "wba_halloween_character_witchcat_01",
+    "name": "Witch Cat",
+    "originalName": "Witch Cat",
+    "kind": "decor",
+    "info": "Black cat with purple witch hat. Models by WillowBoxArt.",
+    "folder": "halloween-decor/character-witchcat-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/character-witchcat-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/character-witchcat-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Character_WitchCat_01.fbx",
+    "sourceFileSha256": "25d13601f10225df1b3ceec40d565056c19fdfcda4d91c1f3f64828c207a0e8c"
+  },
+  {
+    "id": "wba_halloween_character_witch_01",
+    "name": "Halloween Witch",
+    "originalName": "Halloween Witch",
+    "kind": "decor",
+    "info": "Chibi witch with hat and broom (single mesh asset). Models by WillowBoxArt.",
+    "folder": "halloween-decor/character-witch-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/character-witch-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/character-witch-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Character_Witch_01.fbx",
+    "sourceFileSha256": "8731d06925df1b4768ec2a6ad02b81b339b15134445dfd04580d9ad1e030bf81"
+  },
+  {
+    "id": "wba_halloween_character_mummy_01",
+    "name": "Halloween Mummy",
+    "originalName": "Halloween Mummy",
+    "kind": "decor",
+    "info": "Mummy with yellow eyes. Models by WillowBoxArt.",
+    "folder": "halloween-decor/character-mummy-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/character-mummy-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/character-mummy-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Character_Mummy_01.fbx",
+    "sourceFileSha256": "7edcc96ae952ad364308a8bf33500c2b4fb0601fb525834f7107799b4689bd3d"
+  },
+  {
+    "id": "wba_halloween_character_skeleton_01",
+    "name": "Halloween Skeleton",
+    "originalName": "Halloween Skeleton",
+    "kind": "decor",
+    "info": "Crawling skeleton. Models by WillowBoxArt.",
+    "folder": "halloween-decor/character-skeleton-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/character-skeleton-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/character-skeleton-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Character_Skeleton_01.fbx",
+    "sourceFileSha256": "d3728787f4f73dcfaf75689dd1bf35dc82981f44cb87d016b5c84b24c7e57665"
+  },
+  {
+    "id": "wba_halloween_character_zombie_01",
+    "name": "Halloween Zombie",
+    "originalName": "Halloween Zombie",
+    "kind": "decor",
+    "info": "Chibi zombie; uses custom UV set (map1). Models by WillowBoxArt.",
+    "folder": "halloween-decor/character-zombie-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/character-zombie-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/character-zombie-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Character_zombie_01.fbx",
+    "sourceFileSha256": "54323326bc7e68339a573d637ec0f0f6cf5771fdb3796dc4e3fe2ee3a204e0f0"
+  },
+  {
+    "id": "wba_halloween_creature_monsterplant_01",
+    "name": "Monster Plant and Mushrooms",
+    "originalName": "Monster Plant and Mushrooms",
+    "kind": "decor",
+    "info": "Tree monster; includes base mushrooms (merged into this FBX). Models by WillowBoxArt.",
+    "folder": "halloween-decor/creature-monsterplant-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/creature-monsterplant-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/creature-monsterplant-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Creature_MonsterPlant_01.fbx",
+    "sourceFileSha256": "5065b424692add75ed775f24bc449e55af99706505e52b3aaa16273e1f737ca2"
+  },
+  {
+    "id": "wba_halloween_ghost_cute_01",
+    "name": "Cute Ghost 01",
+    "originalName": "Cute Ghost 01",
+    "kind": "decor",
+    "info": "Cute ghost with tongue out. Models by WillowBoxArt.",
+    "folder": "halloween-decor/ghost-cute-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/ghost-cute-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/ghost-cute-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Ghost_Cute_01.fbx",
+    "sourceFileSha256": "4aedb1cf1f9916c5a6041e765a343808936522ffa45cc8622b30c6963d7abda7"
+  },
+  {
+    "id": "wba_halloween_ghost_cute_02",
+    "name": "Cute Ghost 02",
+    "originalName": "Cute Ghost 02",
+    "kind": "decor",
+    "info": "Cute ghost. Models by WillowBoxArt.",
+    "folder": "halloween-decor/ghost-cute-02/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/ghost-cute-02/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/ghost-cute-02/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Ghost_Cute_02.fbx",
+    "sourceFileSha256": "6517f53d4a31cb0e2f8a4b37ef8ee38de2e394d71ec0d633c4c106ec228d2fb5"
+  },
+  {
+    "id": "wba_halloween_pumpkin_jackolantern_01",
+    "name": "Jack-o-Lantern",
+    "originalName": "Jack-o-Lantern",
+    "kind": "decor",
+    "info": "Carved jack-o-lantern with stem. Models by WillowBoxArt.",
+    "folder": "halloween-decor/pumpkin-jackolantern-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/pumpkin-jackolantern-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/pumpkin-jackolantern-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Pumpkin_JackOLantern_01.fbx",
+    "sourceFileSha256": "34cec86c36a3af181d117f14d58cf123481f7c2f3dfbb953afdcc6609a8509d7"
+  },
+  {
+    "id": "wba_halloween_witch_broom_set_01",
+    "name": "Witch Broom 01",
+    "originalName": "Witch Broom 01",
+    "kind": "decor",
+    "info": "Broom with collar bands. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-broom-set-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-broom-set-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-broom-set-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Broom_Set_01.fbx",
+    "sourceFileSha256": "d6b240ebdc48e39a67bfb5f696fee51b5194b2515122c58e85ddea67ee70197f"
+  },
+  {
+    "id": "wba_halloween_witch_broom_set_02",
+    "name": "Witch Broom 02",
+    "originalName": "Witch Broom 02",
+    "kind": "decor",
+    "info": "Broom with collar bands and strap. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-broom-set-02/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-broom-set-02/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-broom-set-02/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Broom_Set_02.fbx",
+    "sourceFileSha256": "99980d1ab97dfd1c595d6b5037d3bee7797cdf1eaa992253ff786a10036071eb"
+  },
+  {
+    "id": "wba_halloween_witch_broom_set_03",
+    "name": "Witch Broom 03",
+    "originalName": "Witch Broom 03",
+    "kind": "decor",
+    "info": "Broom with collar bands. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-broom-set-03/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-broom-set-03/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-broom-set-03/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Broom_Set_03.fbx",
+    "sourceFileSha256": "f73bd284f7df09a5827f1c3d4851cc93b0a945ebd14e8ea2d20d71c33cb8dd83"
+  },
+  {
+    "id": "wba_halloween_witch_cauldron_large_01",
+    "name": "Witch Cauldron Large 01",
+    "originalName": "Witch Cauldron Large 01",
+    "kind": "decor",
+    "info": "Large cauldron with green potion and ladle. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-cauldron-large-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-cauldron-large-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-cauldron-large-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Cauldron_Large_01.fbx",
+    "sourceFileSha256": "6cd6c4f5834420d8f7e5594b8c15fc853ec9e4a3af4c2c888d8d5d5c9455aa9e"
+  },
+  {
+    "id": "wba_halloween_witch_cauldron_medium_01",
+    "name": "Witch Cauldron Medium 01",
+    "originalName": "Witch Cauldron Medium 01",
+    "kind": "decor",
+    "info": "Medium cauldron with contents. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-cauldron-medium-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-cauldron-medium-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-cauldron-medium-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Cauldron_Medium_01.fbx",
+    "sourceFileSha256": "378a8da4a27b1c6278cdc9b5c2bfbe4ea5cd85706698733a29075435cdbf57b1"
+  },
+  {
+    "id": "wba_halloween_witch_cauldron_small_01",
+    "name": "Witch Cauldron Small 01",
+    "originalName": "Witch Cauldron Small 01",
+    "kind": "decor",
+    "info": "Small cauldron with bubbling contents. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-cauldron-small-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-cauldron-small-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-cauldron-small-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Cauldron_Small_01.fbx",
+    "sourceFileSha256": "81401a76b846250bbcbccbecbc27a671c271bce282404d1e753b2bf62a307df1"
+  },
+  {
+    "id": "wba_halloween_witch_cauldron_candle_01",
+    "name": "Witch Candle 01",
+    "originalName": "Witch Candle 01",
+    "kind": "decor",
+    "info": "Candle prop. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-cauldron-candle-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-cauldron-candle-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-cauldron-candle-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Cauldron_Candle_01.fbx",
+    "sourceFileSha256": "07ad9d64a88c10f5f636aa296d7ca1192a00a39171abab4d024e8c21133076d8"
+  },
+  {
+    "id": "wba_halloween_witch_cauldron_candle_02",
+    "name": "Witch Candle 02",
+    "originalName": "Witch Candle 02",
+    "kind": "decor",
+    "info": "Candle prop. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-cauldron-candle-02/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-cauldron-candle-02/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-cauldron-candle-02/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Cauldron_Candle_02.fbx",
+    "sourceFileSha256": "c46252a85072f26321af45ee5a21542bb1d9673f8d94ae179dbf8bb572d8a962"
+  },
+  {
+    "id": "wba_halloween_witch_cauldron_candle_03",
+    "name": "Witch Candle 03",
+    "originalName": "Witch Candle 03",
+    "kind": "decor",
+    "info": "Small candle prop. Models by WillowBoxArt.",
+    "folder": "halloween-decor/witch-cauldron-candle-03/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/witch-cauldron-candle-03/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/witch-cauldron-candle-03/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Witch_Cauldron_Candle_03.fbx",
+    "sourceFileSha256": "fb7f6c42146551eb5da42ad06092161a3b82a58b04068a383ba0cbd4689286bf"
+  },
+  {
+    "id": "wba_halloween_gravestone_set_01",
+    "name": "Gravestone 01",
+    "originalName": "Gravestone 01",
+    "kind": "decor",
+    "info": "Gothic arch gravestone with crescent moon relief. Models by WillowBoxArt.",
+    "folder": "halloween-decor/gravestone-set-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/gravestone-set-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/gravestone-set-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Gravestone_Set_01.fbx",
+    "sourceFileSha256": "cee2944200c4966cc879b1c49cbf5fce2b86dcc5c0e90113b14add6125ff78ab"
+  },
+  {
+    "id": "wba_halloween_gravestone_set_02",
+    "name": "Gravestone 02",
+    "originalName": "Gravestone 02",
+    "kind": "decor",
+    "info": "Rounded gravestone with skull relief. Models by WillowBoxArt.",
+    "folder": "halloween-decor/gravestone-set-02/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/gravestone-set-02/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/gravestone-set-02/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Gravestone_Set_02.fbx",
+    "sourceFileSha256": "3869419822427905e701dc070ae229d3031b0ce8103b649f1022d655621f8763"
+  },
+  {
+    "id": "wba_halloween_gravestone_set_03",
+    "name": "Gravestone 03",
+    "originalName": "Gravestone 03",
+    "kind": "decor",
+    "info": "Plain cracked gravestone. Models by WillowBoxArt.",
+    "folder": "halloween-decor/gravestone-set-03/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/gravestone-set-03/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/gravestone-set-03/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Gravestone_Set_03.fbx",
+    "sourceFileSha256": "9d5edb6c706a4f7c5230fb58cc35fe53269f24c5ab58452af7923de0783e51dd"
+  },
+  {
+    "id": "wba_halloween_candybucket_set_01",
+    "name": "Candy Bucket 01",
+    "originalName": "Candy Bucket 01",
+    "kind": "decor",
+    "info": "Jack-o-lantern candy bucket full of candy. Models by WillowBoxArt.",
+    "folder": "halloween-decor/candybucket-set-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/candybucket-set-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/candybucket-set-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_CandyBucket_Set_01.fbx",
+    "sourceFileSha256": "4edb7992171d46d998862ab87ac7b1a0c59ffadbbd9d1b2a68a5ec88f7f7f7f4"
+  },
+  {
+    "id": "wba_halloween_candybucket_set_02",
+    "name": "Candy Bucket 02",
+    "originalName": "Candy Bucket 02",
+    "kind": "decor",
+    "info": "Candy bucket with candies. Models by WillowBoxArt.",
+    "folder": "halloween-decor/candybucket-set-02/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/candybucket-set-02/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/candybucket-set-02/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_CandyBucket_Set_02.fbx",
+    "sourceFileSha256": "b527f8ed1525d3a10c46a92f6cf503a833a37d5121e0943d99904dac11908911"
+  },
+  {
+    "id": "wba_halloween_candybucket_set_03",
+    "name": "Candy Bucket 03",
+    "originalName": "Candy Bucket 03",
+    "kind": "decor",
+    "info": "Candy bucket with candies. Models by WillowBoxArt.",
+    "folder": "halloween-decor/candybucket-set-03/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/candybucket-set-03/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/candybucket-set-03/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_CandyBucket_Set_03.fbx",
+    "sourceFileSha256": "b8311d361d5f8d17c0876b1266cbddd611f0b39df3ce4a7560db66b877813b34"
+  },
+  {
+    "id": "wba_halloween_decoration_bat_01",
+    "name": "Purple Halloween Bat",
+    "originalName": "Purple Halloween Bat",
+    "kind": "decor",
+    "info": "Purple bat with pink wings. Models by WillowBoxArt.",
+    "folder": "halloween-decor/decoration-bat-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/decoration-bat-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/decoration-bat-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Decoration_Bat_01.fbx",
+    "sourceFileSha256": "883f1917dd509ce343bb0b0c306be88c392b7c49fd4dedd088e0b800a0b5e8e3"
+  },
+  {
+    "id": "wba_halloween_decoration_candle_01",
+    "name": "Halloween Decorative Candle",
+    "originalName": "Halloween Decorative Candle",
+    "kind": "decor",
+    "info": "Decorative candle. Models by WillowBoxArt.",
+    "folder": "halloween-decor/decoration-candle-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/decoration-candle-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/decoration-candle-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Decoration_Candle_01.fbx",
+    "sourceFileSha256": "b652ea8718e9d17b2682cd8f83d4b9c607777ecaa0f07aa4c3eb3ae063a78df3"
+  },
+  {
+    "id": "wba_halloween_sign_halloween_01",
+    "name": "Trick or Treat Sign",
+    "originalName": "Trick or Treat Sign",
+    "kind": "decor",
+    "info": "TRICK OR TREAT wooden sign on rocks. Models by WillowBoxArt.",
+    "folder": "halloween-decor/sign-halloween-01/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "halloween-decor/sign-halloween-01/body.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "../WBA_GradientAtlas_Halloween_v1.png"
+      }
+    ],
+    "preview": "halloween-decor/sign-halloween-01/preview.png",
+    "money": "250",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "62",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "WillowBoxArt Halloween",
+    "seasonalHoliday": true,
+    "sourcePack": "WillowBoxArt Free Halloween Pack v1.0",
+    "sourceFile": "WBA_Sign_Halloween_01.fbx",
+    "sourceFileSha256": "d5b26dc988b613ab5bc371a7b68de0e6db9f54abb4a9b52813fdc2a6e24b1823"
+  }
+]

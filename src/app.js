@@ -496,7 +496,12 @@ async function init(){
     if (!response.ok) throw new Error('The claw decoration catalog is missing.');
     return response.json();
   });
-  items.push(...seasonal, ...holiday.catalog, ...clawDecor);
+  const importedDecor = await Promise.all(['halloween-decor', 'vehicle-decor'].map(async folder => {
+    const response = await fetch('assets/' + folder + '/catalog.json');
+    if (!response.ok) throw new Error('The decoration catalog is missing: ' + folder);
+    return response.json();
+  }));
+  items.push(...seasonal, ...holiday.catalog, ...clawDecor, ...importedDecor.flat());
   for (const kind of ['background', 'decor', 'item', 'collectable', 'collection']) {
     rewardDefinitions[kind].push(...holiday[kind]);
   }

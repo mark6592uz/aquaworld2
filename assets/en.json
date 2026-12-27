@@ -1858,5 +1858,141 @@
   "claw_unicorn": {
     "name": "Unicorn Plush",
     "info": "A plush animal decoration from the claw arcade collection."
+  },
+  "wba_halloween_character_witchcat_01": {
+    "name": "Witch Cat",
+    "info": "Black cat with purple witch hat. Models by WillowBoxArt."
+  },
+  "wba_halloween_character_witch_01": {
+    "name": "Halloween Witch",
+    "info": "Chibi witch with hat and broom (single mesh asset). Models by WillowBoxArt."
+  },
+  "wba_halloween_character_mummy_01": {
+    "name": "Halloween Mummy",
+    "info": "Mummy with yellow eyes. Models by WillowBoxArt."
+  },
+  "wba_halloween_character_skeleton_01": {
+    "name": "Halloween Skeleton",
+    "info": "Crawling skeleton. Models by WillowBoxArt."
+  },
+  "wba_halloween_character_zombie_01": {
+    "name": "Halloween Zombie",
+    "info": "Chibi zombie; uses custom UV set (map1). Models by WillowBoxArt."
+  },
+  "wba_halloween_creature_monsterplant_01": {
+    "name": "Monster Plant and Mushrooms",
+    "info": "Tree monster; includes base mushrooms (merged into this FBX). Models by WillowBoxArt."
+  },
+  "wba_halloween_ghost_cute_01": {
+    "name": "Cute Ghost 01",
+    "info": "Cute ghost with tongue out. Models by WillowBoxArt."
+  },
+  "wba_halloween_ghost_cute_02": {
+    "name": "Cute Ghost 02",
+    "info": "Cute ghost. Models by WillowBoxArt."
+  },
+  "wba_halloween_pumpkin_jackolantern_01": {
+    "name": "Jack-o-Lantern",
+    "info": "Carved jack-o-lantern with stem. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_broom_set_01": {
+    "name": "Witch Broom 01",
+    "info": "Broom with collar bands. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_broom_set_02": {
+    "name": "Witch Broom 02",
+    "info": "Broom with collar bands and strap. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_broom_set_03": {
+    "name": "Witch Broom 03",
+    "info": "Broom with collar bands. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_cauldron_large_01": {
+    "name": "Witch Cauldron Large 01",
+    "info": "Large cauldron with green potion and ladle. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_cauldron_medium_01": {
+    "name": "Witch Cauldron Medium 01",
+    "info": "Medium cauldron with contents. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_cauldron_small_01": {
+    "name": "Witch Cauldron Small 01",
+    "info": "Small cauldron with bubbling contents. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_cauldron_candle_01": {
+    "name": "Witch Candle 01",
+    "info": "Candle prop. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_cauldron_candle_02": {
+    "name": "Witch Candle 02",
+    "info": "Candle prop. Models by WillowBoxArt."
+  },
+  "wba_halloween_witch_cauldron_candle_03": {
+    "name": "Witch Candle 03",
+    "info": "Small candle prop. Models by WillowBoxArt."
+  },
+  "wba_halloween_gravestone_set_01": {
+    "name": "Gravestone 01",
+    "info": "Gothic arch gravestone with crescent moon relief. Models by WillowBoxArt."
+  },
+  "wba_halloween_gravestone_set_02": {
+    "name": "Gravestone 02",
+    "info": "Rounded gravestone with skull relief. Models by WillowBoxArt."
+  },
+  "wba_halloween_gravestone_set_03": {
+    "name": "Gravestone 03",
+    "info": "Plain cracked gravestone. Models by WillowBoxArt."
+  },
+  "wba_halloween_candybucket_set_01": {
+    "name": "Candy Bucket 01",
+    "info": "Jack-o-lantern candy bucket full of candy. Models by WillowBoxArt."
+  },
+  "wba_halloween_candybucket_set_02": {
+    "name": "Candy Bucket 02",
+    "info": "Candy bucket with candies. Models by WillowBoxArt."
+  },
+  "wba_halloween_candybucket_set_03": {
+    "name": "Candy Bucket 03",
+    "info": "Candy bucket with candies. Models by WillowBoxArt."
+  },
+  "wba_halloween_decoration_bat_01": {
+    "name": "Purple Halloween Bat",
+    "info": "Purple bat with pink wings. Models by WillowBoxArt."
+  },
+  "wba_halloween_decoration_candle_01": {
+    "name": "Halloween Decorative Candle",
+    "info": "Decorative candle. Models by WillowBoxArt."
+  },
+  "wba_halloween_sign_halloween_01": {
+    "name": "Trick or Treat Sign",
+    "info": "TRICK OR TREAT wooden sign on rocks. Models by WillowBoxArt."
+  },
+  "vehicle_offroad_suv": {
+    "name": "Offroad SUV",
+    "info": "A offroad suv model for decorating your aquarium."
+  },
+  "vehicle_police_car": {
+    "name": "Police Car",
+    "info": "A police car model for decorating your aquarium."
+  },
+  "vehicle_school_bus": {
+    "name": "School Bus",
+    "info": "A school bus model for decorating your aquarium."
+  },
+  "vehicle_sports_coupe": {
+    "name": "Sports Coupe",
+    "info": "A sports coupe model for decorating your aquarium."
+  },
+  "vehicle_taxi": {
+    "name": "Taxi",
+    "info": "A taxi model for decorating your aquarium."
+  },
+  "vehicle_purple_hatch": {
+    "name": "Purple Hatchback",
+    "info": "A purple hatchback model for decorating your aquarium."
+  },
+  "vehicle_mini_cooper": {
+    "name": "Mini Cooper",
+    "info": "A mini cooper model for decorating your aquarium."
   }
 }

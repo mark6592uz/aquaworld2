@@ -1,0 +1,390 @@
+[
+  {
+    "id": "vehicle_offroad_suv",
+    "name": "Offroad SUV",
+    "originalName": "Offroad SUV",
+    "kind": "decor",
+    "info": "A offroad suv model for decorating your aquarium.",
+    "folder": "vehicle-decor/offroad-suv/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "vehicle-decor/offroad-suv/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "vehicle-decor/offroad-suv/material1.json"
+      },
+      {
+        "role": "material2",
+        "mesh": "vehicle-decor/offroad-suv/material2.json"
+      },
+      {
+        "role": "material3",
+        "mesh": "vehicle-decor/offroad-suv/material3.json"
+      },
+      {
+        "role": "material4",
+        "mesh": "vehicle-decor/offroad-suv/material4.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "texture-869d756c7fdd.png",
+        "material1": "texture-869d756c7fdd.png",
+        "material2": "texture-869d756c7fdd.png",
+        "material3": "texture-869d756c7fdd.png",
+        "material4": "texture-869d756c7fdd.png"
+      }
+    ],
+    "preview": "vehicle-decor/offroad-suv/preview.png",
+    "money": "500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "125",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Vehicle collection",
+    "sourceFile": "offroad_suv.fbx",
+    "sourceFileSha256": "a1796643bd8144e8af9317d0e4477ecc43e67bb970b026351df347f81e9e120e"
+  },
+  {
+    "id": "vehicle_police_car",
+    "name": "Police Car",
+    "originalName": "Police Car",
+    "kind": "decor",
+    "info": "A police car model for decorating your aquarium.",
+    "folder": "vehicle-decor/police-car/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "vehicle-decor/police-car/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "vehicle-decor/police-car/material1.json"
+      },
+      {
+        "role": "material2",
+        "mesh": "vehicle-decor/police-car/material2.json"
+      },
+      {
+        "role": "material3",
+        "mesh": "vehicle-decor/police-car/material3.json"
+      },
+      {
+        "role": "material4",
+        "mesh": "vehicle-decor/police-car/material4.json"
+      },
+      {
+        "role": "material5",
+        "mesh": "vehicle-decor/police-car/material5.json"
+      },
+      {
+        "role": "material6",
+        "mesh": "vehicle-decor/police-car/material6.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "texture-14e9881b0155.png",
+        "material1": "texture-14e9881b0155.png",
+        "material2": "texture-14e9881b0155.png",
+        "material3": "texture-14e9881b0155.png",
+        "material4": "texture-14e9881b0155.png",
+        "material5": "texture-14e9881b0155.png",
+        "material6": "texture-14e9881b0155.png"
+      }
+    ],
+    "preview": "vehicle-decor/police-car/preview.png",
+    "money": "500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "125",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Vehicle collection",
+    "sourceFile": "police_car.fbx",
+    "sourceFileSha256": "072a220594bfc59fc7c2e14b103fe49e1e9eb80ffea7aecf419f5793c6a7faeb"
+  },
+  {
+    "id": "vehicle_school_bus",
+    "name": "School Bus",
+    "originalName": "School Bus",
+    "kind": "decor",
+    "info": "A school bus model for decorating your aquarium.",
+    "folder": "vehicle-decor/school-bus/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "vehicle-decor/school-bus/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "vehicle-decor/school-bus/material1.json"
+      },
+      {
+        "role": "material2",
+        "mesh": "vehicle-decor/school-bus/material2.json"
+      },
+      {
+        "role": "material3",
+        "mesh": "vehicle-decor/school-bus/material3.json"
+      },
+      {
+        "role": "material4",
+        "mesh": "vehicle-decor/school-bus/material4.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "texture-98a11ceffd9c.png",
+        "material1": "texture-98a11ceffd9c.png",
+        "material2": "texture-98a11ceffd9c.png",
+        "material3": "texture-98a11ceffd9c.png",
+        "material4": "texture-98a11ceffd9c.png"
+      }
+    ],
+    "preview": "vehicle-decor/school-bus/preview.png",
+    "money": "500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "125",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Vehicle collection",
+    "sourceFile": "school_bus.fbx",
+    "sourceFileSha256": "86941defcc764b25503c6fbb5048d27b6b97c76c3a77128ad6d2cdbee1268312"
+  },
+  {
+    "id": "vehicle_sports_coupe",
+    "name": "Sports Coupe",
+    "originalName": "Sports Coupe",
+    "kind": "decor",
+    "info": "A sports coupe model for decorating your aquarium.",
+    "folder": "vehicle-decor/sports-coupe/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "vehicle-decor/sports-coupe/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "vehicle-decor/sports-coupe/material1.json"
+      },
+      {
+        "role": "material2",
+        "mesh": "vehicle-decor/sports-coupe/material2.json"
+      },
+      {
+        "role": "material3",
+        "mesh": "vehicle-decor/sports-coupe/material3.json"
+      },
+      {
+        "role": "material4",
+        "mesh": "vehicle-decor/sports-coupe/material4.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "texture-1ba4c9fb4e46.png",
+        "material1": "texture-1ba4c9fb4e46.png",
+        "material2": "texture-1ba4c9fb4e46.png",
+        "material3": "texture-1ba4c9fb4e46.png",
+        "material4": "texture-1ba4c9fb4e46.png"
+      }
+    ],
+    "preview": "vehicle-decor/sports-coupe/preview.png",
+    "money": "500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "125",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Vehicle collection",
+    "sourceFile": "sports_coupe.fbx",
+    "sourceFileSha256": "8a531aac2b079114683a439b74040e8a37c22897fcb42cf4a0257eba49f58c60"
+  },
+  {
+    "id": "vehicle_taxi",
+    "name": "Taxi",
+    "originalName": "Taxi",
+    "kind": "decor",
+    "info": "A taxi model for decorating your aquarium.",
+    "folder": "vehicle-decor/taxi/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "vehicle-decor/taxi/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "vehicle-decor/taxi/material1.json"
+      },
+      {
+        "role": "material2",
+        "mesh": "vehicle-decor/taxi/material2.json"
+      },
+      {
+        "role": "material3",
+        "mesh": "vehicle-decor/taxi/material3.json"
+      },
+      {
+        "role": "material4",
+        "mesh": "vehicle-decor/taxi/material4.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "texture-602bb3d894d6.png",
+        "material1": "texture-602bb3d894d6.png",
+        "material2": "texture-602bb3d894d6.png",
+        "material3": "texture-602bb3d894d6.png",
+        "material4": "texture-602bb3d894d6.png"
+      }
+    ],
+    "preview": "vehicle-decor/taxi/preview.png",
+    "money": "500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "125",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Vehicle collection",
+    "sourceFile": "taxi.fbx",
+    "sourceFileSha256": "1d2d9d6ec652e47601712908f58d621045834075271abf9c09e9b12a05031c02"
+  },
+  {
+    "id": "vehicle_purple_hatch",
+    "name": "Purple Hatchback",
+    "originalName": "Purple Hatchback",
+    "kind": "decor",
+    "info": "A purple hatchback model for decorating your aquarium.",
+    "folder": "vehicle-decor/purple-hatch/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "vehicle-decor/purple-hatch/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "vehicle-decor/purple-hatch/material1.json"
+      },
+      {
+        "role": "material2",
+        "mesh": "vehicle-decor/purple-hatch/material2.json"
+      },
+      {
+        "role": "material3",
+        "mesh": "vehicle-decor/purple-hatch/material3.json"
+      },
+      {
+        "role": "material4",
+        "mesh": "vehicle-decor/purple-hatch/material4.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "texture-d8604f56f067.png",
+        "material1": "texture-d8604f56f067.png",
+        "material2": "texture-d8604f56f067.png",
+        "material3": "texture-d8604f56f067.png",
+        "material4": "texture-d8604f56f067.png"
+      }
+    ],
+    "preview": "vehicle-decor/purple-hatch/preview.png",
+    "money": "500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "125",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Vehicle collection",
+    "sourceFile": "purple_hatch.fbx",
+    "sourceFileSha256": "b699064c6a0c6fed7af352f9843cb108f1d7b9935cc3afded5a46f3f2b82cdb9"
+  },
+  {
+    "id": "vehicle_mini_cooper",
+    "name": "Mini Cooper",
+    "originalName": "Mini Cooper",
+    "kind": "decor",
+    "info": "A mini cooper model for decorating your aquarium.",
+    "folder": "vehicle-decor/mini-cooper/",
+    "parts": [
+      {
+        "role": "material0",
+        "mesh": "vehicle-decor/mini-cooper/material0.json"
+      },
+      {
+        "role": "material1",
+        "mesh": "vehicle-decor/mini-cooper/material1.json"
+      },
+      {
+        "role": "material2",
+        "mesh": "vehicle-decor/mini-cooper/material2.json"
+      },
+      {
+        "role": "material3",
+        "mesh": "vehicle-decor/mini-cooper/material3.json"
+      },
+      {
+        "role": "material4",
+        "mesh": "vehicle-decor/mini-cooper/material4.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "material0": "texture-ead372e5bd71.png",
+        "material1": "texture-ead372e5bd71.png",
+        "material2": "texture-ead372e5bd71.png",
+        "material3": "texture-ead372e5bd71.png",
+        "material4": "texture-ead372e5bd71.png"
+      }
+    ],
+    "preview": "vehicle-decor/mini-cooper/preview.png",
+    "money": "500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "sell": "125",
+    "buy_xp": "0",
+    "model": {
+      "scale_min": 0.25,
+      "scale_max": 1.5
+    },
+    "seasonalTheme": "Vehicle collection",
+    "sourceFile": "mini_cooper.fbx",
+    "sourceFileSha256": "62af5903b39112d838eb4710f953d1883a21d0afa2c2f2c9ee0937d441ee6b93"
+  }
+]
