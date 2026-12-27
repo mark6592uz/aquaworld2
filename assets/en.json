@@ -1994,5 +1994,21 @@
   "vehicle_mini_cooper": {
     "name": "Mini Cooper",
     "info": "A mini cooper model for decorating your aquarium."
+  },
+  "monster_gigantic": {
+    "name": "Gigantic Monster Fish",
+    "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins."
+  },
+  "monster_small_pet": {
+    "name": "Small Monster Fish",
+    "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins."
+  },
+  "fantasy_boss_pet": {
+    "name": "Fantasy Boss Fish",
+    "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins."
+  },
+  "voodoo_fish_pet": {
+    "name": "Voodoo Fish",
+    "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins. Model by Scott Thompson (SelflessWon), CC BY 4.0. Mesh optimized, converted, and rigged for AquaWorld Online."
   }
 }

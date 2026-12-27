@@ -1,0 +1,232 @@
+[
+  {
+    "id": "monster_gigantic",
+    "name": "Gigantic Monster Fish",
+    "originalName": "Gigantic Monster Fish",
+    "kind": "fish",
+    "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins.",
+    "folder": "imported-fish/gigantic-monster-fish/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "imported-fish/gigantic-monster-fish/mesh.json",
+        "rig": "imported-fish/gigantic-monster-fish/rig.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "texture.png"
+      }
+    ],
+    "preview": "imported-fish/gigantic-monster-fish/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "360",
+      "baby": "false",
+      "walk_speed": 0.2,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.12
+    },
+    "money": "750",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "false",
+    "predator": "0",
+    "sell": "250",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 12,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": [],
+    "sourceFile": "Mnupao_10005.fbx",
+    "sourceFileSha256": "5257188f5bd69496c0507f5d257eeeda9a1b4848ce6aab2158b68bf04b61e5ab"
+  },
+  {
+    "id": "monster_small_pet",
+    "name": "Small Monster Fish",
+    "originalName": "Small Monster Fish",
+    "kind": "fish",
+    "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins.",
+    "folder": "imported-fish/small-monster-pet/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "imported-fish/small-monster-pet/mesh.json",
+        "rig": "imported-fish/small-monster-pet/rig.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "texture.png"
+      }
+    ],
+    "preview": "imported-fish/small-monster-pet/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "170",
+      "baby": "false",
+      "walk_speed": 0.2,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.12
+    },
+    "money": "500",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "true",
+    "predator": "0",
+    "sell": "166",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 4,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": [],
+    "sourceFile": "Mnupao_10005_A.fbx",
+    "sourceFileSha256": "9d8638447917751410bcd983b76a71029a06b3e0bd5db17a42cc836e19d9bdc8",
+    "petDurationMs": 2592000000,
+    "petBonuses": {
+      "buyXp": 0.05,
+      "saleXp": 0.05
+    },
+    "petAbilityText": "+5% purchase and sale XP while fed and healthy. Ability lasts 30 days and supports pet renewal pills."
+  },
+  {
+    "id": "fantasy_boss_pet",
+    "name": "Fantasy Boss Fish",
+    "originalName": "Fantasy Boss Fish",
+    "kind": "fish",
+    "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins.",
+    "folder": "imported-fish/fantasy-boss-pet/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "imported-fish/fantasy-boss-pet/mesh.json",
+        "rig": "imported-fish/fantasy-boss-pet/rig.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "texture.png"
+      }
+    ],
+    "preview": "imported-fish/fantasy-boss-pet/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "340",
+      "baby": "false",
+      "walk_speed": 0.2,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.12
+    },
+    "money": "1000",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "true",
+    "predator": "0",
+    "sell": "333",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 12,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": [],
+    "sourceFile": "Mnupao_10007.fbx",
+    "sourceFileSha256": "d73d1df0669d4eb68f045f07c8f7d49482fca14ad57a17fd6505fb565e8dc6a8",
+    "petDurationMs": 2592000000,
+    "petBonuses": {
+      "buyXp": 0.05,
+      "saleXp": 0.05
+    },
+    "petAbilityText": "+5% purchase and sale XP while fed and healthy. Ability lasts 30 days and supports pet renewal pills."
+  },
+  {
+    "id": "voodoo_fish_pet",
+    "name": "Voodoo Fish",
+    "originalName": "Voodoo Fish",
+    "kind": "fish",
+    "info": "A fantasy aquarium fish with a seven-bone swimming rig and moving tail and fins. Model by Scott Thompson (SelflessWon), CC BY 4.0. Mesh optimized, converted, and rigged for AquaWorld Online.",
+    "folder": "imported-fish/voodoo-pet/",
+    "parts": [
+      {
+        "role": "body",
+        "mesh": "imported-fish/voodoo-pet/mesh.json",
+        "rig": "imported-fish/voodoo-pet/rig.json"
+      }
+    ],
+    "skins": [
+      {
+        "id": "0",
+        "body": "texture.jpg"
+      }
+    ],
+    "preview": "imported-fish/voodoo-pet/preview.png",
+    "model": {
+      "chord_angle": "0",
+      "chord_length": "220",
+      "baby": "false",
+      "walk_speed": 0.2,
+      "prefer_walk": 1,
+      "walk_pauses": 0.15,
+      "prefer_rest": 0.12
+    },
+    "money": "750",
+    "diamonds": "0",
+    "need_level": "1",
+    "shop": "true",
+    "pet": "true",
+    "predator": "0",
+    "sell": "250",
+    "buy_xp": "5",
+    "grow": 3600,
+    "feed_time": 7200,
+    "disease_time": 86400,
+    "volumeLiters": 6,
+    "environmentRule": {
+      "waterType": "unspecified",
+      "minC": null,
+      "maxC": null
+    },
+    "effects": [],
+    "sourceFile": "scene.gltf",
+    "sourceFileSha256": "0d509ef3b262c326ee5ba136fb17e880e666283430faacec05aa602bc705a18f",
+    "petDurationMs": 2592000000,
+    "petBonuses": {
+      "buyXp": 0.05,
+      "saleXp": 0.05
+    },
+    "petAbilityText": "+5% purchase and sale XP while fed and healthy. Ability lasts 30 days and supports pet renewal pills.",
+    "attribution": {
+      "author": "Scott Thompson",
+      "authorUrl": "https://sketchfab.com/SelflessWon",
+      "source": "https://sketchfab.com/3d-models/voodoo-fishchallenge-ff351b2e17864ca9b29c69a4fc02c5aa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Mesh optimized, converted, and rigged for AquaWorld Online."
+    }
+  }
+]

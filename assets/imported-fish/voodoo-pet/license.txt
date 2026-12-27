@@ -1,0 +1,11 @@
+Model Information:
+* title:	Voodoo #FishChallenge
+* source:	https://sketchfab.com/3d-models/voodoo-fishchallenge-ff351b2e17864ca9b29c69a4fc02c5aa
+* author:	Scott Thompson (https://sketchfab.com/SelflessWon)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Voodoo #FishChallenge" (https://sketchfab.com/3d-models/voodoo-fishchallenge-ff351b2e17864ca9b29c69a4fc02c5aa) by Scott Thompson (https://sketchfab.com/SelflessWon) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
