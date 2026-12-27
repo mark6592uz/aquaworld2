@@ -919,15 +919,15 @@
       }
     ],
     "preview": "halloween-decor/decoration-candle-01/preview.png",
-    "money": "250",
-    "diamonds": "0",
-    "need_level": "1",
+    "money": "0",
+    "diamonds": "25",
+    "need_level": "25",
     "shop": "true",
     "sell": "62",
     "buy_xp": "0",
     "model": {
       "scale_min": 0.25,
-      "scale_max": 1.5
+      "scale_max": 3.5
     },
     "seasonalTheme": "WillowBoxArt Halloween",
     "seasonalHoliday": true,
