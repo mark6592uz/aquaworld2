@@ -53,3 +53,18 @@ export function setFishLevel(game,catalog,fishId,target){
   if(!fish)throw new Error('Fish not found');
   fish.level=Math.min(target,catalog[fish.speciesId].maxLevel??500);fish.growth=0;
 }
+
+export function itemCosts(item){
+  const explicit=item.money!==undefined||item.coins!==undefined||item.diamonds!==undefined;
+  const costs=explicit?{coins:Number(item.money??item.coins??0),diamonds:Number(item.diamonds??0)}:
+    {coins:item.currency==='diamonds'?0:Number(item.price??0),diamonds:item.currency==='diamonds'?Number(item.price??0):0};
+  for(const amount of Object.values(costs))if(!Number.isFinite(amount)||amount<0)throw new Error('Invalid purchase cost');
+  return costs;
+}
+export function chargeItem(game,item){
+  const costs=itemCosts(item);
+  if(adminFlag(game,'freePurchases'))return;
+  for(const [currency,amount] of Object.entries(costs))
+    if(!Number.isFinite(game[currency])||game[currency]<amount)throw new Error('You need '+amount.toLocaleString('en-US')+' '+currency+'.');
+  for(const [currency,amount] of Object.entries(costs))spendCurrency(game,currency,amount);
+}

@@ -1,4 +1,4 @@
-import { adminFlag, spendCurrency } from './admin.js';
+import { adminFlag, spendCurrency, chargeItem } from './admin.js';
 
 // Catalog decor.func_id 5110/5111 resolves to ITEM_AUTOFEEDER var2 rules.
 export const FEEDERS={2109:{days:7,refill:15,vipRefill:5,daysBeforeRefill:2,ownerXp:100},2110:{days:30,refill:45,vipRefill:15,daysBeforeRefill:2,ownerXp:100}};
@@ -108,7 +108,7 @@ export function huntFry(game,catalog,tank){
 export function buyPill(game,catalog,id,tank){
   const s=catalog[id];if(!pillType(s,id))throw new Error('Unknown consumable.');
   const count=game.inventory?.[id]??0,quantity=Number(s.var1??1);if(!Number.isSafeInteger(count)||!Number.isSafeInteger(quantity)||quantity<1||count+quantity>1000000)throw new Error('Inventory is full.');
-  const diamonds=Number(s.diamonds??0);spendCurrency(game,diamonds>0?'diamonds':'coins',diamonds>0?diamonds:Number(s.money??s.coins??s.price??0));
+  chargeItem(game,s);
   game.inventory??={};game.inventory[id]=count+quantity;
   game.xp+=Math.floor(Number(s.buy_xp??0)+.5);
 }

@@ -1,6 +1,6 @@
 // Local simulation foundation. Species prices and timings must come from
 // reference evidence; this module deliberately supplies no invented catalog.
-import { adminFlag, spendCurrency } from './admin.js';
+import { adminFlag, spendCurrency, chargeItem } from './admin.js';
 import { petPerks, saleBonuses, isPet, petFunctionRunning } from './biology.js';
 import { canAddFish } from './volume.js';
 import { environmentStatus } from './environment.js';
@@ -43,10 +43,11 @@ export function buyFish(game, catalog, tankId, speciesId) {
   const currency = species.currency ?? 'coins';
   if (!['coins', 'diamonds'].includes(currency)) throw new Error('Invalid currency');
   if (!canAddFish(tank,catalog,species,game.updatedAt)) throw new Error('Not enough aquarium volume for this fish.');
-  if (!adminFlag(game,'freePurchases') && game[currency] < species.price) throw new Error('Insufficient funds');
+
   const purchaseXp = nonnegative(species.buyXp ?? 0, 'purchase experience');
   const petDuration=isPet(species)?species.petDurationMs??species.growthMs*10:null;
   if(petDuration!==null&&(!Number.isFinite(petDuration)||petDuration<=0))throw new Error('Invalid pet duration.');
+  chargeItem(game,species);
   const fish = { id: game.nextId++, speciesId, name: '', level: 1,
     growth: 0, fedUntil: game.updatedAt, unfedMs: 0, health: 'healthy' };
   const choices=(species.skin_id??[]).filter(s=>Number(s.weight)>0);if(choices.length){let roll=Math.random()*choices.reduce((n,s)=>n+Number(s.weight),0);fish.skin=String(choices.find(s=>(roll-=Number(s.weight))<0)?.id??choices[0].id);}
@@ -56,7 +57,7 @@ export function buyFish(game, catalog, tankId, speciesId) {
     // intervals is an explicit local fallback, independent of growth boosts.
     fish.petExpiresAt=game.updatedAt+petDuration;
   }
-  spendCurrency(game,currency,species.price);
+
   game.xp += Math.floor(purchaseXp*petPerks(tank,catalog,game.updatedAt).buyXp+.5);
   tank.fish.push(fish);
   return fish;
