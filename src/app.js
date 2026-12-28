@@ -492,15 +492,14 @@ async function init(){
     if (!response.ok) throw new Error('The holiday catalog is missing.');
     return response.json();
   });
-  const clawDecor = await fetch('assets/claw-decor/catalog.json').then(response => {
-    if (!response.ok) throw new Error('The claw decoration catalog is missing.');
+  const latestDecorCatalog = async path => {
+    let response = await fetch(path + '?refresh=' + Date.now(), {cache: 'no-store'}).catch(() => null);
+    if (!response?.ok) response = await fetch(path);
+    if (!response.ok) throw new Error('The decoration catalog is missing: ' + path);
     return response.json();
-  });
-  const importedDecor = await Promise.all(['halloween-decor', 'vehicle-decor'].map(async folder => {
-    const response = await fetch('assets/' + folder + '/catalog.json');
-    if (!response.ok) throw new Error('The decoration catalog is missing: ' + folder);
-    return response.json();
-  }));
+  };
+  const clawDecor = await latestDecorCatalog('assets/claw-decor/catalog.json');
+  const importedDecor = await Promise.all(['halloween-decor', 'vehicle-decor'].map(folder => latestDecorCatalog('assets/' + folder + '/catalog.json')));
   let importedFishResponse = await fetch('assets/imported-fish/catalog.json?refresh=' + Date.now(), {cache: 'no-store'}).catch(() => null);
   if (!importedFishResponse?.ok) importedFishResponse = await fetch('assets/imported-fish/catalog.json');
   if (!importedFishResponse.ok) throw new Error('The imported fish catalog is missing.');
